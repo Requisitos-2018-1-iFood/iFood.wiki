@@ -1,4 +1,4 @@
-Equipe de requisitos:
+**Histórico de Versão**
 
 |         Data           |   Versão   |       Descrição     |        Nome       |
 |:----------------------:|:----------:|:-------------------:|:-----------------:|
