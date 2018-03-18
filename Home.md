@@ -1,5 +1,5 @@
 <p align="justify">
-Wiki da matéria <b>Requisitos de Software</b> da Universidade de Brasília - Faculdade Gama (UnB - FGA). Grupo 04 - 2018/1
+Wiki da matéria <b>Requisitos de Software</b> da Universidade de Brasília - Faculdade Gama (UnB - FGA). Grupo iFood - 2018/1
 </p>
 
 
