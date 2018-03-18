@@ -4,7 +4,7 @@ Histórico de Revisões
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |16/03/2018|  0.1.1   |   Protótipo do Bruno   |        Bruno Dantas         |
 |16/03/2018|  0.1.2   |   Protótipo do Victor  |        Victor Gomide        |
-|16/03/2018|  0.1.3   |   Protótipo do Diego   |      Wellingthon Diego      |
+|16/03/2018|  0.1.3   |   Protótipo do Diego   |        Diego Resende        |
 
 Protótipo do Bruno Dantas:
 
