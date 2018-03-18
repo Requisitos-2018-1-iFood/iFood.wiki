@@ -8,7 +8,7 @@ Histórico de Revisões
 
 Protótipo do Bruno Dantas:
 
-![Protótipo do Bruno](images/rich_picture/rich_picture_bruno.png.jpg)
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_bruno-0.1.jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_bruno-0.1.jpg)
 
 Protótipo do Victor Gomide:
 
