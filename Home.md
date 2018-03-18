@@ -13,4 +13,4 @@ Equipe de requisitos:
 |      Martha Dantas       | 14/0154671 | [@MarthaDs](https://github.com/MarthaDs)       |    marthadntas@gmail.com   |
 |    Paulo Victor Lopes    | 16/0016428 | [@Poulvilho](https://github.com/Poulvilho)      | pv.paulovictor.vp@gmail.com|
 |      Victor Gomide       | 15/0150741 | [@victoralvesgomide](https://github.com/victoralvesgomide)  |   victoragomide@gmail.com  |
-|     Wellingthon Lima     | 15/0152183 | [@wdresende](https://github.com/wdresende)      |     wdresende@gmail.com    |
+|     Diego Resende     | 15/0152183 | [@wdresende](https://github.com/wdresende)      |     wdresende@gmail.com    |
