@@ -12,7 +12,7 @@ Protótipo do Bruno Dantas:
 
 Protótipo do Victor Gomide:
 
-![Protótipo do Victor](images/rich_picture/rich_picture_victor.png.jpg)
+![Protótipo do Victor](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture%20Individual%200.1%20(Victor).jpg)
 
 Protótipo do Welligthon Diego:
 
