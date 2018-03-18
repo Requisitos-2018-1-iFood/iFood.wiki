@@ -4,10 +4,21 @@ Histórico de Revisões
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |18/03/2018|   0.1    |       Protótipos       |  Bruno Dantas, Paulo Lopes  |
 
-## RichPicture Versão 1:
+## RichPicture Geral:
 
 [<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture%20Geral%200.2.jpg
 " width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture%20Geral%200.2.jpg)
+
+##RichPicture Fluxograma Web:
+
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture%20Fluxograma%20Web.png
+" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture%20Fluxograma%20Web.png)
+
+##RichPicture Fluxograma App:
+
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture%20Fluxograma%20App.png" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture%20Fluxograma%20App.png)
+
+##Protótipos de RichPictures Gerais Individuais:
 
 ### RichPicture do Bruno Dantas:
 
