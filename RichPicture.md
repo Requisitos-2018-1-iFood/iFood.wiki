@@ -18,7 +18,7 @@ Histórico de Revisões
 
 ### RichPicture do Victor Gomide:
 
-
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture%20Individual%200.1%20(Victor).jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture%20Individual%200.1%20(Victor Gomide).jpg)
 
 ### RichPicture do Diego:
 
