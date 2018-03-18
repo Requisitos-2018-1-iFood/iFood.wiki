@@ -3,7 +3,7 @@
 ### [Módulo I - Engenharia de Requisitos (Visão Geral)](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/M%C3%B3dulo-I---Engenharia-de-Requisitos)
 ---
 
-### [Módulo II - Engenharia de Requisitos (Pré-Rastreabilidade - Gerência I)]
+### Módulo II - Engenharia de Requisitos (Pré-Rastreabilidade - Gerência I)
  * [RichPicture](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/RichPicture)
  * [Argumentação]
 ---
