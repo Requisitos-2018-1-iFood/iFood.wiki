@@ -1,5 +1,5 @@
-**## Histórico de Revisões**
+Histórico de Versões
 
 |    Data    |      Versão      |       descrição      |     Autor     |
 |:--------- :|:----------------:|:--------------------:|:-------------:|
-| 18/03/2018 |       1.0        | Criação do Documento | Diego Resende |
+| 18/03/2018 | 1.0 | Criação do Documento | Diego Resende |
