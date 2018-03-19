@@ -42,6 +42,11 @@ Histórico de Revisões
 [<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture%20Individual%200.1%20(Victor%20Gomide).jpg" width="524" height="380">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture%20Individual%200.1%20(Victor%20Gomide).jpg)
 
 
-### Autor: Diego
+### Autor: Diego Resende
 
 [<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture0.1_Diego_.jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture0.1_Diego_.jpg)
+
+
+### Autor: Lucas Gomes
+
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RIchPicture0.1_Lucas.jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RIchPicture0.1_Lucas.jpg)
