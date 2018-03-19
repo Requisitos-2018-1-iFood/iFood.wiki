@@ -2,7 +2,8 @@ Histórico de Revisões
 
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
-|18/03/2018|   0.1    |       Protótipos       |  Bruno Dantas, Paulo Lopes  |
+|18/03/2018|   0.1    |  Adicionado Protótipos |  Bruno Dantas, Paulo Lopes  |
+|19/03/2018|   1.0    |   Adicionado Gerais    |         Paulo Lopes         |
 
 ## RichPicture Geral:
 
