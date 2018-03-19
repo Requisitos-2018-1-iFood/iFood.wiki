@@ -6,6 +6,8 @@ Histórico de Revisões
 
 ## Argumentação 
 
+> "A ferramenta **ACE** deve permitir que as pessoas possam estruturar e verificar a validade de seus argumentos de forma gráfica em tempo real."
+
 ### Cliente - Por que escolher o IFood?
 
 [<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/Argumenta%C3%A7%C3%A3o.jpg" width="624" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/Argumenta%C3%A7%C3%A3o.jpg)
