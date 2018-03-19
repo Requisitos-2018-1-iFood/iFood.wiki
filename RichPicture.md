@@ -10,7 +10,7 @@ Histórico de Revisões
 > "**RichPicture** é uma maneira de explorar, reconhecer e definir uma situação e expressá-la através de diagramas para criar um modelo mental preliminar. Ajuda a abrir a discussão e chegar a uma compreensão ampla e compartilhada de uma situação."
 
 ## Geral
-[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture%20Geral%200.2.jpg" width="524" height="680">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture%20Geral%200.2.jpg)
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_Geral_0.2.jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_Geral_0.2.jpg)
 
 ## Fluxograma Web
 
@@ -39,7 +39,7 @@ Histórico de Revisões
 
 ### Autor: Victor Gomide
 
-[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture%20Individual%200.1%20(Victor%20Gomide).jpg" width="524" height="380">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture%20Individual%200.1%20(Victor%20Gomide).jpg)
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_Victor_gomide.jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_Victor_gomide.jpg)
 
 
 ### Autor: Diego Resende
