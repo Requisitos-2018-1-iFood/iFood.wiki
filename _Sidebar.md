@@ -6,5 +6,5 @@
 ### Módulo II - Engenharia de Requisitos
 (Pré-Rastreabilidade - Gerência I)
  * [RichPicture](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/RichPicture)
- * [Argumentação]
+ * [Argumentação](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Argumenta%C3%A7%C3%A3o)
 ---
