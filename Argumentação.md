@@ -10,13 +10,17 @@ Histórico de Revisões
 
 ### Cliente - Por que escolher o IFood?
 
-[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/Argumenta%C3%A7%C3%A3o.jpg" width="624" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/Argumenta%C3%A7%C3%A3o.jpg)
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/Argumentacao.png" width="624" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/Argumentacao.png)
 
 
 ### Pagamento - Como será feito ?
 
-[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/Argumenta%C3%A7%C3%A3o2.jpg" width="624" height="300">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/Argumenta%C3%A7%C3%A3o2.jpg)
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/Argumentacao2.png" width="624" height="300">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/Argumentacao2.png)
 
 ### Pedido - Há necessidade de cadastro ?
 
-[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/Argumenta%C3%A7%C3%A3o3.jpg" width="624" height="300">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/Argumenta%C3%A7%C3%A3o3.jpg)
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/Argumentacao3.png" width="624" height="300">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/Argumentacao3.png)
+
+### Pedido - Cardápido é fácil utilização?
+
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/Argumentacao4.png" width="624" height="300">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/Argumentacao4.png)
