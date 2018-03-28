@@ -21,6 +21,5 @@
 | 19 | O usuário devidamente logado deve ser capaz de recomendar um restaurante, caso este não esteja cadastrado no sistema da seguinte forma: - O usuário pode votar em algum restaurante já sugerido; - O usuário pode recomendar um novo restaurante| em branco | Would Have |
 | 20 | O usuário deve ser capaz de cadastrar-se com a conta do facebook;   | em branco | Should Have |
 | 21 | O usuário deve ser capaz de receber notificações de novos restaurantes, promoções e avisos gerais;  | em branco | Would Have |
-| 22 | O usuário deve ser capaz de visualizar o status do pedido(Realizado/Não realizado/sendo feito/ saindo para entrega)   | em branco | Must Have |
 | 23 | O usuário deverá ser capaz de limpar o histórico de busca  | em branco | Would Have |
 | 24 | O usuário deve ser capaz de efetuar pagamentos pelo aplicativo.  | em branco | Must Have |
