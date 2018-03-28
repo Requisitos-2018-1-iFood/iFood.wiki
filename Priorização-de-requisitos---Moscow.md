@@ -1,6 +1,6 @@
 |                 ID                  |  Descrição |        Comentários       |           Valor de Negócio           |
 |:---------------------------------:|:----------:|:-------------------:|:--------------------------:|
-| 1 | O sistema deve ser capaz de intermediar compras entre os usuários e os restaurantes  | | Must Have |
+| 1 | O sistema deve ser capaz de intermediar compras entre os usuários e os restaurantes  | Deve ser mais rápido e completo que qualquer outro modo de pedido | Must Have |
 | 2 | O sistema deve ser capaz de permitir o cadastro dos seus clientes  | | Should Have |
 | 3 | O sistema deve listar os restaurantes de acordo com a sua localização inserida  | | Must Have |
 | 4 | O sistema deve listar o cardápio do restaurante   | | Must Have |
