@@ -1,3 +1,5 @@
+## Requisitos Funcionais:
+
 |                 ID                  |  Descrição |        Comentários       |           Valor de Negócio           |
 |:---------------------------------:|:----------:|:-------------------:|:--------------------------:|
 | 1 | O sistema deve ser capaz de intermediar compras entre os usuários e os restaurantes  | Deve ser mais rápido e completo que qualquer outro modo de pedido | Must Have |
@@ -23,3 +25,15 @@
 | 21 | O usuário deve ser capaz de receber notificações de novos restaurantes, promoções e avisos gerais;  | | Would Have |
 | 23 | O usuário deverá ser capaz de limpar o histórico de busca  | | Would Have |
 | 24 | O usuário deve ser capaz de efetuar pagamentos pelo aplicativo.  | O pagamento pelo aplicativo é uma facilidade a mais para o cliente fazer o pagamento | Must Have |
+
+## Requisitos não Funcionais:
+
+|                 ID                  |  Descrição |        Comentários       |           Valor de Negócio           |
+|:---------------------------------:|:----------:|:-------------------:|:--------------------------:|
+| 1 | O sistema deve estar disponível para todas as principais plataformas (Android, IOS e Windows Phone) | Ótimo para atrair mais usuários | Should Have |
+| 2 | O sistema deve se conectar com o sistema de localização do aparelho do usuário | Facilitar o processo do pedido | Must Have |
+| 3 | O sistema deve otimizar a utilização de dados móveis | A maioria dos usuários faz o pedido em casa, possuindo geralmente acesso à conexão Wi-Fi | Would Have |
+| 4 | O sistema deve se mostrar disponível 24 horas por dia, 7 dias na semana | Sempre atender ao usuário para manter a fidelidade | Must Have |
+| 5 | O sistema deve ser responsável pela segurança e privacidade dos dados bancários dos usuários | É fundamental manter o usuário confiando no uso do aplicativo | Must Have |
+| 6 | O sistema deve efetuar a transação corretamente no caso do pagamento pelo aplicativo | É fundamental manter os restaurantes parceiros confiando no aplicativo, para aumentar a nossa rede | Must Have |
+| 7 | O sistema deve informar o usuário sobre eventuais falhas na conexão | Evitar estresse do usuário utilizando a aplicação mantendo-o informado | Must Have |
