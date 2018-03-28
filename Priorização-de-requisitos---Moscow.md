@@ -3,7 +3,7 @@
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |27/03/2018|   0.1    |  Criação do documento |  João Vitor, Paulo Lopes  |
-|28/03/2018|   0.1    |  Correção de termos Would Have |  João Vitor, Paulo Lopes  |
+|28/03/2018|   0.1    |  Correção de termos Would Have |  João Vitor  |
 
 
 ## Requisitos Funcionais:
