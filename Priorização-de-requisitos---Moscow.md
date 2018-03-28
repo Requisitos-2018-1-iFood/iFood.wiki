@@ -1,5 +1,12 @@
 ## Requisitos Funcionais:
 
+|   Data   |  Versão  |        Descrição       |          Autor(es)          |
+|:--------:|:--------:|:----------------------:|:---------------------------:|
+|27/03/2018|   0.1    |  Criação do documento |  João Vitor, Paulo Lopes  |
+
+
+## Requisitos Funcionais:
+
 |                 ID                  |  Descrição |        Comentários       |           Valor de Negócio           |
 |:---------------------------------:|:----------:|:-------------------:|:--------------------------:|
 | 1 | O sistema deve ser capaz de intermediar compras entre os usuários e os restaurantes  | Deve ser mais rápido e completo que qualquer outro modo de pedido | Must Have |
