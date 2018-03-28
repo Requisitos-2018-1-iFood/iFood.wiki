@@ -9,9 +9,7 @@
 | 7 | O sistema deve identificar a disponibilidade do restaurante  | em branco | Must Have |
 | 8 | O sistema deve permitir a aplicação de filtros durante a busca   | em branco | Could Have |
 | 9 | O sistema deve disponibilizar filtros avançados para a busca, para que o usuário encontre o que deseja mais rápido e precisamente  | em branco | Would Have |
-| 10 | O sistema deve possuir as seguintes informações sobre o restaurante: Formas de pagamento aceitas e Horário de funcionamento: 
-- Formas de pagamento aceitas;
-- Horário de funcionamento | em branco | Must Have |
+| 10 | O sistema deve possuir as seguintes informações sobre o restaurante: Formas de pagamento aceitas e Horário de funcionamento: Formas de pagamento aceitas; Horário de funcionamento | em branco | Must Have |
 | 11 | O sistema deve permitir ao usuário escolher a localização de entrega do pedido, as opções devem ser: - Usando a localização atual; Usando a localização atual; Inserindo a localização manualmente (informando CEP e em seguida o número, ou informando campo por campo) e A partir do histórico de endereços (necessita estar logado e ter realizado ao menos um pedido). | em branco | Must Have |
 | 12 | O sistema deve disponibilizar restaurantes com desconto e sugestões de restaurantes  | em branco | Could Have |
 | 13 | O sistema deve disponibilizar o histórico completo dos pedidos do usuário   | em branco | Could Have |
