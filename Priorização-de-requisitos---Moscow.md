@@ -9,8 +9,8 @@
 | 7 | O sistema deve identificar a disponibilidade do restaurante  | | Must Have |
 | 8 | O sistema deve permitir a aplicação de filtros durante a busca   | A aplicação do filtro seria útil para o cliente, economizaria tempo na busca por lanches | Could Have |
 | 9 | O sistema deve disponibilizar filtros avançados para a busca, para que o usuário encontre o que deseja mais rápido e precisamente  |  | Would Have |
-| 10 | O sistema deve possuir as seguintes informações sobre o restaurante: Formas de pagamento aceitas; Horário de funcionamento | Cada restaurante tem uma forma específica de aceitar pagamentos | Must Have |
-| 11 | O sistema deve permitir ao usuário escolher a localização de entrega do pedido, as opções devem ser: - Usando a localização atual; Usando a localização atual; Inserindo a localização manualmente (informando CEP e em seguida o número, ou informando campo por campo) e A partir do histórico de endereços (necessita estar logado e ter realizado ao menos um pedido). |  | Must Have |
+| 10 | O sistema deve possuir as seguintes informações sobre o restaurante: Formas de pagamento aceitas; Horário de funcionamento | Cada restaurante tem uma forma específica de aceitar pagamentos e o horário de funcionamento é um fator decisivo para o pedido poder ser realizado | Must Have |
+| 11 | O sistema deve permitir ao usuário escolher a localização de entrega do pedido, as opções devem ser: - Usando a localização atual; Inserindo a localização manualmente (informando CEP e em seguida o número, ou informando campo por campo) e A partir do histórico de endereços (necessita estar logado e ter realizado ao menos um pedido). | Pode acessar o localizador do celular | Must Have |
 | 12 | O sistema deve disponibilizar restaurantes com desconto e sugestões de restaurantes  | | Could Have |
 | 13 | O sistema deve disponibilizar o histórico completo dos pedidos do usuário   | | Could Have |
 | 14 | O sistema deve informar ao usuário através de uma mensagem que o restaurantes está fechado  | O aplicativo permitirá o acesso ao cardápio do restaurante mas não será possível fazer o pedido | Should Have |
