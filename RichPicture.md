@@ -1,4 +1,4 @@
-Histórico de Revisões
+### Histórico de Revisões
 
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
@@ -13,8 +13,32 @@ Histórico de Revisões
 ---
 #### Versões anteriores
 - [Versão 1.0](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/RichPicture---Vers%C3%A3o-01)
-- [Versão 1.1]()
-- [Versão 1.2]()
+- [Versão 2.0](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/RichPicture----Vers%C3%A3o-02)
+
 <p align="justify">
 Para o desenvolvimento do seguinte artefato o grupo resolveu que, cada membro deveria construir seu próprio RichPicture. E, a partir disto, criar uma discussão de ideias e aperfeiçoar o artefato como um todo.
 </p>
+
+## RichPicture Geral
+
+<p align="justify">
+Mostra todo fluxo geral que incorpora o IFOOD.
+</p>
+
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_final/RichPicture%200.4.1%20(Geral).jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_final/RichPicture%200.4.1%20(Geral).jpg)
+
+## RichPicture do Pagamento
+
+<p align="justify">
+Mostra o fluxo do pagamento feito pelo IFOOD.
+</p>
+
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_final/RichPicture%200.4.2%20(Pagamento).jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_final/RichPicture%200.4.2%20(Pagamento).jpg)
+
+## RichPicture do Pedido
+
+<p align="justify">
+Mostra o fluxo que um usuario deve fazer para efetivar o pedido.
+</p>
+
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_final/RichPicture%200.4.3%20(Pedido).jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_final/RichPicture%200.4.3%20(Pedido).jpg)
