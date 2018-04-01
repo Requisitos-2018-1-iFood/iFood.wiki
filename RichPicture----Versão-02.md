@@ -19,8 +19,6 @@
 
 [<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/rich_picture_jo%C3%A3o_vitor_v2_1.jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/rich_picture_jo%C3%A3o_vitor_v2_1.jpg)
 
-[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/rich_picture_jo%C3%A3o_vitor_v2_1.jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/rich_picture_jo%C3%A3o_vitor_v2_1.jpg)
-
 
 ### Autor: Victor Gomide
 
