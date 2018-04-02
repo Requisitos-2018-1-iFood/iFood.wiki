@@ -7,9 +7,11 @@
 
 ## Modelo de ata de reunião:
 
-# Título/Tema da Reunião
+### Título/Tema da Reunião
  
 Reunião realizada no dia [Data da Reunião] de [Início da reunião] à [Fim da Reunião], de forma Presencial/ a distância
+
+### Participantes
 
 | Matrícula | Participantes  |
 |:----------:|:-------------------:|
