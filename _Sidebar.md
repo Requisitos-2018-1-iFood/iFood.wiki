@@ -13,6 +13,7 @@
  * [Brainstorm]
  * [Protótipo]
  * [MoSCoW](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Priorização-de-requisitos---Moscow)
+ * [Entrevistas](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Entrevistas)
 ---
 
 ### Módulo IV - Modelagem
