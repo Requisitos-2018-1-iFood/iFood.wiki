@@ -3,8 +3,8 @@
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |27/03/2018|   0.1    |  Criação do documento |  João Vitor, Paulo Lopes  |
-|28/03/2018|   0.1    |  Correção de termos Would Have |  João Vitor  |
-|02/03/2018|   0.2    | Adicionando coluna de conflito | Bruno Dantas, Vitor Gomide |
+|28/03/2018|   0.2    |  Correção de termos Would Have |  João Vitor  |
+|02/03/2018|   0.3    | Adicionando coluna de conflito | Bruno Dantas, Vitor Gomide |
 
 
 ## Requisitos Funcionais:
