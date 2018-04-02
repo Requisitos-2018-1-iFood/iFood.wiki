@@ -13,7 +13,7 @@ Reunião realizada no dia [Data da Reunião] de [Início da reunião] à [Fim da
 
 ### Participantes
 
-| Matrícula | Participantes  |
+| Matrícula | Aluno  |
 |:----------:|:-------------------:|
 | 15/0120371 | Bruno Dantas  |
 | 15/0152183 | Diego Resende  |
