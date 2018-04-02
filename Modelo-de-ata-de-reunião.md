@@ -22,3 +22,15 @@ Reunião realizada no dia [Data da Reunião] de [Início da reunião] à [Fim da
 | 14/0154671 | Martha Dantas  |
 | 16/0016428 | Paulo Victor Lopes  |
 | 15/0150741 | Victor Gomide  |
+
+### Discussão
+
+|  Tópico/Assunto       |            |
+|:----------:|:------------------------:|
+| Discussão  |  Discussão realizada   |
+| O que foi feito |  O que foi realizado na reunião |
+| Como foi feito |  Como foi realizado na reunião |
+| Por que foi feito |  O porque da realização na reunião |
+| Onde foi feito |  Onde foi realizada a reunião |
+| O que foi feito |  O que foi realizado na reunião |
+| Conclusões | Conclusões atingidas   |
