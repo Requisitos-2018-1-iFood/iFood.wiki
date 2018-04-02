@@ -9,7 +9,7 @@
 
 # Título/Tema da Reunião
  
-[Data da Reunião] / [Duração da Reunião] / [Presencial/ à distância] 
+Reunião realizada no dia [Data da Reunião] de [Início da reunião] à [Fim da Reunião], de forma Presencial/ a distância
 
 | Matrícula | Participantes  |
 |:----------:|:-------------------:|
