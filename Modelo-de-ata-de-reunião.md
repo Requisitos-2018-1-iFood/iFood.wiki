@@ -7,14 +7,16 @@
 
 ## Modelo de ata de reunião:
 
-| Título/Tema da Reunião|
-| [Data da Reunião] | [Duração da Reunião] | [Presencial/ à distância] |
+# Título/Tema da Reunião
+ 
+[Data da Reunião] / [Duração da Reunião] / [Presencial/ à distância] 
+
 | Matrícula | Participantes  |
 |:----------:|:-------------------:|
-| Matrícula | Bruno Dantas  |
-| Matrícula | Diego Resende  |
-| Matrícula | João Vitor  |
-| Matrícula | Lucas Gomes de Oliveira  |
-| Matrícula | Martha Dantas  |
-| Matrícula | Paulo Victor Lopes  |
-| Matrícula | Victor Gomide  |
+| 15/0120371 | Bruno Dantas  |
+| 15/0152183 | Diego Resende  |
+| 15/0132590 | João Vitor  |
+| 15/0137184 | Lucas Gomes de Oliveira  |
+| 14/0154671 | Martha Dantas  |
+| 16/0016428 | Paulo Victor Lopes  |
+| 15/0150741 | Victor Gomide  |
