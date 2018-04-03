@@ -6,7 +6,7 @@
 
 ## Brainstorm
 
-O Brainstorm na engenharia de requisitos é uma técnica para levantamento de requisitos e informações de forma geral. A técnica utilizada para a exibição do brainstorm foi organizar todas as informações em um mapa mental  
+O Brainstorm na engenharia de requisitos é uma técnica para levantamento de requisitos e informações de forma geral. A técnica utilizada para a exibição do brainstorm foi organizar todas as informações em um mapa mental.  
 
 ### Mapa mental do Brainstorm
 
