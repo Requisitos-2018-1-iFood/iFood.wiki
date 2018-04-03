@@ -7,6 +7,8 @@
 
 # 1. Questionário
 
+Questionários são a melhor técnica de elicitação de requisitos para lidar com um grande número de pessoas. Consistem de uma lista de perguntas, geralmente objetivas, que são disponibilizadas para um público geral ou específico, de modo a obter opiniões para análise e estatística.
+
 ## 1.1. Perguntas
 
 <img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/questionario1.png">
