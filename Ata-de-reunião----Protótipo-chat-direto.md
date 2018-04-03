@@ -26,11 +26,8 @@ Reunião realizada no dia 27/03/2018 de 20:30 à 22, via hangouts.
 |  Tópico/Assunto       |            |
 |:----------:|:------------------------:|
 | Discussão  |  Discussão realizada para a possível implementação de uma funcionalidade de chat direto entre o restaurante e o cliente   |
-| O que foi feito | Um levantamento de uma nova funcionalidade baseado na
-experiência de alguns membros do grupo como usuários do aplicativo |
-| Como foi feito | Foi feita a representação de protótipo de baixa
-fidelidade, construído por meio da ferramenta Photoshop |
+| O que foi feito | Um levantamento de uma nova funcionalidade baseado na experiência de alguns membros do grupo como usuários do aplicativo |
+| Como foi feito | Foi feita a representação de protótipo de baixa fidelidade, construído por meio da ferramenta Photoshop |
 | Onde foi feito |  Via Hangouts |
-| Por que foi feito | Para permitir uma visão mais clara e concreta da nova 
-funcionalidade para a equipe e para o cliente |
+| Por que foi feito | Para permitir uma visão mais clara e concreta da nova funcionalidade para a equipe e para o cliente |
 | Conclusões | Foi realizado um protótipo de baixa fidelidade de um chat direto entre o cliente e o restaurante para o aplicativo |
