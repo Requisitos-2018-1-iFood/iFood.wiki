@@ -4,11 +4,11 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |02/04/2018|   0.1    |  Adicionado Protótipos |  João Vitor  |
 
-### Prototipação
+# Prototipação
 
 ## Prototipação chat
 
-# Prototipação chat 1
+### Prototipação chat 1
 [<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Prototipacao/Prototipo%20Chat%201.jpg">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Prototipacao/Prototipo%20Chat%201.jpg)
 
 # Prototipação chat 2
