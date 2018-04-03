@@ -23,7 +23,7 @@ Reunião realizada no dia 27/03/2018 de 20:30 à 22, via hangouts.
 
 ### Discussão
 
-|  Tópico/Assunto       |            |
+|  Tópico/Assunto       |      Protótipo de chat direto      |
 |:----------:|:------------------------:|
 | Discussão  |  Discussão realizada para a possível implementação de uma funcionalidade de chat direto entre o restaurante e o cliente   |
 | O que foi feito | Um levantamento de uma nova funcionalidade baseado na experiência de alguns membros do grupo como usuários do aplicativo |
