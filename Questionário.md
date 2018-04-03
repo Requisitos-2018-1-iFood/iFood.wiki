@@ -1,4 +1,4 @@
-# 0. Histórico de Revisão
+# Histórico de Revisão
 
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
@@ -42,7 +42,7 @@ Questionários são a melhor técnica de elicitação de requisitos para lidar c
 ### 1.2.6. Problemas com Funcionamento do App
 <img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico9.png">
 
-> _51,9% (Demora na chegada do pedido)_ 
+> _51,9% (Demora na chegada do pedido)_  
 _26,9% (Definição do endereço no aplicativo)_  
 _11,5% (Pedido não atende o solicitado)_  
 _3,8% (Avaliações no aplicativo)_  
