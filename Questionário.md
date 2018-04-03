@@ -2,30 +2,66 @@
 
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
-|03/04/2018|   0.1    |    Criação da Página   |        Victor Gomide        |
+|03/04/2018|   0.1    |    Criação da página   |        Victor Gomide        |
+|03/04/2018|   0.2    | Adicionadas imagens das perguntas e resultados | Victor Gomide, Diego Resende |
 
 # 1. Questionário
 
 ## 1.1. Perguntas
 
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/questionario1.png">
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/questionario2.png">
+
 ## 1.2. Resultados
 
-### 1.2.1. [resultado 1]
+### 1.2.1. Frequência de Utilização
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico4.png">
 
-### 1.2.2. [resultado 2]
+> _(Nunca Utilizo) 1 ... 5 (Sempre Utilizo)_
 
-### 1.2.3. [resultado 3]
+### 1.2.2. Intuitividade
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico5.png">
 
-### 1.2.4. [resultado 4]
+> _(Discordo Totalmente) 1 ... 5 (Concordo Totalmente)_
 
-### 1.2.5. [resultado 5]
+### 1.2.3. Importância das Avaliações
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico6.png">
 
-### 1.2.6. [resultado 6]
+> _(Discordo Totalmente) 1 ... 5 (Concordo Totalmente)_
 
-### 1.2.7. [resultado 7]
+### 1.2.4. Quantidade de Restaurantes Cadastrados
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico7.png">
 
-### 1.2.8. [resultado 8]
+> _(Discordo Totalmente) 1 ... 5 (Concordo Totalmente)_
 
-### 1.2.9. [resultado 9]
+### 1.2.5. Pagamento
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico8.png">
 
-### 1.2.10. [resultado 10]
+### 1.2.6. Problemas com Funcionamento do App
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico9.png">
+
+> _51,9% (Demora na chegada do pedido)_ 
+_26,9% (Definição do endereço no aplicativo)_  
+_11,5% (Pedido não atende o solicitado)_  
+_3,8% (Avaliações no aplicativo)_  
+_11,5% (Customização do pedido)_  
+_1,9% (Pedido com nome de outra pessoa)_  
+_1,9% (Restaurantes distantes da localização do cliente)_  
+_1,9% (Demora na chegada do pedido e definição do endereço)_  
+_1,9% (Poucos restaurantes cadastrados na região)_  
+_1,9% (Problemas com troco / máquina de cartão)_
+
+### 1.2.7. Nova Funcionalidade - Chat Direto
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico1.png">
+
+> _(Discordo Totalmente) 1 ... 5 (Concordo Totalmente)_
+
+### 1.2.8. Nova Funcionalidade - Acompanhamento em Tempo Real do Pedido
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico2.png">
+
+> _(Discordo Totalmente) 1 ... 5 (Concordo Totalmente)_
+
+### 1.2.9. Nova Funcionalidade - Cancelamento do Pedido
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico3.png">
+
+> _(Discordo Totalmente) 1 ... 5 (Concordo Totalmente)_
