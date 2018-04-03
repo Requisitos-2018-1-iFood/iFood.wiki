@@ -49,4 +49,4 @@
 
 ### Autor: Martha Dantas
 
-[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/richPicture_martha_0.1.jpg" width="524" height="580">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/richPicture_martha_0.1.jpg)
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/richPicture_martha_0.1.jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/richPicture_martha_0.1.jpg)
