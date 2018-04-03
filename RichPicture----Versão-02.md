@@ -9,7 +9,7 @@
 
 ### Autor: Bruno
 
-[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/28_03_18%2021_17%20Office%20Lens%20(2).jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/28_03_18%2021_17%20Office%20Lens%20(2).jpg)
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/RichPicture_Bruno_v2_1.jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/RichPicture_Bruno_v2_1.jpg)
 
 [<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/RichPicture_Bruno_v2_2.jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/RichPicture_Bruno_v2_2.jpg)
 
@@ -27,11 +27,11 @@
 
 ### Autor: Diego Resende
 
-[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/RichPicture_Diego_v2_1.pdf" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/RichPicture_Diego_v2_1.pdf)
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/RichPicture_Diego_v2_1.jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/RichPicture_Diego_v2_1.jpg)
 
 [<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/RichPicture_v2_Diego_.jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/RichPicture_v2_Diego_.jpg)
 
 ### Autor: Martha Dantas
 
-[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/RichPicture_v2(martha).jpg" width="524" height="580">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/RichPicture_v2(martha).jpg)
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/RichPicture_v2(martha).jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/RichPicture/RichPicture_v02/RichPicture_v2(martha).jpg)
 
