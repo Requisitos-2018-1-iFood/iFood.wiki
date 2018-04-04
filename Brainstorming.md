@@ -16,7 +16,7 @@ Após, organizamos nossos pensamentos na forma de um **mapa mental**, com o iFoo
 ### Documento de Requisitos Levantados
 
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-1.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-1.jpg)
-[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-2.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-1.jpg)
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-2.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-2.jpg)
 
 ### Mapa Mental
 
