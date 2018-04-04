@@ -3,6 +3,7 @@
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |18/03/2018|   0.1    |Adicionando a versão 02 |  Bruno Dantas |
+|04/04/2018|   0.1    |Modificando redirecionamento das imagens |  João Vitor |
 
 
 ## Protótipos de RichPicture Individuais
