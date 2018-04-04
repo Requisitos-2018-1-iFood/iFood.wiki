@@ -1,0 +1,12 @@
+Histórico de Revisões
+
+|   Data   |  Versão  |        Descrição       |          Autor(es)          |
+|:--------:|:--------:|:----------------------:|:---------------------------:|
+|02/04/2018|   1.0    | Atualizando as argumentações       |   Bruno Dantas              |
+
+## Argumentação 
+
+> "A ferramenta **ACE** deve permitir que as pessoas possam estruturar e verificar a validade de seus argumentos de forma gráfica em tempo real."
+
+- [Versão 1.0](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-01)
+
