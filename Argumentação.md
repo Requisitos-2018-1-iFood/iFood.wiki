@@ -13,8 +13,8 @@ Histórico de Revisões
 
 ### O Layout é intuitivo?
 
-[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/argumentacao_v2/Bruno_argumentacao.jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/argumentacao_v2/Bruno_argumentacao.jpg)
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Argumentacao/argumentacao_v2/Bruno_argumentacao.jpg" width="524" height="280">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Argumentacao/argumentacao_v2/Bruno_argumentacao.jpg)
 
 ### É necessário uma melhora entre cliente e restaurante?
 
-[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/argumentacao_v2/joao_argumentacao.jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/argumentacao_v2/joao_argumentacao.jpg)
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Argumentacao/argumentacao_v2/joao_argumentacao.jpg" width="524" height="280">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Argumentacao/argumentacao_v2/joao_argumentacao.jpg)
