@@ -4,6 +4,7 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |03/04/2018|   0.1    |    Criação da página   |        Victor Gomide        |
 |03/04/2018|   0.2    | Adicionadas imagens das perguntas e resultados | Victor Gomide, Diego Resende |
+|04/04/2018|   0.2    | Adicionadas redirecionamento de imagens | João Vitor |
 
 ## Questionário
 
