@@ -33,7 +33,7 @@ Mostra todo fluxo geral que incorpora o IFOOD.
 Mostra o fluxo do pagamento feito pelo IFOOD.
 </p>
 
-[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/RichPicture/RichPicture_final/RichPicture%200.4.2%20(Pagamento).jpg>](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/RichPicture/RichPicture_final/RichPicture%200.4.2%20(Pagamento).jpg)
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/RichPicture/RichPicture_final/RichPicture%200.4.2%20(Pagamento).jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/RichPicture/RichPicture_final/RichPicture%200.4.2%20(Pagamento).jpg)
 
 ## RichPicture do Pedido
 
@@ -41,4 +41,4 @@ Mostra o fluxo do pagamento feito pelo IFOOD.
 Mostra o fluxo que um usuario deve fazer para efetivar o pedido.
 </p>
 
-[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/RichPicture/RichPicture_final/RichPicture%200.4.3%20(Pedido).jpg>](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/RichPicture/RichPicture_final/RichPicture%200.4.3%20(Pedido).jpg)
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/RichPicture/RichPicture_final/RichPicture%200.4.3%20(Pedido).jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/RichPicture/RichPicture_final/RichPicture%200.4.3%20(Pedido).jpg)
