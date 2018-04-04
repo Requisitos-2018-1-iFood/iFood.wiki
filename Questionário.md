@@ -37,10 +37,10 @@ Questionários são a melhor técnica de elicitação de requisitos para lidar c
 > _(Discordo Totalmente) 1 ... 5 (Concordo Totalmente)_
 
 #### 1.2.5. Pagamento
-[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico8.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico8.png)
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico8.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico8.png)
 
 #### 1.2.6. Problemas com Funcionamento do App
-[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico9.png">]()
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico9.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico9.png)
 
 > _51,9% (Demora na chegada do pedido)_  
 _26,9% (Definição do endereço no aplicativo)_  
@@ -54,16 +54,16 @@ _1,9% (Poucos restaurantes cadastrados na região)_
 _1,9% (Problemas com troco / máquina de cartão)_
 
 #### 1.2.7. Nova Funcionalidade - Chat Direto
-[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico1.png">]()
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico1.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico1.png)
 
 > _(Discordo Totalmente) 1 ... 5 (Concordo Totalmente)_
 
 #### 1.2.8. Nova Funcionalidade - Acompanhamento em Tempo Real do Pedido
-[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico2.png">]()
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico2.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico2.png)
 
 > _(Discordo Totalmente) 1 ... 5 (Concordo Totalmente)_
 
 #### 1.2.9. Nova Funcionalidade - Cancelamento do Pedido
-[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico3.png">]()
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico3.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico3.png)
 
 > _(Discordo Totalmente) 1 ... 5 (Concordo Totalmente)_
