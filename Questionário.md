@@ -11,36 +11,36 @@ Questionários são a melhor técnica de elicitação de requisitos para lidar c
 
 ### 1.1. Perguntas
 
-<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/questionario1.png">
-<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/questionario2.png">
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/questionario1.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/questionario1.png)
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/questionario2.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/questionario2.png)
 
 ### 1.2. Resultados
 
 #### 1.2.1. Frequência de Utilização
-<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico4.png">
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico4.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico4.png)
 
 > _(Nunca Utilizo) 1 ... 5 (Sempre Utilizo)_
 
 #### 1.2.2. Intuitividade
-<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico5.png">
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico5.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico5.png)
 
 > _(Discordo Totalmente) 1 ... 5 (Concordo Totalmente)_
 
 #### 1.2.3. Importância das Avaliações
-<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico6.png">
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico6.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico6.png)
 
 > _(Discordo Totalmente) 1 ... 5 (Concordo Totalmente)_
 
 #### 1.2.4. Quantidade de Restaurantes Cadastrados
-<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico7.png">
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico7.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico7.png)
 
 > _(Discordo Totalmente) 1 ... 5 (Concordo Totalmente)_
 
 #### 1.2.5. Pagamento
-<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico8.png">
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico8.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico8.png)
 
 #### 1.2.6. Problemas com Funcionamento do App
-<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico9.png">
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico9.png">]()
 
 > _51,9% (Demora na chegada do pedido)_  
 _26,9% (Definição do endereço no aplicativo)_  
@@ -54,16 +54,16 @@ _1,9% (Poucos restaurantes cadastrados na região)_
 _1,9% (Problemas com troco / máquina de cartão)_
 
 #### 1.2.7. Nova Funcionalidade - Chat Direto
-<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico1.png">
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico1.png">]()
 
 > _(Discordo Totalmente) 1 ... 5 (Concordo Totalmente)_
 
 #### 1.2.8. Nova Funcionalidade - Acompanhamento em Tempo Real do Pedido
-<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico2.png">
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico2.png">]()
 
 > _(Discordo Totalmente) 1 ... 5 (Concordo Totalmente)_
 
 #### 1.2.9. Nova Funcionalidade - Cancelamento do Pedido
-<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico3.png">
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Questionario/grafico3.png">]()
 
 > _(Discordo Totalmente) 1 ... 5 (Concordo Totalmente)_
