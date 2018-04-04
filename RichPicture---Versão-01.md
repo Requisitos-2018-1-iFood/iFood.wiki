@@ -3,6 +3,8 @@
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |01/04/2018|   0.1    |  adicionando a versão 01 |  Bruno Dantas |
+|02/04/2018|   0.2    |  mudandando redirecionamento das imagens |  João Vitor |
+
 
 ## Geral
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/RichPicture/RichPicture_Geral_0.2.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/RichPicture/RichPicture_Geral_0.2.jpg)
