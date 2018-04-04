@@ -10,3 +10,11 @@ Histórico de Revisões
 
 - [Versão 1.0](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Argumenta%C3%A7%C3%A3o-vers%C3%A3o-01)
 
+
+### O Layout é intuitivo?
+
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/argumentacao_v2/Bruno_argumentacao.jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/argumentacao_v2/Bruno_argumentacao.jpg)
+
+### É necessário uma melhora entre cliente e restaurante?
+
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/argumentacao_v2/joao_argumentacao.jpg" width="524" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Argumentacao/argumentacao_v2/joao_argumentacao.jpg)
