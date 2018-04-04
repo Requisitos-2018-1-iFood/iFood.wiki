@@ -20,4 +20,4 @@ Após, organizamos nossos pensamentos na forma de um **mapa mental**, com o iFoo
 
 ### Mapa Mental
 
-<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/brainstorm/MapaMental.jpg">
+[<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/brainstorm/MapaMental.jpg" width="624" height="280">](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/brainstorm/MapaMental.jpg)
