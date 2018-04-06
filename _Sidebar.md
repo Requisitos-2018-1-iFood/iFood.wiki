@@ -18,6 +18,7 @@
 ---
 
 ### Módulo IV - Modelagem
+ * [Léxico](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/L%C3%A9xico)
 ---
 
 ### Módulo V - Análise
