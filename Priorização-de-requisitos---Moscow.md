@@ -4,8 +4,8 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |27/03/2018|   0.1    |  Criação do documento |  João Vitor, Paulo Lopes  |
 |28/03/2018|   0.2    |  Correção de termos Would Have |  João Vitor  |
-|02/03/2018|   0.3    | Adicionando coluna de conflito | Bruno Dantas, Vitor Gomide |
-|08/04/2018|   0.4    | Adicionando links para página de conflitos | Diego Resende, Vitor Gomide |
+|02/03/2018|   0.3    | Adicionando coluna de conflito | Bruno Dantas, Victor Gomide |
+|08/04/2018|   0.4    | Adicionando links para página de conflitos | Diego Resende, Victor Gomide |
 
 
 ## Requisitos Funcionais:
