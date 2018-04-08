@@ -1,5 +1,7 @@
-##Histórico de revisões
+## Histórico de revisões
 
-|19/03/2018|   0.1    |   Criação do documento    | João Vitor  |
+|   Data   |  Versão  |        Descrição       |          Autor(es)          |
+|:--------:|:--------:|:----------------------:|:---------------------------:|
+|02/04/2018|   0.1    |  Adicionado Protótipos |  João Vitor  |
 
 Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos utilizados nesta wiki durante o projeto iFood.
