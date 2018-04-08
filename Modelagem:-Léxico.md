@@ -129,7 +129,7 @@
 ## Restaurante
 | NOME          | Restaurantes                         |
 |---------------|-------------------------------------------|
-| NOÇÃO         |  Restaurante realiza o [cadastro](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem%3A-L%C3%A9xico/_edit#cadastro) no sistema para oferecer o delivery  |
+| NOÇÃO         |  Restaurante realiza o [cadastro](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#cadastro) no sistema para oferecer o delivery  |
 | CLASSIFICAÇÃO | Sujeito                                               |
 | IMPACTO(S)    | 1 - O restaurante é exibido dentro na [lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#lista-de-restaurante) |
 | SINÔNIMO(S)   |                                              |
