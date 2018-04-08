@@ -158,5 +158,5 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|------------------------------------------------------|
 | NOÇÃO         | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) não cadastrado.     |
 | CLASSIFICAÇÃO | Sujeito                                              |
-| IMPACTO(S)    | 1 - Visitante [efetua o cadastro](link para cenário) <br /> 2 - Visitante [adiciona prato ao carrinho](link para cenário) <br /> |
+| IMPACTO(S)    | 1 - Visitante [cadastra-se no iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#cadastrar-se-no-ifood) <br /> 2 - Visitante [adiciona prato ao carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#adicionar-um-prato-ao-carrinho) <br /> |
 | SINÔNIMO(S)   |  
