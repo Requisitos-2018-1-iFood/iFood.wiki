@@ -100,7 +100,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 ## Formas de pagamento
 | NOME          | Formas de pagamento                                  |
 |---------------|------------------------------------------------------|
-| NOÇÃO         | Como o [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) pode pagar o seu [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido), através do aplicativo iFood ou diretamente com o [entregador].(https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#entregador) |
+| NOÇÃO         | Como o [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) pode pagar o seu [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido), através do aplicativo iFood ou diretamente com o [entregador](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#entregador) |
 | CLASSIFICAÇÃO | Objeto                                             |
 | IMPACTO(S)    | 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) pode pagar de várias formas: cartão de crédito/débito, dinheiro e tickets através do aplicativo iFood ou diretamente com o [entregador](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#entregador).<br />
 | SINÔNIMO(S)  | | 
