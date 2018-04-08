@@ -43,7 +43,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|------------------------------------------------------|
 | NOÇÃO         |  Registro das informações do [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio).   |
 | CLASSIFICAÇÃO | Objeto                                             |
-| IMPACTO(S)    | 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio). pode efetuar o [pagamento do pedido](link para o cenário) <br />2 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) pode utilizar as funcionalidades do aplicativo.<br />  |
+| IMPACTO(S)    | 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio). pode [realizar o pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pagamento) do [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) <br />2 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) pode utilizar as funcionalidades do aplicativo.<br />  |
 | SINÔNIMO(S)   | cadastrado, registro  | 
 
 
