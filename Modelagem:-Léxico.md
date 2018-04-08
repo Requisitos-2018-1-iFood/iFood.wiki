@@ -134,7 +134,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|-------------------------------------------------------------------------|
 | NOÇÃO         | Seleção de uma das refeições oferecidas por um [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante). |
 | CLASSIFICAÇÃO | Objeto                                                                  |
-| IMPACTO(S)    | 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) [adiciona prato ao carrinho](link para cenário). |
+| IMPACTO(S)    | 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) [adiciona prato ao carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#adicionar-um-prato-ao-carrinho). |
 | SINÔNIMO(S)   | Refeição                                                                  |
 
 ## Restaurante
