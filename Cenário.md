@@ -71,7 +71,7 @@ Aqui estão listados e descritos os cenários que o Ator [Usuário]() pode reali
 | Atores   | [Usuário]() |
 | Recursos | 1 - Acesso à internet <br/> 2 - Conta no iFood validada <br/> 3 - Meio de pagamento válido |
 | Episódios | [Usuário]() seleciona método de pagamento (pelo iFood ou entregador)<br/> [Usuário]() insere os dados de pagamento <br/> [Usuário]() tem o pagamento realizado com sucesso |
-| Restrições | 1 - [Usuário]() não cadastrado no sistema, ou seja, como visitante <br/> 2 - [Usuário]() não possui forma de pagamento válida aceita pelo restaurante ou aplicativo <br/> 3 - [Usuário]() não possui conexão com a internet |
+| Restrições | 1 - [Usuário]() não cadastrado no sistema, ou seja, como [visitante]() <br/> 2 - [Usuário]() não possui forma de pagamento válida aceita pelo restaurante ou aplicativo <br/> 3 - [Usuário]() não possui conexão com a internet |
 | Exceções | 1 - [Usuário]() tem a forma de pagamento inserida recusada |  
 
 <br/>
