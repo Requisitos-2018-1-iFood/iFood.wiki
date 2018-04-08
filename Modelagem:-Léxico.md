@@ -96,6 +96,16 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 | IMPACTO(S)    | 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) pode acessar seu [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) mais fácil e rápido.<br /> |
 | SINÔNIMO(S)   |                                        |
 
+
+## Formas de pagamento
+| NOME          | Formas de pagamento                                  |
+|---------------|------------------------------------------------------|
+| NOÇÃO         | Como o [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) pode pagar o seu [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido), através do aplicativo iFood ou diretamente com o [entregador].(https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#entregador) |
+| CLASSIFICAÇÃO | Objeto                                             |
+| IMPACTO(S)    | 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) pode pagar de várias formas: cartão de crédito/débito, dinheiro e tickets através do aplicativo iFood ou diretamente com o [entregador](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#entregador).<br />
+| SINÔNIMO(S)  | | 
+
+
 ## Lista de Restaurante
 | NOME          | Lista de Restaurantes                         |
 |---------------|------------------------------------------------------|
@@ -109,7 +119,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 |---------------|------------------------------------------------------|
 | NOÇÃO         | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) para finalizar o [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) deve efetuar o pagamento. |
 | CLASSIFICAÇÃO | Objeto                                             |
-| IMPACTO(S)    | 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) pode pagar de várias formas: cartão de crédito/débito, dinheiro e tickets.<br /> 2 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) após pagamento finaliza o pedido e aguarda a [entrega](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#entrega) do [prato](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato).<br /> |
+| IMPACTO(S)    | 1- [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) após pagamento finaliza o pedido e aguarda a [entrega](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#entrega) do [prato](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato).<br /> |
 | SINÔNIMO(S)  | [Realizar pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pagamento). |  
 
 ## Pedido
