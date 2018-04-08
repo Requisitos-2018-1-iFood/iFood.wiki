@@ -104,3 +104,87 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 > Martha: "É essencial como prova em casos de problema na entrega e também no pagamento."  
 
 **Resultado:** SHOULD HAVE
+
+### Conflito 14
+
+**Requisito:** O sistema deve informar ao usuário através de uma mensagem que o restaurante está fechado.
+
+**Conflito:** 
+> Martha: "Não é importante pois já existem aviso semelhantes pelo app. Por outro lado, pela experiência de usuário, seria mais que um 'would'."  
+
+> Lucas: "Não muda em nada o funcionamento do app."  
+
+> Victor: "O app já não permite que o pedido seja feito se o restaurante não está disponível."  
+
+**Resultado:** WOULD HAVE
+
+### Conflito 15
+
+**Requisito:** O sistema deve informar ao usuário a avaliação, a categoria, a distância de um restaurante e a média do tempo de entrega do prato.
+
+**Conflito:** 
+> João: "Fator crucial para escolha do restaurante."  
+
+> Martha: "Essas informações são influentes na decisão mas em questão de funcionalidade o sistema funcionaria bem sem ela."  
+
+**Resultado:** COULD HAVE
+
+### Conflito 17
+
+**Requisito:** O usuário deve ser capaz de comentar suas avaliações dos restaurantes.
+
+**Conflito:** 
+> Bruno: "É um _feedback_ importante para o restaurante e também para o cliente."  
+
+> Victor: "Não pode ser mais importante que a avaliação em si."  
+
+> Martha: "Totalmente dispensável."  
+
+> Lucas: "Não é tão inútil, muitos baseiam sua escolha nos comentários."  
+
+**Resultado:** COULD HAVE
+
+### Conflito 18
+
+**Requisito:** O usuário deve ser capaz de favoritar o restaurante.
+
+**Conflito:** 
+> Martha: "Não acho relevante."  
+
+> Victor: "É um pouco importante pois agiliza o processo para o usuário."  
+
+**Resultado:** WOULD HAVE
+
+### Conflito 19
+
+**Requisito:** O usuário devidamente logado deve ser capaz de recomendar um restaurante, caso este não esteja cadastrado no sistema da seguinte forma: O usuário pode votar em algum restaurante já sugerido; O usuário pode recomendar um novo restaurante.
+
+**Conflito:** 
+> Victor: "Aplicativo funcionava sem isso antes, não altera o bom funcionamento."  
+
+> Paulo: "É extremamente importante, pois é responsável por atrair mais restaurantes ao catálogo e, consequentemente, atrair mais clientes e cumprir o que promete."  
+
+**Resultado:** WOULD HAVE
+
+### Conflito 20
+
+**Requisito:** O usuário deve ser capaz de cadastrar-se com a conta do Facebook.
+
+**Conflito:** 
+> Lucas: "Interfere muito na experiência do usuário. Um cadastro muito longo pode impedir que o usuário faça o se pedido, o que é algo considerável."  
+
+> Bruno: "É verdade, já desisti de vários serviços por conta do cadastro longo."  
+
+**Resultado:** SHOULD HAVE
+
+### Conflito 24
+
+**Requisito:** O usuário deve ser capaz de efetuar pagamentos pelo aplicativo.
+
+**Conflito:**
+> Diego: "Muito importante."
+
+> Paulo: "Já existe o pagamento direto ao entregador, não é tão importante assim."  
+
+**Resultado:** SHOULD HAVE
+
