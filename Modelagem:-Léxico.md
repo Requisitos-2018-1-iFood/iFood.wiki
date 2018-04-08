@@ -1,3 +1,14 @@
+### Histórico de Revisões
+
+|   Data   |  Versão  |        Descrição       |          Autor(es)          |
+|:--------:|:--------:|:----------------------:|:---------------------------:|
+|07/04/2018|   0.1    |  Criação do documento |  Bruno Dantas, Diego Resende, João Vitor e Victor Gomide  |
+|07/04/2018|   0.2    |  Adicionando os léxicos |  Bruno Dantas, Diego Resende, João Vitor e Victor Gomide  |
+
+Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ultilizados nesta wiki durante o projeto Steam.
+
+---
+
 ## Adicional
 
 | NOME          | Adicional                                                               |
