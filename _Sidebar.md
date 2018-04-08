@@ -18,7 +18,7 @@
 ---
 
 ### Módulo IV - Modelagem
- * [Cénario](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Cen%C3%A1rio)
+ * [Cénario](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem---Cen%C3%A1rio)
  * [Léxico](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/L%C3%A9xico)
 ---
 
