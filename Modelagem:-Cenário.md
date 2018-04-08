@@ -3,6 +3,7 @@
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |07/04/2018|   0.1    |  Criação do documento |  Bruno Dantas, Diego Resende, João Vitor e Victor Gomide  |
+|08/04/2018|   0.2    |  Adição de mais cenários |  Bruno Dantas, Diego Resende, João Vitor e Victor Gomide  |
 
 ## Cenários Gerais
 Aqui estão listados e descritos os cenários que não necessitam de especificação de Ator.
@@ -18,6 +19,20 @@ Aqui estão listados e descritos os cenários que não necessitam de especifica�
 | Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) inicia seu aparelho <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) instala o aplicativo no aparelho <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) inicia o aplicativo com  sucesso no aparelho <br/> |
 | Restrição | 1 - Conexão com a internet estável <br/> 2 - Memória disponível no aparelho |
 | Exceção | 1 - Problema de conexão com a internet pelo [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) <br/> 2 - Problema no servidor pelo iFood |
+
+<br/>
+
+###### Adicionar um prato ao carrinho
+
+| Título    	| Adicionar um prato ao carrinho |
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo  	| Adicionar um prato ao carrinho de compras na plataforma do Ifood. |
+| Contexto  	| Local - Qualquer local <br/> Tempo - Horário em que o restaurante que se  deseja adicionar um prato de seu cardápio esteja aberto  <br/> Pré condição - Estar na página do restaurante que deseja adicionar um prato ao carrinho. <br/> Pós condição - Prato adicionado ao carrinho |
+| Atores    	| [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante)|
+| Recursos  	| 1 - Acesso à internet. <br/> 2- Possuir o aplicativo iFood no celular <br/> |
+| Episódios 	| [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) acessa o aplicativo do Ifood. <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) busca e acessa a página do restaurante que deseja adicionar um prato ao carrinho. <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) seleciona o prato e os adicionais a serem incluídos ao carrinho. <br/>[Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) clica no botão "Adicionar ao carrinho".<br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) tem o prato selecionado adicionado ao carrinho.|
+| Restrição 	| 1 - Falta de conexão com a internet |
+| Exceção   	| 1 - Queda/Falta de conexão por parte do [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou do Ifood. |
 
 <br/>
 
@@ -52,6 +67,20 @@ Aqui estão listados e descritos os cenários que não necessitam de especifica�
 
 <br/>
 
+###### Descobrir
+
+| Título    	| Acessar o Descobrir |
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo | Acessar a aba de [descobrir](#descobrir) para visualizar as categorias em que os [pratos](#Pratos) estão organizados |
+| Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário  <br/> Pré-condição 1 - Acessar o aplicativo <br/> Pré-condição 2 - Ter a localização cadastrada <br/> Pós-condição 1 - O [usuário](#usuário) e/ou [visitante](#visitante) visualizar as categorias com os [restaurantes](#restaurante) da região <br/>|
+| Atores | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) |
+| Recursos | 1 - Acesso à Internet <br/> 2 - Acesso à localização do aparelho <br/> |
+| Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) acessa a aba descobrir do aplicativo <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) seleciona a categoria desejada <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) realiza o [pedido](#pedido) <br/> |
+| Restrição | 1 - Possuir o aplicativo instalado <br/> 2 - Ter a localização cadastrada no aplicativo |
+| Exceção | 1- [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) não ter localização cadastrada <br/> |
+
+<br/>
+
 ###### Filtros de Busca
 
 | Título    	| Filtros de Busca |
@@ -71,22 +100,7 @@ Aqui estão listados e descritos os cenários que não necessitam de especifica�
 ## Cenários de Usuário
 Aqui estão listados e descritos os cenários que o Ator [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) pode realizar.
 
-
-###### Adicionar um prato ao carrinho
-
-| Título    	| Adicionar um prato ao carrinho |
-| -------- | ----------------------------------------------------------------------------- |
-| Objetivo  	| Adicionar um prato ao carrinho de compras na plataforma do Ifood. |
-| Contexto  	| Local - Qualquer local <br/> Tempo - Horário em que o restaurante que se  deseja adicionar um prato de seu cardápio esteja aberto  <br/> Pré condição - Estar na página do restaurante que deseja adicionar um prato ao carrinho. <br/> Pós condição - Prato adicionado ao carrinho |
-| Atores    	| [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante)|
-| Recursos  	| 1 - Acesso à internet. <br/> 2- Possuir o aplicativo iFood no celular <br/> |
-| Episódios 	| [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) acessa o aplicativo do Ifood. <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) busca e acessa a página do restaurante que deseja adicionar um prato ao carrinho. <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) seleciona o prato e os adicionais a serem incluídos ao carrinho. <br/>[Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) clica no botão "Adicionar ao carrinho".<br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) tem o prato selecionado adicionado ao carrinho.|
-| Restrição 	| 1 - Falta de conexão com a internet |
-| Exceção   	| 1 - Queda/Falta de conexão por parte do [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou do Ifood. |
-
 <br/>
-<br/>
-
 
 ###### Adicionar um restaurante aos favoritos
 
@@ -101,8 +115,34 @@ Aqui estão listados e descritos os cenários que o Ator [Usuário](https://gith
 | Exceção   	| 1 - Queda/Falta de conexão por parte do [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou do Ifood. |
 
 <br/>
+
+###### Descobrir
+
+| Título    	| Acessar o Descobrir |
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo | Acessar a aba de [descobrir](#descobrir) para visualizar as categorias em que os [pratos](#Pratos) estão organizados |
+| Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário  <br/> Pré-condição 1 - Acessar o aplicativo <br/> Pré-condição 2 - Ter a localização cadastrada <br/> Pós-condição 1 - O [usuário](#usuário) e/ou [visitante](#visitante) visualizar as categorias com os [restaurantes](#restaurante) da região <br/>|
+| Atores | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) |
+| Recursos | 1 - Acesso à Internet <br/> 2 - Acesso à localização do aparelho <br/> |
+| Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) acessa a aba descobrir do aplicativo <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) seleciona a categoria desejada <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) realiza o [pedido](#pedido) <br/> |
+| Restrição | 1 - Possuir o aplicativo instalado <br/> 2 - Ter a localização cadastrada no aplicativo |
+| Exceção | 1- [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) não ter localização cadastrada <br/> |
+
 <br/>
 
+###### Perfil
+
+| Título    	| Perfil |
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo | Visualizar e editar a informações pessoais e as informações durante o uso do aplicativo |
+| Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário  <br/> Pré-condição 1 - Acessar o aplicativo <br/> Pré-condição 2 - Ter cadastro no aplicativo <br/> Pós condição 1 - O [usuário](#usuário) visualiza e edita as configurações pessoais <br/> |
+| Atores | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) |
+| Recursos | 1 - Acesso à Internet <br/> 2 - Possuir cadastro <br/> |
+| Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) realiza o login no aplicativo <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) acessa a aba do perfil <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) visualiza o histórico de pedidos <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) acessa as configurações <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) edita dados pessoais <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) configura o aplicativo <br/> |
+| Restrição | 1 - Possuir o aplicativo instalado <br/> 2 - Possuir cadastro no aplicativo |
+| Exceção | 1- [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) não possuir cadastro no aplicativo <br/> |
+
+<br/>
 
 ###### Realizar pagamento
 
@@ -117,3 +157,21 @@ Aqui estão listados e descritos os cenários que o Ator [Usuário](https://gith
 | Exceções | 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) tem a forma de pagamento inserida recusada |  
 
 <br/>
+
+###### Realizar Pedido
+
+| Título | Realizar Pedido |
+| -------- | ------------------------------------------------------------------------------- |
+| Objetivo | Concluir as etapas de escolha de [restaurante] e de [pratos] com seus adicionais, assim como o realizar [pagamento].|
+| Contexto | Local - Qualquer local <br/> Tempo - Horário em que o restaurante estiver aberto <br/> Pré condição 1 - Adicionar lanche no [carrinho] <br/>  Pré Condição 2 - [Pagamento] ter sido realizado com sucesso.  <br/>  Pós Condição 1 - [Entrega] do [prato] pedido realizada pelo [entregador]. |
+| Atores   | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e [Entregador] |
+| Recursos | 1 - Acesso à internet <br/> 2 - Conta no iFood validada <br/> 3 - Meio de [pagamento] válido |
+| Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) seleciona o [restaurante] que deseja.<br/>[Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) seleciona o [prato] e seus [adicionais].<br/>[Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) [adiciona] seu [prato] ao [carrinho].<br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) seleciona método de [pagamento] (pelo iFood ou entregador)<br/>   [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) seleciona método de [pagamento] (pelo iFood ou entregador)<br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) insere os dados de [pagamento] <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) tem o [pagamento] realizado com sucesso <br/> |
+| Restrições | 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) não cadastrado no sistema, ou seja, como [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) <br/> 2 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) não possui [forma de pagamento] válida aceita pelo [restaurante] ou aplicativo <br/> 3 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) não possui conexão com a internet |
+| Exceções | 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) tem a [forma de pagamento] inserida recusada. |  
+
+<br/>
+
+
+
+
