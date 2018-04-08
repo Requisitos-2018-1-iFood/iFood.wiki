@@ -2,7 +2,7 @@
 
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
-|07/04/2018|   0.1    |  Criação do documento |  João Vitor  |
+|07/04/2018|   0.1    |  Criação do documento |  Bruno Dantas, Diego Resende, João Vitor e Victor Gomide  |
 
 ## Cenários Geral.
 Aqui estão listados e descritos os cenários que não necessitam de especificação de Ator.
