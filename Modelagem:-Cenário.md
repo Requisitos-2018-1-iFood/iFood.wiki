@@ -46,7 +46,24 @@ Aqui estão listados e descritos os cenários que não necessitam de especifica�
 ## Cenários de usuário
 Aqui estão listados e descritos os cenários que o Ator [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) pode realizar.
 
-###### Adicionar um aos favoritos
+
+###### Adicionar um prato ao carrinho
+
+| Título    	| Adicionar um prato ao carrinho |
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo  	| Adicionar um prato ao carrinho de compras na plataforma do Ifood. |
+| Contexto  	| Local - Qualquer local <br/> Tempo - Horário em que o restaurante que se  deseja adicionar um prato de seu cardápio esteja aberto  <br/> Pré condição - Estar na página do restaurante que deseja adicionar um prato ao carrinho. <br/> Pós condição - Prato adicionado ao carrinho |
+| Atores    	| [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante)|
+| Recursos  	| 1 - Acesso à internet. <br/> 2- Possuir o aplicativo iFood no celular <br/> |
+| Episódios 	| [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) acessa o aplicativo do Ifood. <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) busca e acessa a página do restaurante que deseja adicionar um prato ao carrinho. <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) seleciona o prato e os adicionais a serem incluídos ao carrinho. <br/>[Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) clica no botão "Adicionar ao carrinho".<br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) tem o prato selecionado adicionado ao carrinho.|
+| Restrição 	| 1 - Falta de conexão com a internet |
+| Exceção   	| 1 - Queda/Falta de conexão por parte do [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou do Ifood. |
+
+<br/>
+<br/>
+
+
+###### Adicionar um restaurante aos favoritos
 
 | Título    	| Adicionar um restaurante aos favoritos |
 | -------- | ----------------------------------------------------------------------------- |
