@@ -1,16 +1,18 @@
-## Histórico de Revisões
+# Histórico de Revisões
 
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |08/04/2018|   0.1    | Criação do documento   |     Victor Gomide      |
-|08/04/2018|   0.2    | Adição das capturas de tela das votações | Victor Gomide |
-|08/04/2018|   0.3    | Adição das anotações dos conflitos | Victor Gomide |
+|08/04/2018|   0.2    | Adição das anotações dos conflitos | Victor Gomide |
+|08/04/2018|   0.3    | Adição das capturas de tela das votações | Victor Gomide |
 
-## Conflitos na Votação das Prioridades (MoSCoW)
+# Conflitos na Votação das Prioridades (MoSCoW)
 
 Nesta página encontram-se os rastros da discussão realizada pelo grupo para definição de prioridades e confecção do MoSCoW. Cada conflito relaciona-se com uma captura de tela da votação online (via _Plan-it Poker_) e um registro escrito dos argumentos dos membros no debate.
 
-### Conflito 5
+## Conflito 5
+
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_5.png">
 
 **Requisito:** O sistema deve permitir que os restaurantes modifiquem seus cardápios.  
 
@@ -21,7 +23,9 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 **Resultado:** MUST HAVE
 
-### Conflito 6
+## Conflito 6
+
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_6.png">
 
 **Requisito:** O sistema deve permitir a busca por restaurantes e pratos.  
 
@@ -34,7 +38,9 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 **Resultado:** SHOULD HAVE
 
-### Conflito 8
+## Conflito 8
+
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_8.png">
 
 **Requisito:** O sistema deve permitir a aplicação de filtros durante a busca. 
 
@@ -51,7 +57,9 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 **Resultado:** COULD HAVE
 
-### Conflito 9
+## Conflito 9
+
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_9.png">
 
 **Requisito:** O sistema deve disponibilizar filtros avançados para a busca, para que o usuário encontre o que deseja mais rápido e precisamente.
 
@@ -66,7 +74,9 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 **Resultado:** WOULD HAVE
 
-### Conflito 10
+## Conflito 10
+
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_10.png">
 
 **Requisito:** O sistema deve possuir as seguintes informações sobre o restaurante: Formas de pagamento aceitas; Horário de funcionamento.	
 
@@ -79,7 +89,9 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 **Resultado:** SHOULD HAVE
 
-### Conflito 12
+## Conflito 12
+
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_12.png">
 
 **Requisito:** O sistema deve disponibilizar restaurantes com desconto e sugestões de restaurantes.	
 
@@ -94,7 +106,9 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 **Resultado:** WOULD HAVE
 
-### Conflito 13
+## Conflito 13
+
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_13.png">
 
 **Requisito:** O sistema deve disponibilizar o histórico completo dos pedidos do usuário.
 
@@ -105,7 +119,9 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 **Resultado:** SHOULD HAVE
 
-### Conflito 14
+## Conflito 14
+
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_14.png">
 
 **Requisito:** O sistema deve informar ao usuário através de uma mensagem que o restaurante está fechado.
 
@@ -118,7 +134,9 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 **Resultado:** WOULD HAVE
 
-### Conflito 15
+## Conflito 15
+
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_15.png">
 
 **Requisito:** O sistema deve informar ao usuário a avaliação, a categoria, a distância de um restaurante e a média do tempo de entrega do prato.
 
@@ -129,7 +147,9 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 **Resultado:** COULD HAVE
 
-### Conflito 17
+## Conflito 17
+
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_17.png">
 
 **Requisito:** O usuário deve ser capaz de comentar suas avaliações dos restaurantes.
 
@@ -144,7 +164,9 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 **Resultado:** COULD HAVE
 
-### Conflito 18
+## Conflito 18
+
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_18.png">
 
 **Requisito:** O usuário deve ser capaz de favoritar o restaurante.
 
@@ -155,7 +177,9 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 **Resultado:** WOULD HAVE
 
-### Conflito 19
+## Conflito 19
+
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_19.png">
 
 **Requisito:** O usuário devidamente logado deve ser capaz de recomendar um restaurante, caso este não esteja cadastrado no sistema da seguinte forma: O usuário pode votar em algum restaurante já sugerido; O usuário pode recomendar um novo restaurante.
 
@@ -166,7 +190,9 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 **Resultado:** WOULD HAVE
 
-### Conflito 20
+## Conflito 20
+
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_20.png">
 
 **Requisito:** O usuário deve ser capaz de cadastrar-se com a conta do Facebook.
 
@@ -177,7 +203,9 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 **Resultado:** SHOULD HAVE
 
-### Conflito 24
+## Conflito 24
+
+<img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_24.png">
 
 **Requisito:** O usuário deve ser capaz de efetuar pagamentos pelo aplicativo.
 
