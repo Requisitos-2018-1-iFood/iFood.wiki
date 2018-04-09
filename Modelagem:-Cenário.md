@@ -3,7 +3,8 @@
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |07/04/2018|   0.1    |  Criação do documento |  Bruno Dantas, Diego Resende, João Vitor e Victor Gomide  |
-|08/04/2018|   0.2    |  Adição de mais cenários |  Bruno Dantas, Diego Resende, João Vitor e Victor Gomide  |
+|08/04/2018|   0.2    |  Adição de mais cenários |  Bruno Dantas, Diego Resende, João Vitor e Victor Gomide |
+|09/04/2018|   0.2.1    |  Adição de mais cenários |  Martha Dantas                                          |
 
 ## Cenários Gerais
 Aqui estão listados e descritos os cenários que não necessitam de especificação de Ator.
@@ -21,6 +22,21 @@ Aqui estão listados e descritos os cenários que não necessitam de especifica�
 | Exceção | 1 - Problema de conexão com a internet pelo [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) <br/> 2 - Problema no servidor pelo iFood |
 
 <br/>
+
+###### Visualizar Perfil de um Restaurante
+
+| Título    	| Visualizar perfil de um [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) |
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo | Visualizar cardápio, avaliações e informações sobre um [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) |
+| Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário  <br/> Pré-condição 1 - Ter acesso a internet <br/> Pré-condição 2 - Ter o aplicativo instalado no aparelho <br/> Pré-condição 3 - Perfil do [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) existir no aplicativo<br/> Pós condição 1 - Cardápio, abas de avaliações e informações são mostradas na tela <br/>|
+| Atores | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) |
+| Recursos | 1 - Acesso à Internet <br> 2- Possuir o aplicativo iFood no celular |
+| Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) inicia o aplicativo com  sucesso no aparelho <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [Visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) seleciona um [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante)|
+| Restrição | 1 - Conexão com a internet estável |
+| Exceção | 1 - Problema de conexão com a internet pelo [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) |
+
+<br/>
+
 
 ###### Adicionar um [prato](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato) ao carrinho
 
@@ -100,8 +116,6 @@ Aqui estão listados e descritos os cenários que não necessitam de especifica�
 ## Cenários de Usuário
 Aqui estão listados e descritos os cenários que o Ator [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) pode realizar.
 
-<br/>
-
 ###### Adicionar um [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) aos favoritos
 
 | Título    	| Adicionar um [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) aos favoritos |
@@ -158,6 +172,19 @@ Aqui estão listados e descritos os cenários que o Ator [Usuário](https://gith
 
 <br/>
 
+###### Histórico de Pedidos
+
+| Título    	| Histórico de [pedidos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) |
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo | Visualizar histórico de [pedidos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) realizados pelo [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio)|
+| Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário  <br/> Pré-condição 1 - Ter acesso a internet <br/> Pré-condição 2 - Ter o aplicativo instalado no aparelho <br/> Pré-condição 3 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) está logado <br/> Pré-condição 4 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) já ter realizado algum [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) <br/> Pós condição 1 - Histórico de [pedidos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) é mostrado na tela <br/>|
+| Atores | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) |
+| Recursos | 1 - Acesso à Internet <br> 2- Possuir o aplicativo iFood no celular |
+| Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) inicia o aplicativo com  sucesso no aparelho <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) seleciona a aba "Pedidos"|
+| Restrição | 1 - Conexão com a internet estável |
+| Exceção | 1 - Problema de conexão com a internet pelo [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) |
+
+<br/>
 
 
 
