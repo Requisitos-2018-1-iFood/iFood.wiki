@@ -12,9 +12,15 @@
 ### Módulo III - Engenharia de Requisitos - Elicitação
  * [Brainstorm](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Brainstorming)
  * [Protótipo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Prototipa%C3%A7%C3%A3o)
- * [MoSCoW](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Priorização-de-requisitos---Moscow)
  * [Entrevistas](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Entrevistas)
  * [Questionário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Question%C3%A1rio)
+ * <details><summary>Moscow</summary>    
+   <ul>
+               <li><a href="https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Prioriza%C3%A7%C3%A3o-de-requisitos---Moscow">MoSCoW</a></li>
+               <li><a href="https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Conflitos-MoSCoW">Conflitos MoSCoW</a></li>
+         </details> 
+  </ul>
+
 ---
 
 ### Módulo IV - Modelagem
