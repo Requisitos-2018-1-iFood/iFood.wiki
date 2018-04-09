@@ -28,7 +28,7 @@ Aqui estão listados e descritos os cenários que não necessitam de especifica�
 
 | Título    	| Visualizar perfil de um [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) |
 | -------- | ----------------------------------------------------------------------------- |
-| Objetivo | Visualizar cardápio, avaliações e informações sobre um [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) |
+| Objetivo | Visualizar [cardápio](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#card%C3%A1pio), [avaliações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#avalia%C3%A7%C3%A3o) e informações sobre um [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) |
 | Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário  <br/> Pré-condição 1 - Ter acesso a internet <br/> Pré-condição 2 - Ter o aplicativo instalado no aparelho <br/> Pré-condição 3 - Perfil do [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) existir no aplicativo<br/> Pós condição 1 - Cardápio, abas de avaliações e informações são mostradas na tela <br/>|
 | Atores | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) |
 | Recursos | 1 - Acesso à Internet <br> 2- Possuir o aplicativo iFood no celular |
