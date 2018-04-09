@@ -4,6 +4,7 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |07/04/2018|   0.1    |  Criação do documento |  Bruno Dantas, Diego Resende, João Vitor e Victor Gomide  |
 |07/04/2018|   0.2    |  Adicionando os léxicos |  Bruno Dantas, Diego Resende, João Vitor e Victor Gomide  |
+|09/04/2018|   0.3    |  Acrescentando mais léxicos |  Bruno Dantas, João Vitor   |
 
 Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ultilizados nesta wiki durante o projeto Steam.
 
@@ -46,6 +47,14 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos ulti
 | IMPACTO(S)    | 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio). pode [realizar o pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pagamento) do [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) <br />2 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) pode utilizar as funcionalidades do aplicativo.<br />  |
 | SINÔNIMO(S)   | cadastrado, registro  | 
 
+## Cardápio
+
+| NOME          | Cardápio                                                              |
+|---------------|-------------------------------------------------------------------------|
+| NOÇÃO         | Lista todos os [pratos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato) de um [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante). |
+| CLASSIFICAÇÃO | Objeto                                                                  |
+| IMPACTO(S)    | 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) visualiza todos os [pratos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato) de um [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) |
+| SINÔNIMO(S)   ||
 
 ## Carrinho
 
