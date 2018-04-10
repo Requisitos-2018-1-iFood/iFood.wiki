@@ -5,7 +5,8 @@
 |07/04/2018|   0.1    |  Criação do documento |  Bruno Dantas, Diego Resende, João Vitor e Victor Gomide  |
 |08/04/2018|   0.2    |  Adição de mais cenários |  Bruno Dantas, Diego Resende, João Vitor e Victor Gomide |
 |09/04/2018|   0.2.1    |  Adição de mais cenários |  Martha Dantas                                         |
-|09/04/2018|   0.2.2    |  Adição de mais links com léxico |  João Vitor                                         |
+|09/04/2018|   0.2.2    |  Adição de mais links com léxico |  João Vitor                                    |
+|09/04/2018|   0.3    |  Adição de subcenários |  João Vitor                                         |
 
 ## Cenários Gerais
 Aqui estão listados e descritos os cenários que não necessitam de especificação de Ator.
