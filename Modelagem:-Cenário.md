@@ -6,7 +6,8 @@
 |08/04/2018|   0.2    |  Adição de mais cenários |  Bruno Dantas, Diego Resende, João Vitor e Victor Gomide |
 |09/04/2018|   0.2.1    |  Adição de mais cenários |  Martha Dantas                                         |
 |09/04/2018|   0.2.2    |  Adição de mais links com léxico |  João Vitor                                    |
-|09/04/2018|   0.3    |  Adição de subcenários |  João Vitor                                         |
+|09/04/2018|   0.3      |  Adição de subcenários |  João Vitor                                              |
+|10/04/2018|   0.3.1    |  Adição de cenarios e Subcenários | Martha Dantas                                 |  
 
 ## Cenários Gerais
 Aqui estão listados e descritos os cenários que não necessitam de especificação de Ator.
@@ -117,6 +118,62 @@ Aqui estão listados e descritos os cenários que não necessitam de especifica�
 
 ## Cenários de Usuário
 Aqui estão listados e descritos os cenários que o Ator [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) pode realizar.
+
+###### Fazer login
+
+| Título    	| Fazer login |
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo  	| Entrar no perfil de usuário para utilizar as funcionalidades exclusivas para usuários. |
+| Contexto  	| Local - Qualquer local. <br/> Tempo - A qualquer horário.  <br/> Pré-condição 1 - Ter o aplicativo Ifood instalado. <br/> Pré-condição 2 - Estar cadastrado no Ifood. <br/> Pos-condição 1 - Perfil de usuário ser mostrado na tela.|
+| Atores    	| [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) |
+| Recursos  	| 1 - Acesso à internet.  |
+| Episódios 	| [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) acessa o aplicativo do Ifood. <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) clica no botão "Entrar ou Cadastrar". <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) clica no botão [Entrar com facebook]() ou <br/> [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) clica no botão [Entrar com Número do Celular]() ou <br/> [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) clica no botão [Entrar Usando Email e Senha]().| 
+| Restrição 	| 1 - Falta de conexão com a internet. |
+| Exceção   	| 1 - Queda/Falta de conexão por parte do [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou do Ifood. |
+
+<br/>
+
+###### Entrar com o Facebook
+
+| Título      | Entrar com o Facebook |
+| ----------- | ----------------------------------------------------------------------------- |
+|  Objetivo   | Realizar login, com o Facebook, no IFood. |
+|  Contexto   | Local - Qualquer local. <br/> Tempo - A qualquer horário.  <br/> Pré condição 1 - Possuir acesso na internet. <br/> Pré condição 2 - Possuir conta no Facebook.|
+|  Atores     |  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio). |
+|  Recursos   | 1 - Acesso à internet.|
+|  Episódios  |  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) clica no botão "Entrar com o facebook". <br/>  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) é redirecionado para o Facebook. <br/>  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) realiza login no Facebook. <br/>  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) permite o Ifood a utilizar suas informações do Facebook. <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) é redirecionado para o seu perfil. 
+|  Restrição  | 1 - Falta de conexão com a internet.  <br/> 2 -  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) sem conta existente no Facebook. |
+|  Exceção    | 1 - Queda/Falta de conexão por parte do  [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e do iFood. |
+
+<br/>
+
+###### Entrar com Número do Celular
+
+| Título      | Entrar com Número do Celular |
+| ----------- | ----------------------------------------------------------------------------- |
+|  Objetivo   | Realizar login, com o número do celular, no IFood. |
+|  Contexto   | Local - Qualquer local. <br/> Tempo - A qualquer horário.  <br/> Pré condição 1 - Possuir acesso na internet. <br/> Pré condição 2 - Está usando o aplicativo para celular.|
+|  Atores     |  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio). |
+|  Recursos   | 1 - Acesso à internet.|
+|  Episódios  |  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) clica no botão "Entrar com o Número do Celular". <br/>  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) é redirecionado para uma aba onde escolhe o DDI do país e digita o seu número de celular. <br/>  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) recebe uma sms no número de celular informado com um código de login. <br/>  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) é redirecionado para uma aba no Ifood para inserir o código recebido. <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) é redirecionado confirmação de email cadastrado.<br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) é redirecionado para o seu perfil.
+|  Restrição  | 1 - Falta de conexão com a internet.  <br/> 2 -  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) não está usando aplicativo para smartphones |
+|  Exceção    | 1 - Queda/Falta de conexão por parte do  [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e do iFood. |
+
+<br/>
+
+###### Entrar Usando Email
+
+| Título      | Entrar Usando Email |
+| ----------- | ----------------------------------------------------------------------------- |
+|  Objetivo   | Realizar login, usando email, no IFood. |
+|  Contexto   | Local - Qualquer local. <br/> Tempo - A qualquer horário.  <br/> Pré condição 1 - Possuir acesso na internet.|
+|  Atores     |  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio). |
+|  Recursos   | 1 - Acesso à internet.|
+|  Episódios  |  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) clica no botão "Entrar Usando Email". <br/>  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) é redirecionado para uma aba onde insere o seu email e senha. <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) é redirecionado para o seu perfil.
+|  Restrição  | 1 - Falta de conexão com a internet. |
+|  Exceção    | 1 - Queda/Falta de conexão por parte do  [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e do iFood. |
+
+<br/>
 
 ###### Adicionar um [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) aos favoritos
 
