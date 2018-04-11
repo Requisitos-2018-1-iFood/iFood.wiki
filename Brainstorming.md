@@ -5,6 +5,13 @@
 |03/04/2018|   0.1    |    Criação da página   |        Diego Resende        |
 |03/04/2018|   0.2    | Adição do registro dos requisitos levantados | Victor Gomide |
 |04/04/2018|   0.3    | Modifica redirecionamento das imagens | João Vitor |
+|10/04/2018|   1.0    | Adicionando Ata de reunião | Bruno Dantas |
+
+#### Pré-Rastreabilidade
+
+* [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Atas%20de%20reunioes/Ata%20de%20Reuni%C3%A3o%20-%20Brainstorming.pdf)
+
+---
 
 ## Brainstorming
 
