@@ -8,7 +8,13 @@
 |09/04/2018|   0.2.2    |  Adição de mais links com léxico |  João Vitor                                    |
 |09/04/2018|   0.3      |  Adição de sub cenários |  João Vitor                                              |
 |10/04/2018|   0.3.1    |  Adição de cenário e Sub Cenários | Martha Dantas                               |
-|10/04/2018|   0.4    |  Adição de links com léxico | Bruno Dantas, João Vitor                             |  
+|10/04/2018|   0.4    |  Adição de links com léxico e ata de reunião | Bruno Dantas, João Vitor                             |  
+
+#### Pré-Rastreabilidade
+
+* [Ata de Reunião](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Atas%20de%20reunioes/Ata%20de%20Reuni%C3%A3o%20-%20Cen%C3%A1rio%20e%20L%C3%A9xico.pdf)
+
+---
 
 ## Cenários Gerais
 
