@@ -5,6 +5,7 @@
 |08/04/2018|   0.1    | Criação do documento   |     Victor Gomide      |
 |08/04/2018|   0.2    | Adição das anotações dos conflitos | Victor Gomide |
 |08/04/2018|   0.3    | Adição das capturas de tela das votações | Victor Gomide |
+|10/04/2018|   1.0    | Adição de links para o léxico | Martha Dantas |
 
 # Conflitos na Votação das Prioridades (MoSCoW)
 
@@ -14,7 +15,7 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 <img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_5.png">
 
-**Requisito:** O sistema deve permitir que os restaurantes modifiquem seus cardápios.  
+**Requisito:** O sistema deve permitir que os [restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) modifiquem seus [cardápios](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#card%C3%A1pio).  
 
 **Conflito:** 
 > Martha: "Não é de extrema importância."  
@@ -27,7 +28,7 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 <img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_6.png">
 
-**Requisito:** O sistema deve permitir a busca por restaurantes e pratos.  
+**Requisito:** O sistema deve permitir a [busca](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#busca) por [restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) e [pratos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato).  
 
 **Conflito:** 
 > Lucas: "Extremamente importante."  
@@ -42,7 +43,7 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 <img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_8.png">
 
-**Requisito:** O sistema deve permitir a aplicação de filtros durante a busca. 
+**Requisito:** O sistema deve permitir a aplicação de filtros durante a [busca](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#busca). 
 
 **Conflito:** 
 > Paulo: "É tão importante quanto a busca em si."  
@@ -61,7 +62,7 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 <img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_9.png">
 
-**Requisito:** O sistema deve disponibilizar filtros avançados para a busca, para que o usuário encontre o que deseja mais rápido e precisamente.
+**Requisito:** O sistema deve disponibilizar filtros avançados para a [busca](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#busca), para que o [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) encontre o que deseja mais rápido e precisamente.
 
 **Conflito:** 
 > Victor: "Não deveria ser um requisito, acredito se encaixar no requisito anterior (filtros simples na busca)."  
@@ -78,7 +79,7 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 <img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_10.png">
 
-**Requisito:** O sistema deve possuir as seguintes informações sobre o restaurante: Formas de pagamento aceitas; Horário de funcionamento.	
+**Requisito:** O sistema deve possuir as seguintes informações sobre o [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante): [Formas de pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#formas-de-pagamento) aceitas; Horário de funcionamento.	
 
 **Conflito:** 
 > Martha: "É muito importante, mas não crucial."  
@@ -93,7 +94,7 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 <img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_12.png">
 
-**Requisito:** O sistema deve disponibilizar restaurantes com desconto e sugestões de restaurantes.	
+**Requisito:** O sistema deve disponibilizar [restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) com desconto e sugestões de [restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante).	
 
 **Conflito:** 
 > Lucas: "É algo que melhora a experiência do usuário."  
@@ -110,7 +111,7 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 <img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_13.png">
 
-**Requisito:** O sistema deve disponibilizar o histórico completo dos pedidos do usuário.
+**Requisito:** O sistema deve disponibilizar o histórico completo dos [pedidos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) do [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio).
 
 **Conflito:** 
 > Diego: "Não é importante."  
@@ -123,7 +124,7 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 <img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_14.png">
 
-**Requisito:** O sistema deve informar ao usuário através de uma mensagem que o restaurante está fechado.
+**Requisito:** O sistema deve informar ao [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) através de uma mensagem que o [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) está fechado.
 
 **Conflito:** 
 > Martha: "Não é importante pois já existem aviso semelhantes pelo app. Por outro lado, pela experiência de usuário, seria mais que um 'would'."  
@@ -138,7 +139,7 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 <img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_15.png">
 
-**Requisito:** O sistema deve informar ao usuário a avaliação, a categoria, a distância de um restaurante e a média do tempo de entrega do prato.
+**Requisito:** O sistema deve informar ao [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) a [avaliação](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#avalia%C3%A7%C3%A3o), a [categoria](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#categoria), a distância de um [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) e a média do tempo de [entrega](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#entrega) do [prato](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato).
 
 **Conflito:** 
 > João: "Fator crucial para escolha do restaurante."  
@@ -151,7 +152,7 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 <img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_17.png">
 
-**Requisito:** O usuário deve ser capaz de comentar suas avaliações dos restaurantes.
+**Requisito:** O [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) deve ser capaz de comentar suas [avaliações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#avalia%C3%A7%C3%A3o) dos [restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante).
 
 **Conflito:** 
 > Bruno: "É um _feedback_ importante para o restaurante e também para o cliente."  
@@ -168,7 +169,7 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 <img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_18.png">
 
-**Requisito:** O usuário deve ser capaz de favoritar o restaurante.
+**Requisito:** O [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) deve ser capaz de favoritar o [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante).
 
 **Conflito:** 
 > Martha: "Não acho relevante."  
@@ -181,7 +182,7 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 <img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_19.png">
 
-**Requisito:** O usuário devidamente logado deve ser capaz de recomendar um restaurante, caso este não esteja cadastrado no sistema da seguinte forma: O usuário pode votar em algum restaurante já sugerido; O usuário pode recomendar um novo restaurante.
+**Requisito:** O [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) devidamente logado deve ser capaz de recomendar um [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante), caso este não esteja cadastrado no sistema da seguinte forma: O [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) pode votar em algum [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) já sugerido; O [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) pode recomendar um novo [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante).
 
 **Conflito:** 
 > Victor: "Aplicativo funcionava sem isso antes, não altera o bom funcionamento."  
@@ -194,7 +195,7 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 <img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_20.png">
 
-**Requisito:** O usuário deve ser capaz de cadastrar-se com a conta do Facebook.
+**Requisito:** O [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) deve ser capaz de cadastrar-se com a conta do Facebook.
 
 **Conflito:** 
 > Lucas: "Interfere muito na experiência do usuário. Um cadastro muito longo pode impedir que o usuário faça o se pedido, o que é algo considerável."  
@@ -207,7 +208,7 @@ Nesta página encontram-se os rastros da discussão realizada pelo grupo para de
 
 <img src="https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/requisitos_prints_plan-it-poker/Requisito_24.png">
 
-**Requisito:** O usuário deve ser capaz de efetuar pagamentos pelo aplicativo.
+**Requisito:** O [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) deve ser capaz de efetuar [pagamentos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pagamento) pelo [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo).
 
 **Conflito:**
 > Diego: "Muito importante."
