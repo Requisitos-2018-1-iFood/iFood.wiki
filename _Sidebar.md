@@ -10,7 +10,7 @@
 ---
 
 ### Módulo III - Engenharia de Requisitos - Elicitação
- * [Brainstorm](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Brainstorming)
+ * [Brainstorming](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Brainstorming)
  * [Protótipo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Prototipa%C3%A7%C3%A3o)
  * [Entrevistas](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Entrevistas)
  * [Questionário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Question%C3%A1rio)
