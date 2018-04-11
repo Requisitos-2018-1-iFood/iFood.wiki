@@ -2,7 +2,7 @@
 
 |         Data           |   Versão   |       Descrição     |        Nome       |
 |:----------------------:|:----------:|:-------------------:|:-----------------:|
-|       01/04/2018       | 1.0 | Criação do Documento | Paulo Victor Lopes |
+|       10/04/2018       | 1.0 | Criação do Documento | Paulo Victor Lopes |
 
 ## Modelagem
 
