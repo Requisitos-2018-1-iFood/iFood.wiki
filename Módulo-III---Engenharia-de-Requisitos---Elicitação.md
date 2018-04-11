@@ -24,7 +24,6 @@ que aprender a entender o máximo o cliente, seu conhecimento tático, suas reai
 * [Prototipação](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Prototipação)
 * [Entrevista](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Entrevista)
 * [Questionário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Questionário)
-* [Entrevista](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Entrevista)
 
 ### Técnicas de Priorização
 
