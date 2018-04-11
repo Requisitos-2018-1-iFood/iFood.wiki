@@ -7,7 +7,8 @@
 |09/04/2018|   0.2.1    |  Adição de mais cenários |  Martha Dantas                                         |
 |09/04/2018|   0.2.2    |  Adição de mais links com léxico |  João Vitor                                    |
 |09/04/2018|   0.3      |  Adição de sub cenários |  João Vitor                                              |
-|10/04/2018|   0.3.1    |  Adição de cenário e Sub Cenários | Martha Dantas                               |  
+|10/04/2018|   0.3.1    |  Adição de cenário e Sub Cenários | Martha Dantas                               |
+|10/04/2018|   0.4    |  Adição de links com léxico | Bruno Dantas                               |  
 
 ## Cenários Gerais
 
