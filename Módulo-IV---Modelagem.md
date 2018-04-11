@@ -16,6 +16,6 @@ Dessa forma devem ser valorizados modelos simples, claros, com notações adequa
 
 ### Propostas de Modelagem
 
-* [Cenário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Cenário)
-* [Léxico](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Léxico)
+* [Cenário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cenário)
+* [Léxico](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Léxico)
 
