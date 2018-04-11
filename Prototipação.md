@@ -4,8 +4,13 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |02/04/2018|   0.1    |  Adicionado Protótipos |  João Vitor  |
 |08/04/2018|   0.2    |  Adicionado textos aos protótipos |  João Vitor  |
+|10/04/2018|   1.0    |  Adicionado as atas de reuniões |  Bruno Dantas  |
 
+#### Pré-Rastreabilidade
 
+* [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Atas%20de%20reunioes/Ata%20de%20Reuni%C3%A3o%20-%20Prot%C3%B3tipo.pdf)
+
+---
 
 ## Prototipação
 
