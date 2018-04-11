@@ -8,7 +8,7 @@
 |09/04/2018|   0.2.2    |  Adição de mais links com léxico |  João Vitor                                    |
 |09/04/2018|   0.3      |  Adição de sub cenários |  João Vitor                                              |
 |10/04/2018|   0.3.1    |  Adição de cenário e Sub Cenários | Martha Dantas                               |
-|10/04/2018|   0.4    |  Adição de links com léxico | Bruno Dantas                               |  
+|10/04/2018|   0.4    |  Adição de links com léxico | Bruno Dantas, João Vitor                             |  
 
 ## Cenários Gerais
 
@@ -242,7 +242,7 @@
 
 
 ###### Sugerir Restaurantes
-| Título | Sugerir restaurante (via configurações do perfil perfil) |
+| Título | Sugerir restaurante (via configurações do perfil) |
 | -------- | ------------------------------------------------------------------------------- |
 | Objetivo | Sugerir um [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) não cadastrado para à rede do [iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo). Pode ser feito votando em algum que já foi sugerido mas ainda não foi cadastrado, ou fazendo uma nova sugestão. |
 | Contexto |  Local - Utilizando o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) <br/> Tempo - Qualquer tempo <br/> Pré condição 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) estar logado no sistema <br/> Pré Condição 2 - O [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) deve entrar na aba do [perfil](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#perfil) <br/> O [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) deve entrar na aba de [configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#configura%C3%A7%C3%B5es). <br/> Pós Condição 1 - O [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) sugerido deve estar na lista de sugeridos. |
