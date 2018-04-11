@@ -7,6 +7,12 @@
 |09/04/2018|   0.3    |  Acrescentando mais léxicos |  Bruno Dantas, João Vitor   |
 |10/04/2018|   0.4    |  Melhorando os léxicos, principalmente os impactos |  Bruno Dantas, João Vitor, Paulo Victor, Victor Gomide  |
 
+#### Pré-Rastreabilidade
+
+* [Ata de Reunião](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Atas%20de%20reunioes/Ata%20de%20Reuni%C3%A3o%20-%20Cen%C3%A1rio%20e%20L%C3%A9xico.pdf)
+
+---
+
 Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos utilizados nesta wiki durante o projeto IFood.
 
 ---
