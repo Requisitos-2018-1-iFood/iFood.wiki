@@ -33,7 +33,7 @@ Mostra todo fluxo geral que incorpora o iFood.
 ## RichPicture do Pagamento
 
 <p align="justify">
-Mostra o fluxo do [pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pagamento) feito pelo iFood.
+Mostra o fluxo do pagamento feito pelo iFood.
 </p>
 
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/RichPicture/RichPicture_final/RichPicture%200.4.2%20(Pagamento).jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/RichPicture/RichPicture_final/RichPicture%200.4.2%20(Pagamento).jpg)
@@ -41,7 +41,7 @@ Mostra o fluxo do [pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/w
 ## RichPicture do Pedido
 
 <p align="justify">
-Mostra o fluxo que um [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) deve fazer para efetivar o [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido).
+Mostra o fluxo que um usuário deve fazer para efetivar o pedido.
 </p>
 
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/RichPicture/RichPicture_final/RichPicture%200.4.3%20(Pedido).jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/RichPicture/RichPicture_final/RichPicture%200.4.3%20(Pedido).jpg)
