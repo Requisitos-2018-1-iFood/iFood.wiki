@@ -4,11 +4,13 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |07/04/2018|   0.1    |  Criação do documento |  Bruno Dantas, Diego Resende, João Vitor e Victor Gomide  |
 |08/04/2018|   0.2    |  Adição de mais cenários |  Bruno Dantas, Diego Resende, João Vitor e Victor Gomide |
-|09/04/2018|   0.2.1    |  Adição de mais cenários |  Martha Dantas                                         |
-|09/04/2018|   0.2.2    |  Adição de mais links com léxico |  João Vitor                                    |
-|09/04/2018|   0.3      |  Adição de sub cenários |  João Vitor                                              |
+|09/04/2018|   0.2.1    |  Adição de mais cenários |  Martha Dantas                                       |
+|09/04/2018|   0.2.2    |  Adição de mais links com léxico |  João Vitor                                  |
+|09/04/2018|   0.3      |  Adição de sub cenários |  João Vitor                                           |
 |10/04/2018|   0.3.1    |  Adição de cenário e Sub Cenários | Martha Dantas                               |
-|10/04/2018|   0.4    |  Adição de links com léxico e ata de reunião | Bruno Dantas, João Vitor                             |  
+|10/04/2018|   1.0    |  Adição de links com léxico e ata de reunião | Bruno Dantas, João Vitor           |  
+|12/04/2018|   1.1    |  Adição de novos cenários | João Vitor           |  
+
 
 #### Pré-Rastreabilidade
 
@@ -31,6 +33,23 @@
 | Exceção | 1 - Problema de conexão com a internet pelo [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) <br/> 2 - Problema no servidor pelo [iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) |
 
 <br/>
+
+
+###### Acessar o menu de configurações
+
+| Título    	| Acessar o menu de configurações |
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo | Acessar o menu de configurações do [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) |
+| Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário  <br/> Pré-condição 1 - Ter acesso a internet <br/> Pré-condição 2 - Ter o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) instalado no aparelho <br/> Pós condição 1 - Acesso ao menu de configurações com sucesso <br/>|
+| Atores | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) |
+| Recursos | 1 - Acesso à Internet |
+| Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) [acessa o aplicativo do iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#acessar-o-aplicativo-do-ifood)<br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) clica no ícone "Eu" <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) clica no botão "[configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#configura%C3%A7%C3%B5es)", que possui a forma de uma engrenagem. <br/> Menu de [configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#configura%C3%A7%C3%B5es) é acessado com sucesso|
+| Restrição | 1 - Conexão com a internet estável <br/> 2 - Memória disponível no aparelho |
+| Exceção | 1 - Problema de conexão com a internet pelo [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) <br/> 2 - Problema no servidor pelo [iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) |
+
+<br/>
+
+
 
 ###### Adicionar um prato ao carrinho
 
@@ -190,6 +209,23 @@
 | Exceção | 1 - Problema de conexão com a internet pelo [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) |
 
 <br/>
+
+
+###### Limpar histórico de busca
+
+| Título    	| Limpar histórico de busca |
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo | Retirar todas [buscas](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#busca) realizadas anteriormente da barra de [busca de restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#buscar-restaurante)|
+| Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário  <br/> Pré-condição 1 - Ter acesso a internet <br/> Pré-condição 2 - Ter o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) instalado no aparelho <br/> Pré-condição 4 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) já ter realizado alguma [busca de restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#buscar-restaurante) <br/> Pós condição 1 - Histórico de busca não possui nenhum restaurante na barra de [busca de restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#buscar-restaurante) <br/>|
+| Atores | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante)|
+| Recursos | 1 - Acesso à Internet <br> 2- Possuir o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) [iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) no celular |
+| Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou visitante [acessa menu de configurações] <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) seleciona a aba "Limpar histórico de busca" <br/> Histórico de busca é limpo com sucesso|
+| Restrição | 1 - Conexão com a internet estável |
+| Exceção | 1 - Problema de conexão com a internet pelo [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) |
+
+<br/>
+
+
 
 ###### Perfil
 
