@@ -110,6 +110,23 @@
 
 <br/>
 
+
+###### Configurar outras notificações
+
+| Título    	| Configurar outras notificações |
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo | Configurar outras notificações do [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo)|
+| Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário  <br/> Pré-condição 1 - Ter acesso a internet <br/> Pré-condição 2 - Ter o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) instalado no aparelho <br/> <br/> Pós condição 1 - Outras notificações são ativadas ou desativadas<br/>|
+| Atores | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio)|
+| Recursos | 1 - Acesso à Internet <br> 2- Possuir o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) [iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) no celular |
+| Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) [acessa menu de configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#acessar-o-menu-de-configura%C3%A7%C3%B5es) <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) seleciona a aba "Outras notificações" <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ativa ou desativa as notificações de novidades <br/> Outras notificações são ativadas ou desativadas com sucesso|
+| Restrição | 1 - Conexão com a internet estável |
+| Exceção | 1 - Problema de conexão com a internet pelo [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) |
+
+<br/>
+
+
+
 ###### Descobrir
 
 | Título    	| Acessar o Descobrir |
@@ -216,7 +233,7 @@
 | Título    	| Limpar histórico de busca |
 | -------- | ----------------------------------------------------------------------------- |
 | Objetivo | Retirar todas [buscas](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#busca) realizadas anteriormente da barra de [busca de restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#buscar-restaurante)|
-| Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário  <br/> Pré-condição 1 - Ter acesso a internet <br/> Pré-condição 2 - Ter o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) instalado no aparelho <br/> Pré-condição 4 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) já ter realizado alguma [busca de restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#buscar-restaurante) <br/> Pós condição 1 - Histórico de busca não possui nenhum restaurante na barra de [busca de restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#buscar-restaurante) <br/>|
+| Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário  <br/> Pré-condição 1 - Ter acesso a internet <br/> Pré-condição 2 - Ter o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) instalado no aparelho <br/> Pré-condição 3 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) já ter realizado alguma [busca de restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#buscar-restaurante) <br/> Pós condição 1 - Histórico de busca não possui nenhum restaurante na barra de [busca de restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#buscar-restaurante) <br/>|
 | Atores | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante)|
 | Recursos | 1 - Acesso à Internet <br> 2- Possuir o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) [iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) no celular |
 | Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou visitante [acessa menu de configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#acessar-o-menu-de-configura%C3%A7%C3%B5es) <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) seleciona a aba "Limpar histórico de busca" <br/> Histórico de busca é limpo com sucesso|
