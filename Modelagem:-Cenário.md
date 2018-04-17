@@ -11,6 +11,7 @@
 |10/04/2018|   1.0    |  Adição de links com léxico e ata de reunião | Bruno Dantas, João Vitor           |  
 |12/04/2018|   1.1    |  Adição de novos cenários | João Vitor           |  
 |17/04/2018|   1.2    | Adição de novos cenários | Bruno Dantas |
+|17/04/2018|   1.2    | Adição de novos cenários | João Vitor |
 
 
 #### Pré-Rastreabilidade
