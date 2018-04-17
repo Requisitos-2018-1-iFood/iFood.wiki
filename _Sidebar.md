@@ -26,6 +26,7 @@
 ### [Módulo IV - Modelagem](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Módulo-IV---Modelagem)
  * [Cénario](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio)
  * [Léxico](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico)
+ * [Especificação de caso de uso](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
 ---
 
 ### Módulo V - Análise
