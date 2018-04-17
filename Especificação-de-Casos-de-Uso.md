@@ -2,7 +2,7 @@
 
 |    Data    |  Versão |        Descrição       |        Autores          |
 |:----------:|:-------:|:----------------------:|:-----------------------:|
-|  17/04/2018  | 0.1 | Abertura do documento | Diego Resende, Victor Alves  |
+|  17/04/2018  | 0.1 | Abertura do documento | João Vitor  |
 
 ## Índice
 <ol>
