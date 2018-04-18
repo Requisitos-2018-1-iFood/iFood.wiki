@@ -31,16 +31,16 @@ ___
 ___
 
 ## 1. <a name="1">Introdução</a>
-<p align = "justify">Este documento captura os requisitos de qualidade relacionados ao aplicativo IFOOD que não foram contemplados nas Especificação de Casos de Uso.</p>
+<p align = "justify">Este documento captura os requisitos de qualidade relacionados ao [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) IFOOD que não foram contemplados nas Especificação de Casos de Uso.</p>
 
 
 ### <a name="1_1">1.1 Finalidade</a>
 
-<p align = "justify">A finalidade deste documento é definir os requisitos de qualidade para o aplicativo. Em conjunto com as  Especificação de Casos de Uso essas especificações possuem um conjunto mais completo de requisitos do aplicativo.</p>
+<p align = "justify">A finalidade deste documento é definir os requisitos de qualidade para o [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo). Em conjunto com as  Especificação de Casos de Uso essas especificações possuem um conjunto mais completo de requisitos do aplicativo.</p>
 
 ### <a name="1_2">1.2 Escopo</a>
 
-<p align = "justify">Este artefato documenta  as especificações relacionadas ao aplicativo, que objetiva, principalmente, facilitar e agilizar a comunicação entre clientes e restaurantes que oferecem entregas em domicílio</p>
+<p align = "justify">Este artefato documenta  as especificações relacionadas ao aplicativo, que objetiva, principalmente, facilitar e agilizar a comunicação entre usuários e restaurantes que oferecem entregas em domicílio</p>
 
 ### 1.3 <a name="1_3">Definições, Acrônimos e Abreviações</a>
 
@@ -102,6 +102,18 @@ O aplicativo deve funcionar nos seguintes sistemas operacionais:
 
 
 ### 8.1  <a name="8_1">Interface do Usuário</a>
+* Lista de Restaurantes
+* Descobrir Promoções e Restaurantes
+* Filtros Personalizados
+* Busca de Restaurantes
+* Login de Usuário 
+* Cadastro de Usuário
+* Configurações de Perfil de Usuário
+* Adicionar prato ao Carrinho
+* Efetuar Pedido
+* Efetuar Pagamento 
+* Status de Pedido Realizado
+* Perfil de Restaurante
 
 ### 8.2  <a name="8_2">Interface de Hardware</a>
 * Smarthphones
