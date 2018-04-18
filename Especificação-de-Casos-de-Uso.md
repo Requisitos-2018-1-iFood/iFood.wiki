@@ -6,21 +6,20 @@
 |  17/04/2018  | 0.2 | Adicionando as especificações dos casos de uso  | Lucas Gomes  |
 
 ## Índice
-<ol>
-  <li>[UC01 - Cadastrar-se no iFood.](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#1-uc01---cadastrar-se-no-ifood)</li>
-  <li>[UC02 - Visualizar o descobrir.](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#2-uc02---visualizar-o-descobrir)</li>
-  <li>[UC03 - Visualizar o Menu de Configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#3-uc03---visualizar-o-menu-de-configura%C3%A7%C3%B5es)</li>
-  <li>[UC04 - Buscar restaurante ou prato](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#4-uc04---buscar-restaurante-ou-prato)</li>
-  <li>[UC05 - Configurar outras notificações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#5-uc05---configurar-outras-notifica%C3%A7%C3%B5es)</li>
-  <li>[UC06 - Visualizar avaliações de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#6-uc06---visualizar-avalia%C3%A7%C3%B5es-de-restaurantes)</li>
-  <li>[UC07 - Sugerir restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#7-uc07---sugerir-restaurante)</li>
-  <li>[UC08 - Recomendar restaurante (via lista de restaurantes)](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#8-uc08--recomendar-restaurantevia-lista-de-restaurantes)</li>
-  <li>[UC09 - Adicionar restaurante aos favoritos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#9-uc09---adicionar-um-restaurante-aos-favoritos)</li>
-  <li>[UC10 - Trocar endereço](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#10-uc10---trocar-endere%C3%A7o)</li>
-  <li>[UC11 - Adicionar um prato ao carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#11-uc11---adicionar-um-prato-ao-carrinho)</li>
-  <li>[UC12 - Realizar Pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#12-uc12--realizar-pedido)</li>
-  <li>[UC13 - Realizar Pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#13-uc13---realizar-pagamento)</li>
-</ol>
+
+  [UC01 - Cadastrar-se no iFood.](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#1-uc01---cadastrar-se-no-ifood)
+  [UC02 - Visualizar o descobrir.](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#2-uc02---visualizar-o-descobrir)
+  [UC03 - Visualizar o Menu de Configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#3-uc03---visualizar-o-menu-de-configura%C3%A7%C3%B5es)
+  [UC04 - Buscar restaurante ou prato](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#4-uc04---buscar-restaurante-ou-prato)
+  [UC05 - Configurar outras notificações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#5-uc05---configurar-outras-notifica%C3%A7%C3%B5es)
+  [UC06 - Visualizar avaliações de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#6-uc06---visualizar-avalia%C3%A7%C3%B5es-de-restaurantes)</li>
+  [UC07 - Sugerir restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#7-uc07---sugerir-restaurante)
+ [UC08 - Recomendar restaurante (via lista de restaurantes)](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#8-uc08--recomendar-restaurantevia-lista-de-restaurantes)
+  [UC09 - Adicionar restaurante aos favoritos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#9-uc09---adicionar-um-restaurante-aos-favoritos)
+  [UC10 - Trocar endereço](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#10-uc10---trocar-endere%C3%A7o)
+  [UC11 - Adicionar um prato ao carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#11-uc11---adicionar-um-prato-ao-carrinho)
+  [UC12 - Realizar Pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#12-uc12--realizar-pedido)
+  [UC13 - Realizar Pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#13-uc13---realizar-pagamento)
 
 ## 1. UC01 - Cadastrar-se no iFood
 ### 1.1 Descrição
