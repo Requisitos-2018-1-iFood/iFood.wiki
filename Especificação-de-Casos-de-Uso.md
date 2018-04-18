@@ -51,17 +51,18 @@ Este caso de uso refere-se ao acesso do filtro descobrir pelo [visitante]() ou [
 - Visualização da lista sugerida pelo iFood com o filtro descobrir
 
 ### Fluxo principal
-
-    1. Visitante acessa o aplicativo do iFood
-    2. Visitante clica no menu ícone "Descobrir"
-    3. Visitante é redirecionado para lista sugerida pelo iFood com o filtro descobrir[FE01]
-
+<ol>
+  <li>Visitante acessa o aplicativo do iFood.</li>
+  <li>Visitante clica no menu ícone "Descobrir".</li>
+  <li>Visitante é redirecionado para lista sugerida pelo iFood com o filtro descobrir[FE01].</li>
+</ol>
 <br />
 
 ### Fluxo de Exceção (FE01) - Lista sugerida pelo iFood não é mostrada corretamente
-
-    1. Visitante recarrega aplicativo. 
-    2. Volta para o passo 2 do fluxo principal
+<ol>
+  <li>Visitante recarrega aplicativo.</li>
+  <li>Volta para o passo 2 do fluxo principal.</li>
+</ol>
 
 <br />
 <br />
