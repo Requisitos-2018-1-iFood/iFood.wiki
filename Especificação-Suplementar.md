@@ -31,16 +31,16 @@ ___
 ___
 
 ## 1. <a name="1">Introdução</a>
-<p align = "justify">Este documento captura os requisitos de qualidade relacionados ao [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) IFOOD que não foram contemplados nas Especificação de Casos de Uso.</p>
+Este documento captura os requisitos de qualidade relacionados ao [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) IFOOD que não foram contemplados nas Especificação de Casos de Uso.
 
 
 ### <a name="1_1">1.1 Finalidade</a>
 
-<p align = "justify">A finalidade deste documento é definir os requisitos de qualidade para o [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo). Em conjunto com as  Especificação de Casos de Uso essas especificações possuem um conjunto mais completo de requisitos do aplicativo.</p>
+A finalidade deste documento é definir os requisitos de qualidade para o [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo). Em conjunto com as  Especificação de Casos de Uso essas especificações possuem um conjunto mais completo de requisitos do [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo).
 
 ### <a name="1_2">1.2 Escopo</a>
 
-<p align = "justify">Este artefato documenta  as especificações relacionadas ao aplicativo, que objetiva, principalmente, facilitar e agilizar a comunicação entre usuários e restaurantes que oferecem entregas em domicílio</p>
+Este artefato documenta  as especificações relacionadas ao [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo), que objetiva, principalmente, facilitar e agilizar a comunicação entre usuários e [restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) que oferecem entregas em domicílio.
 
 ### 1.3 <a name="1_3">Definições, Acrônimos e Abreviações</a>
 
@@ -68,24 +68,24 @@ Os requisitos funcionais são capturados através das Especificação de Casos d
 
 ### 3.1  <a name="3_1"> Requisito de Usabilidade Um</a>
 
-<p align = "justify">O usuário deve possuir conhecimento prévios sobre como utilizar smartphones.</p>
+O usuário deve possuir conhecimento prévios sobre como utilizar Smartphone.
 
 
 ## 4. <a name="4">Confiabilidade</a>
 
- * O aplicativo deverá garantir a privacidade dos dados bancário e pessoais de seus usuários.
- * O aplicativo não pode permitir que os dados armazenados sejam acessados por terceiros.
- * Falhas deve ser minimizado ao máximo pelo aplicativo, visando o menor dano aos usuários.
- * O aplicativo não deve informar dados equivocados aos usuários.
- * O aplicativo deve está disponível 24 horas por dia, 7 dias na semana.
+ * O [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) deverá garantir a privacidade dos dados bancário e pessoais de seus usuários.
+ * O [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) não pode permitir que os dados armazenados sejam acessados por terceiros.
+ * Falhas deve ser minimizado ao máximo pelo [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo), visando o menor dano aos usuários.
+ * O [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) não deve informar dados equivocados aos usuários.
+ * O [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) deve está disponível 24 horas por dia, 7 dias na semana.
 
 ## 5. <a name="5">Desempenho</a>
-* O tempo de resposta  do aplicativo deve ser mínimo possível.
-* O aplicativo deve suportar múltiplos acessos simultâneos.
+* O tempo de resposta  do [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) deve ser mínimo possível.
+* O [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) deve suportar múltiplos acessos simultâneos.
 * A Atualização de status deve ter tempo máximo de 1 segundo.
 
 ## 6. <a name="6">Suportabilidade</a>
-O aplicativo deve funcionar nos seguintes sistemas operacionais:
+O [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) deve funcionar nos seguintes sistemas operacionais:
 * Android.
 * IOS 9.0 ou superior.
 * Windows phone 8.
@@ -93,19 +93,19 @@ O aplicativo deve funcionar nos seguintes sistemas operacionais:
 
 ## <a name="7">7. Restrições de Design</a>
 
-<p align = "justify"> O aplicativo deve ser responsivo, ou seja,  ajustável a diferentes resoluções e tamanho de tela.</p>
+O [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) deve ser responsivo, ou seja,  ajustável a diferentes resoluções e tamanho de tela.
 
 
 ## 8. <a name="8">Interfaces</a>
 
-<p align = "justify">Esta seção define as interfaces que devem ser suportadas pelo aplicativo.</p>
+Esta seção define as interfaces que devem ser suportadas pelo [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo).
 
 
 ### 8.1  <a name="8_1">Interface do Usuário</a>
-* Lista de Restaurantes
-* Descobrir Promoções e Restaurantes
+* Lista de [restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante)
+* Descobrir Promoções e [restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante)
 * Filtros Personalizados
-* Busca de Restaurantes
+* Busca de [restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante)
 * Login de Usuário 
 * Cadastro de Usuário
 * Configurações de Perfil de Usuário
@@ -113,7 +113,7 @@ O aplicativo deve funcionar nos seguintes sistemas operacionais:
 * Efetuar Pedido
 * Efetuar Pagamento 
 * Status de Pedido Realizado
-* Perfil de Restaurante
+* Perfil de [restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante)
 
 ### 8.2  <a name="8_2">Interface de Hardware</a>
 * Smarthphones
@@ -131,4 +131,4 @@ O aplicativo deve funcionar nos seguintes sistemas operacionais:
 
 ## 9. <a name="9">Observações Legais, de Copyright e Outros</a>
 
-<p align = "justify">Os restaurantes que disponibilizam seus serviços no aplicativo estão sujeitos a legislação do Cadastro Nacional da Pessoa Jurídica(CNPJ).</p>
+Os [restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) que disponibilizam seus serviços no [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) estão sujeitos a legislação do Cadastro Nacional da Pessoa Jurídica(CNPJ).
