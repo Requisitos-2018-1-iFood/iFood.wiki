@@ -49,15 +49,15 @@ ___
 ### <a name="1_4">1.4 Referências</a>
 
 Projeto de Software Floricultura Beija-Flor. Especificação  Suplementar do PHP	Software Company. Disponível em:
-<https://aprender.ead.unb.br/pluginfile.php/409518/mod_resource/content/1/Especificacao_Suplementar_Exemplo.pdf>. Acesso em: 17 de Abril de 2018.
+[Especificação Suplementar Exemplo](https://aprender.ead.unb.br/pluginfile.php/409518/mod_resource/content/1/Especificacao_Suplementar_Exemplo.pdf). Acesso em: 17 de Abril de 2018.
 
 RODRIGUES, Natália; BORGES,	Felipe; NOBREGA, Mateus; da SILVA Guilherme. Especificação Suplementar. Disponível em:
-<https://github.com/fga-gpp-mds/2017.2-Receita-Mais/wiki/Especifica%C3%A7%C3%A3o-Suplementar>. Acesso em: 17 de Abril de 2018.
+[Receita-Mais](https://github.com/fga-gpp-mds/2017.2-Receita-Mais/wiki/Especifica%C3%A7%C3%A3o-Suplementar). Acesso em: 17 de Abril de 2018.
 
 
 ## 2. <a name="2">Funcionalidade</a>
 
-<p align = "justify">Os requisitos funcionais são capturados através das Especificação de Casos de Uso e estão, assim como os requisitos não funcionais especificados e listados, no artefato [Moscow](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Prioriza%C3%A7%C3%A3o-de-requisitos---Moscow).</p>
+Os requisitos funcionais são capturados através das Especificação de Casos de Uso e estão, assim como os requisitos não funcionais especificados e listados, no artefato [Moscow](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Prioriza%C3%A7%C3%A3o-de-requisitos---Moscow#requisitos-n%C3%A3o-funcionais).
 
 
 ## 3. <a name="3">Usabilidade</a>
