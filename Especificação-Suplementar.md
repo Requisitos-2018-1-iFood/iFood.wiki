@@ -57,7 +57,7 @@ RODRIGUES, Natália; BORGES,	Felipe; NOBREGA, Mateus; da SILVA Guilherme. Especi
 
 ## 2. <a name="2">Funcionalidade</a>
 
-<p align = "justify">Os requisitos funcionais são capturados através das Especificação de Casos de Uso e estão, assim como os requisitos não funcionais especificados e listados, no artefato [Moscow]().</p>
+<p align = "justify">Os requisitos funcionais são capturados através das Especificação de Casos de Uso e estão, assim como os requisitos não funcionais especificados e listados, no artefato [Moscow](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Prioriza%C3%A7%C3%A3o-de-requisitos---Moscow).</p>
 
 
 ## 3. <a name="3">Usabilidade</a>
