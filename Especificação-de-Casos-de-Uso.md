@@ -30,3 +30,38 @@ Visitante.
   <li>Visitante permite o iFood a utilizar suas informações do Facebook. </li>
   <li>Visitante é redirecionado para seu perfil.</li>
 </ol>
+
+## Índice
+<ol>
+  <li>UC02 - Visualizar o descobrir.</li>
+</ol>
+
+## 2. UC02 - Visualizar o descobrir
+### 2.1 Descrição 
+Este caso de uso refere-se ao acesso do filtro descobrir pelo [visitante]() ou [usuário]().
+
+### 2.2 Ator
+[Visitante]()/[usuário]()
+
+### Pré-condições
+- Possuir o aplicativo do iFood instalado
+- Conexão estável com a internet
+
+### Pós-condições
+- Visualização da lista sugerida pelo iFood com o filtro descobrir
+
+### Fluxo principal
+
+    1. Visitante acessa o aplicativo do iFood
+    2. Visitante clica no menu ícone "Descobrir"
+    3. Visitante é redirecionado para lista sugerida pelo iFood com o filtro descobrir[FE01]
+
+<br />
+
+### Fluxo de Exceção (FE01) - Lista sugerida pelo iFood não é mostrada corretamente
+
+    1. Visitante recarrega aplicativo. 
+    2. Volta para o passo 2 do fluxo principal
+
+<br />
+<br />
