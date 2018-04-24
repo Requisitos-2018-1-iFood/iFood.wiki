@@ -21,11 +21,6 @@ Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Da
 | FT01 | Lista de restaurantes | US01, US02, US03   |  
 
 ---
-## Features
-|  ID  | Descrição | User stories relacionadas |
-| ---- | --------- | ------------------------- |
-| FT02 | [Realizar um pedido]() | US04, US05   |
-
 #### - Como um usuário, eu desejo realizar um pedido para receber uma refeição no local onde desejo.
 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
