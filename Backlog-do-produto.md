@@ -11,14 +11,12 @@
       <td> 23/04/2018 </td>
       <td> 0.1 </td>
       <td> Criação do Documento e adição de user stories </td>
-      
-        <table>
-<tbody>
-          <td> João Vitor </td>
-          <td> Paulo Victor </td>
-</tbody>
-        </table>
-      
+      <td>
+        <ul>
+          <li> João Vitor </li>
+          <li> Paulo Victor </li>
+        </ul>
+      </td>
     </tr>
   </tbody>
 </table>
