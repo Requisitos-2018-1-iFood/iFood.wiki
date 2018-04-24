@@ -12,10 +12,12 @@
       <td> 0.1 </td>
       <td> Criação do Documento e adição de user stories </td>
       <td>
-        <ul>
-          <li> João Vitor </li>
-          <li> Paulo Victor </li>
-        </ul>
+        <table>
+<tbody>
+          <td> João Vitor </td>
+          <td> Paulo Victor </td>
+</tbody>
+        </table>
       </td>
     </tr>
   </tbody>
