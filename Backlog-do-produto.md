@@ -24,4 +24,23 @@ Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Da
 ## Features
 |  ID  | Descrição | User stories relacionadas |
 | ---- | --------- | ------------------------- |
+| FT02 | [Realizar um pedido]() | US04, US05   |
+
+#### - Como um usuário, eu desejo realizar um pedido para receber uma refeição no local onde desejo.
+
+|ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
+| - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
+| US04| Realizar um pedido | usuário | adicionar um prato ao carrinho | poder realizar o seu pagamento e finalizar o pedido| | Alta | Não implementado |
+| US05 | Realizar um pedido | usuário | realizar pagamento | poder receber o prato adicionado ao carrinho anteriormente | | Alta | Não implementado |
+
+##### _Features envolvidas_
+|  ID  | Descrição | User stories relacionadas |
+| ---- | --------- | ------------------------- |
+| FT02 | [Realizar um pedido]() | US04, US05 |  
+
+---
+## Features
+|  ID  | Descrição | User stories relacionadas |
+| ---- | --------- | ------------------------- |
 | FT01 | [Lista de restaurantes]() | US01, US02, US03   |
+| FT02 | [Realizar um pedido]() | US04, US05 |  
