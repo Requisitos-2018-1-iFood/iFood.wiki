@@ -1,25 +1,4 @@
 ### Histórico de Revisões
-<table>
-  <tbody>
-    <tr>
-      <th> Data </th>
-      <th> Versão </th>
-      <th> Descrição </th>
-      <th> Autor </th>
-    </tr>
-    <tr>
-      <td> 23/04/2018 </td>
-      <td> 0.1 </td>
-      <td> Criação do Documento e adição de user stories </td>
-      <td>
-        <ul>
-          <li> João Vitor </li>
-          <li> Paulo Victor </li>
-        </ul>
-      </td>
-    </tr>
-  </tbody>
-</table>
 
 | Data       | Versão | Descrição            | Autor             |
 |:----------:|:------:|:--------------------:|:-----------------:|
