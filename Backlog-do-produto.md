@@ -20,6 +20,7 @@
     </tr>
   </tbody>
 </table>
+
 | Data       | Versão | Descrição            | Autor             |
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 23/04/2018 | 0.1 | Criação do Documento e adição de user stories  |João Vitor |
