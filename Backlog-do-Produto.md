@@ -4,6 +4,7 @@
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 23/04/2018 | 0.1 | Criação do documento e primeiras user stories  | João Vitor |
 | 24/04/2018 | 0.2 | Adição de user stories  | Bruno Dantas, João Vitor, Martha Dantas, Victor Gomide, Diego Resende, Paulo Lopes, Lucas Gomes |
+| 25/04/2018 | 0.2 | reescrevendo user stories  | Martha Dantas |
 
 Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Dantas, Victor Gomide, Paulo Lopes
 
@@ -105,7 +106,7 @@ Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Da
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | 
 | US32 | Cardápio | usuário/visitante | visualizar a lista de pratos que o restaurante oferece | escolher o que pedir | Alta | Não implementado |
 | US33 | Cardápio | usuário/visitante | realizar uma busca de um prato | poder agilizar minha escolha de pedido| Média | Não implementado |
-| US34 | Cardápio | usuário/visitante | visualizar as informações do prato | poder ter conhecimento do que vem no prato e do preço dele | Alto | Não implementado |
+| US34 | Cardápio | usuário/visitante | visualizar as informações de um prato | ter conhecimento de seus ingredientes e do seu preço| Alto | Não implementado |
 | US35 | Perfil de Restaurante | usuário/visitante | visualizar as avaliações dos usuários que fizeram pedidos daquele restaurante | poder saber se o restaurante tem um bom feedback, para facilitar a escolha | Alto | Não implementado |
 | US36 | Perfil de Restaurante| usuário/visitante | visualizar as informações de um restaurante | saber seu horário de funcionamento, formas de pagamento e descrição | Média | Não implementado |
 | US37 | Perfil de Restaurante | usuário/visitante | visualizar as informações gerais do restaurante | saber das informações relevantes | Média | Não implementado |
