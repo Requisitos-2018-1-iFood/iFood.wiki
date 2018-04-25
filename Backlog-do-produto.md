@@ -3,11 +3,11 @@
 | Data       | Versão | Descrição            | Autor             |
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 23/04/2018 | 0.1 | Criação do documento e primeiras user stories  | João Vitor |
-| 24/04/2018 | 0.2 | Adição de user stories  | Bruno Dantas, João Vitor, Martha Dantas, Victor Gomide, Diego Resende, Paulo Vitor, Lucas Gomes |
+| 24/04/2018 | 0.2 | Adição de user stories  | Bruno Dantas, João Vitor, Martha Dantas, Victor Gomide, Diego Resende, Paulo Lopes, Lucas Gomes |
 
-Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Dantas, Victor Gomide
+Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Dantas, Victor Gomide, Paulo Lopes
 
-## Épicos e suas user stories
+## Épicos e User Stories
 #### Como um usuário, eu desejo ter uma lista de restaurantes para poder visualizá-los e realizar um pedido mais tarde.
 
 |ID | Tema | Eu, como | Desejo | Para | Prioridade | Status |
