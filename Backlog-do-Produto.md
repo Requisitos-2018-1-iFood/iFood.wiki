@@ -16,7 +16,7 @@ Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Da
 | US01| Lista de restaurantes | usuário | adicionar restaurante aos favoritos | poder visualizar restaurantes de minha preferência com maior facilidade | | Baixa | Não implementado |
 | US02 | Lista de restaurantes | visitante e/ou usuário | visualizar a lista de restaurantes | poder visualizar qual restaurante irei realizar um pedido | | Alta | Não implementado |
 | US03 | Lista de restaurantes | visitante | sugerir restaurante para o iFood | a inclusão de um novo restaurante no iFood | | Baixa | Não implementado |
-| US04 | Lista de restaurantes | visitante/usuário | visualizar, na lista de restaurantes, apenas os restaurante nas proximidades | para assegurar que meu pedido será atendido | utiliza a localização fornecida pelo usuário| Alta | Não implementado |
+| US04 | Lista de restaurantes | visitante/usuário | visualizar, na lista de restaurantes, apenas os restaurantes das proximidades| para assegurar que meu pedido será atendido | utiliza a localização fornecida pelo usuário| Alta | Não implementado |
 | US05 | Lista de restaurantes | visitante/usuário | saber quais restaurantes estão abertos | realizar meu pedido | utiliza horário de funcionamento dos restaurantes | Alta | Não implementado |
 
 ##### _Features envolvidas_
