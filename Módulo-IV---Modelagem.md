@@ -18,6 +18,8 @@ Dessa forma devem ser valorizados modelos simples, claros, com notações adequa
 
 * [Cenário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cenário)
 * [Léxico](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Léxico)
+* [Especificação de Casos de Uso](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especificação-de-Casos-de-Uso)
 * [Backlog do Produto](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto)
+
 
 
