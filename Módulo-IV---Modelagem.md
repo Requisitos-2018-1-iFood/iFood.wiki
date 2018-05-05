@@ -3,6 +3,7 @@
 |         Data           |   Versão   |       Descrição     |        Nome       |
 |:----------------------:|:----------:|:-------------------:|:-----------------:|
 |       10/04/2018       | 1.0 | Criação do Documento | Paulo Victor Lopes |
+|       05/05/2018       | 1.1 | Adicionando mais propostas | Paulo Victor Lopes|
 
 ## Modelagem
 
@@ -19,6 +20,8 @@ Dessa forma devem ser valorizados modelos simples, claros, com notações adequa
 * [Cenário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cenário)
 * [Léxico](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Léxico)
 * [Especificação de Casos de Uso](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especificação-de-Casos-de-Uso)
+* [Especificação Suplementar](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especificação-Suplementar)
+* [UML](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/UML)
 * [Backlog do Produto](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto)
 
 
