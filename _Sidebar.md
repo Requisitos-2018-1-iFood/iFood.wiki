@@ -30,6 +30,7 @@
  * [Especificação de caso de uso](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
  * [Especificação Suplementar](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
  * [UML](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/UML)
+ * [NFR Framework](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework)
  
 ---
 
