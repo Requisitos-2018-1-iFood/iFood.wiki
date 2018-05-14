@@ -1,0 +1,44 @@
+### Histórico de Revisões
+
+|   Data   |  Versão  |        Descrição       |          Autor(es)          |
+|:--------:|:--------:|:----------------------:|:---------------------------:|
+|14/05/2018|   0.1    |  Criação do documento | Bruno Dantas, Diego Resende, João Vitor, Martha Dantas, Paulo Victor, Victor Gomide  |
+|14/05/2018|   0.2    | Adição do diagrama sd do istar | Bruno Dantas |
+
+<br />
+<p align="justify"> De acordo com a metodologia iStar, os requisitos foram classificados como "Objetivos". Esses objetivos foram divididos entre Hardgoals e Softgoals.
+Os Hardgoals são definidos como objetivos binários, ou seja, objetivos que são ou não cumpridos, sem nenhum tipo de contestação. 
+Já os softgoals tem um viés mais subjetivo, de modo que o seu cumprimento possa ser discutido e reavaliado por diferentes pontos de vista.
+Ambos foram obtidos por meio de observação participativa e introspecção.
+</p>
+
+---
+
+# Ifood
+
+### Hardgols
+
+* Conta seja criada por um visitante.
+* Localização seja selecionada pelo visitante/usuário.
+* Restaurante seja escolhido pelo visitante/usuário.
+* Prato seja escolhido pelo visitante/usuário.
+* Adicional ser selecionado pelo visitante/usuário.
+* Prato ser adicionado ao carrinho pelo visitante/usuário.
+* Pagamento seja realizado pelo usuário.
+* Pedido ser entregue pelo restaurante.
+
+### Softgols
+
+* Sistema de localização seja preciso.
+* Sistema tenha uma vasta lista de adicionais.
+* Sistema tenha segurança dos dados bancários.
+* Restaurante tenha velocidade na entrega do pedido.
+* Sistema tenha diversidade na lista de restaurantes. 
+
+---
+
+## Diagramas I*
+
+### Diagrama de Dependência I*
+
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/istar.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/istar.jpg)
