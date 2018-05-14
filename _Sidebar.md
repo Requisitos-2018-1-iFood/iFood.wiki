@@ -31,6 +31,7 @@
  * [Especificação Suplementar](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
  * [UML](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/UML)
  * [NFR Framework](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework)
+ * [iStar](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/istar)
  
 ---
 
