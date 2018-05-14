@@ -23,6 +23,5 @@ Dessa forma devem ser valorizados modelos simples, claros, com notações adequa
 * [Especificação Suplementar](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especificação-Suplementar)
 * [UML](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/UML)
 * [Backlog do Produto](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto)
-
-
-
+* [NFR Framework](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework)
+* [iStar](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/istar)
