@@ -16,7 +16,7 @@ Ambos foram obtidos por meio de observação participativa e introspecção.
 
 # Ifood
 
-### Hardgols
+### Hardgoals
 
 * Conta seja criada por um visitante.
 * Localização seja selecionada pelo visitante/usuário.
@@ -27,7 +27,7 @@ Ambos foram obtidos por meio de observação participativa e introspecção.
 * Pagamento seja realizado pelo usuário.
 * Pedido ser entregue pelo restaurante.
 
-### Softgols
+### Softgoals
 
 * Sistema de localização seja preciso.
 * Sistema tenha uma vasta lista de adicionais.
