@@ -4,6 +4,7 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |14/05/2018|   0.1    |  Criação do documento | Bruno Dantas, Diego Resende, João Vitor, Martha Dantas, Paulo Victor, Victor Gomide  |
 |14/05/2018|   0.2    | Adição do diagrama sd do istar | Bruno Dantas |
+|16/05/2018|   0.3    | Adição de novas versões dos documentos | João Vitor |
 
 <br />
 <p align="justify"> De acordo com a metodologia iStar, os requisitos foram classificados como "Objetivos". Esses objetivos foram divididos entre Hardgoals e Softgoals.
