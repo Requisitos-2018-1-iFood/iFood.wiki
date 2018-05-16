@@ -48,6 +48,21 @@ Ambos foram obtidos por meio de observação participativa e introspecção.
 
 ### Strategic Rationale Model (SR)
 
+
+## Strategic Rationale Model Visitante(SR)
+
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR%20Visitante.PNG">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR%20Visitante.PNG)
+
+## Strategic Rationale Model Usuário(SR)
+
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR_User.PNG">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR_User.PNG)
+
+## Strategic Rationale Model Restaurante(SR)
+
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR_Restaurante.PNG">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR_Restaurante.PNG)
+
+## Strategic Rationale Model Geral(SR)
+
 [Versão 1.0](https://user-images.githubusercontent.com/12221656/40012722-ed46e172-5781-11e8-9c2e-ed55d5dd1c7b.jpg)
 
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/goalModel1_1.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/goalModel1_1.png)
