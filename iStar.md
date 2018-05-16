@@ -41,8 +41,13 @@ Ambos foram obtidos por meio de observação participativa e introspecção.
 
 ### Diagrama de Dependência I*
 
-[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/istar.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/istar.jpg)
+[Versão 1.0](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/istar.jpg)
+
+![istar_sr](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/istar1.1.jpg)
+
 
 ### Strategic Rationale Model (SR)
 
-![istar_sr](https://user-images.githubusercontent.com/12221656/40012722-ed46e172-5781-11e8-9c2e-ed55d5dd1c7b.jpg)
+[Versão 1.0](https://user-images.githubusercontent.com/12221656/40012722-ed46e172-5781-11e8-9c2e-ed55d5dd1c7b.jpg)
+
+![istar_sr](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/goalModel1.1.png)
