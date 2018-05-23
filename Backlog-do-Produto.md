@@ -11,7 +11,7 @@ Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Da
 ## Épicos e User Stories
 #### Como um [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio), eu desejo ter uma [lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#lista-de-restaurante) para poder visualizá-los e realizar um [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) mais tarde.
 
-|ID | Feature | Eu, como | Desejo | Para | Notas | Prioridade | Status |
+|ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
 | US01| [lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#lista-de-restaurante) | [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) | adicionar [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) aos favoritos | poder visualizar  [restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) de minha preferência com maior facilidade | | Baixa | Não implementado |
 | US02 | [lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#lista-de-restaurante) | [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) e/ou [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) | visualizar a [lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#lista-de-restaurante) | poder visualizar qual  [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) irei realizar um [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido)| | Alta | Não implementado |
@@ -27,7 +27,7 @@ Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Da
 ---
 #### Como um [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio), eu desejo realizar um [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) para receber uma refeição no local onde desejo.
 
-|ID | Feature | Eu, como | Desejo | Para | Notas | Prioridade | Status |
+|ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
 | US06| Realizar um [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido)| [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio)| adicionar um [prato](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato) ao [carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#carrinho) | poder realizar o seu [pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pagamento) e finalizar o [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido)|| Alta | Não implementado |[
 | US07 | Realizar um [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido)| [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) | realizar  [pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pagamento)| poder receber o [prato](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato) adicionado ao [carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#carrinho) anteriormente | | Alta | Não implementado |
@@ -42,7 +42,7 @@ Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Da
 ---
 #### Como [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio), desejo configurar o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) para uma experiência personalizada.
 
-|ID | Feature | Eu, como | Desejo | Para | Notas | Prioridade | Status |
+|ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ | 
 | US10| Configurar [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) | [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) | Alterar minha senha | poder ter uma nova senha | | Média | Não implementado |
 | US11| Configurar [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) | [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) | Alterar dados do perfil | manter os dados pessoais atualizados | | Média | Não implementado |
@@ -61,7 +61,7 @@ Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Da
 ---
 #### Como um [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio), eu desejo manter um [cadastro](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#cadastro) no [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) para que eu possa fazer o uso das funcionalidades do [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) em sua totalidade
 
-|ID | Feature | Eu, como | Desejo | Para | Notas | Prioridade | Status |
+|ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
 | US18| Manter [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) | [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) | criar um  [cadastro](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#cadastro) digitando minhas informações | poder utilizar todas as funcionalidades do [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) | | Alta | Não implementado |
 | US19 | Manter [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) | [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) | efetuar login | poder utilizar todas as funcionalidades do [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) | | Alta | Não implementado |
@@ -76,7 +76,7 @@ Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Da
 ---
 ####  Como [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio), desejo efetuar um  [pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pagamento) para que eu possa finalizar o meu [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido).
 
-|ID | Feature | Eu, como | Desejo | Para | Notas | Prioridade | Status |
+|ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
 | US22 |  [pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pagamento)| [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) | escolher a forma de  [pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pagamento) via [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) com o cartão de crédito | poder realizar o  [pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pagamento)| | Alta | Não implementado |
 | US23 |  [pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pagamento) | [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) | escolher a forma de  [pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pagamento) via [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) com o Visa checkout | poder realizar o  [pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pagamento)| | Alta | Não implementado |
@@ -104,7 +104,7 @@ Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Da
 ---
  #### Como [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante), desejo visualizar o perfil de um  [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) para obter informações relevantes sobre o mesmo, bem como os [pratos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato) que ele oferece.
 
-|ID | Feature | Eu, como | Desejo | Para | Notas | Prioridade | Status |
+|ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
 | US34 | [Cardápio](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#card%C3%A1pio) | [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio)/[visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) | visualizar a lista de [pratos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato) que o  [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) oferece | escolher o que pedir | | Alta | Não implementado |
 | US35 | [Cardápio](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#card%C3%A1pio) | [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio)/[visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) | realizar uma  [busca](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#busca) de um [prato](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato) | poder agilizar minha escolha de [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido)| | Média | Não implementado |
@@ -125,7 +125,7 @@ Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Da
 ---
  #### Como [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante), desejo usufruir de novas funcionalidade, para melhorar a usabilidade do [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo).
 
-|ID | Feature | Eu, como | Desejo | Para | Notas | Prioridade | Status |
+|ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
 | - | ---- | -------- | ------ | -------- | ----- | ---------- | ------ |
 | US41 | Chat | [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) | poder conversar com o  [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) | para ser informado de alguma eventualidade imprevisível | | Alta | Não implementado |
 | US42 | [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) | [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) | cancelar o [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) | caso exista uma mudança de ideia | | Média | Não implementado |
