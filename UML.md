@@ -6,11 +6,19 @@
 
 ---
 
-### Diagrama de Pedido
+### Diagrama de Visitante
 
-[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/restaurante.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/restaurante.jpg)
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/caso_de_uso_restaurante_visitante.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/caso_de_uso_restaurante_visitante.jpg)
+
+---
+
+### Diagrama de Usuário
+
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/caso_de_uso_usu%C3%A1rio_restaurante.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/caso_de_uso_usu%C3%A1rio_restaurante.jpg)
 
 ---
 ### Diagrama de Sugerir Restaurante
 
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/Caso%20de%20Uso%20-%20Sugerir%20Restaurante.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/Caso%20de%20Uso%20-%20Sugerir%20Restaurante.jpg)
+
+
