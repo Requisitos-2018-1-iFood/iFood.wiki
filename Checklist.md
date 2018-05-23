@@ -56,7 +56,7 @@
 
 ---
 
-#Léxico
+# Léxico
 
 1 - Os léxicos estão padronizados em sua representação?
  - Resposta: Sim
@@ -95,3 +95,207 @@
 
 ---
 
+# Cenário
+
+1 - Todos os cenários possuem título?
+ - Resposta: Sim
+
+2 - Todos os cenários possuem Objetivo?
+ - Resposta: Sim
+
+3 - Estão inseridos em um contexto?
+ - Resposta: Sim
+
+4 - Todos os atores estão devidamente definidos?
+ - Resposta: Sim
+
+5 - Os cenários se enquadram em todos os fluxos para a execução de uma tarefa?
+ - Resposta: Sim.
+
+6 -  Os episódios estão bem definidos?
+ - Resposta: Não
+ - Modificações: A fazer.
+
+7 - Existem padrões entre as descrições de cada subtópicos dos cenários?
+ - Resposta: Sim
+
+8 - Todos os cenários estão linkados com os léxicos?
+ - Resposta: Sim
+
+9  - Os atores estão linkados com os léxicos?
+ - Resposta: Sim
+
+10 - Os links para os léxicos estão funcionando?
+ - Resposta: Sim
+
+11 - Para cada cenário, os recursos estão abrangendo todas as possibilidades para o uso do produto?
+ - Resposta: Não
+ - Modificações: A fazer
+
+12 - As palavras necessárias existem e estão linkadas nos léxicos?  
+ - Resposta: Parcial
+
+13 - Existem cenários para todos os requisitos?
+ - Resposta: Não 
+
+---
+
+# Sprint e Backlog 
+
+1 - Todas as histórias estão quebradas em tasks?
+- Resposta: Não
+2 - Todas as histórias possuem critério de aceitação?
+- Resposta: Não
+3 - Todas as histórias possuem responsáveis?
+- Resposta: Não
+4 - Para cada task existe um critério de aceitação?
+- Resposta: Não
+5 - Os critérios de aceitação estão referenciados aos seus respectivos critérios de aceitação?
+- Resposta: Não
+- Modificações: A fazer
+6 - Todas os critérios de aceitação estão de acordo com os requisitos da história?
+- Resposta: Não
+- Modificações: 
+7 - Todas as tasks englobam o que as histórias devem fazer?
+- Resposta: Não 
+8 - Todas as sprints estão divididas igualitariamente de acordo com a quantidade de pontos?
+- Resposta: Não 
+9 - Todas as sprints possuem uma duração definida?
+- Resposta: Não
+10 - Todas as sprints possuem identificador?
+- Resposta: Não 
+11 - Todas o product backlog foi planejados dentro de sprints?
+- Resposta: Não 
+
+---
+
+# Épicos e Features
+
+1 - Todos os épicos existentes derivam do tema proposto?
+- Resposta: Não
+- Modificação: [Dependências adicionadas](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-Produto/_compare/666de46f2701d2b5127ae0faaa142eb5ec09e93c...09b3ada823f494fa60dccf1167636d18016a77bd?diff=unified#diff-ea9970a347685860b6f14c2ac4b3af7c)
+ 
+2 - Todos os épicos existentes estão em alto-nível, ou seja, abrangem um contexto mais amplo?
+- Resposta: Sim
+
+3 - Todas as features existentes estão linkadas com seus respectivos épicos?
+- Resposta: Sim
+
+4 - Todos os épicos, features e user stories estão identificadas de forma padronizada?
+- Resposta: Sim
+
+5 - Todos os épicos relacionados ao projeto estão listados?
+- Resposta: Sim
+
+7 - As descrições dos épicos estão apresentadas de forma correta e padronizada?
+- Resposta: Sim
+
+8 - As descrições das user stories estão apresentadas de forma correta e padronizada?
+- Resposta: Sim
+
+9 - Existem Épicas e user stories que cobrem todos os requisitos?
+- Resposta: Sim
+
+---
+
+# iStar 
+
+1 - Os Atores estão bem definidos?
+- Resposta: Sim.
+
+2 - Os Hardgoals estão bem definidos?
+- Resposta: Não.
+- Defeitos:
+  - Existem Hardgoals que podem ser Softgoals
+- Modificações: A fazer.
+
+3 - Os Softgoals estão bem definidos?
+- Resposta: Não.
+- Defeitos:
+   - Existem poucos softgoals.
+- Modificações: A fazer.
+
+4 - As tasks estão bem definidos?
+- Resposta: Sim.
+
+5 - Os Resources estão bem definidos?
+- Resposta: Sim.
+
+6 - Todos os Hardgoals do diagrama estão listados no iStar Goals?
+- Resposta: Sim.
+
+7 - Todos os Softgoals do diagrama estão listados no iStar Goals?
+- Resposta: Não.
+- Defeitos:
+   - Poucos Softgoals
+- Modificações: A fazer
+
+8 - Os Hardgoals tem bons nomes?
+- Resposta: Não.
+- Defeitos:
+    - Alguns Hardgoals estão com nome confusos e podem ser confundidos com Softgoals.
+- Modificações: A fazer.
+
+9 - Os Softgoals tem bons nomes?
+- Resposta: Sim.
+
+10 - As tasks tem bons nomes?
+- Resposta: Sim.
+
+11 - Os Resources tem bons nomes?
+- Resposta: Sim.
+
+12 - Todos os links entre elementos internos e externos do rationale são de dependência?
+- Resposta: Sim.
+
+13 - Todos os links entre Hardgoals e outros elementos estão corretos?
+- Resposta: Sim.
+
+14 - Todos os links entre Softgoals e outros elementos estão corretos?
+- Resposta: Sim.
+
+15 - Todos os links entre Tasks e outros elementos estão corretos?
+- Resposta: Sim.
+
+16 - Todos os links de dependência estão corretos?
+- Resposta: Sim.
+
+17 - Todos as associações entre atores estão corretas?
+- Resposta: Não.
+- Defeito:
+   - De restaurante para Visitante está confuso
+- Modificações: A fazer.
+
+---
+
+# Especificação de Casos de Uso
+
+1 - Todas as pré-condições estão devidamente informadas nas regras de negócio?
+ - Resposta: Não
+ - Modificações: a fazer
+
+2 - Nas regras de negócio existentes em cada especificação, é especificado de que fluxo provém?
+ - Resposta: Não
+ - Modificações: a fazer
+
+3 - Os atores estão padronizados em cada especificação?
+ - Resposta: Sim
+
+4 - As pós-condições estão descritas de forma correta, informando a consequência de ser realizada cada especificação?
+ - Resposta: Sim
+
+5 - Todas as especificações que necessitam de regras de negócio, possuem?
+ - Resposta: Não
+ - Modificações: a fazer
+
+6 - Os fluxos básicos, alternativos e de exceção estão devidamente indexados?
+ - Resposta: Sim
+
+7 - As especificações estão ordenadas numericamente?
+ - Resposta: Sim
+
+8 - Existem casos de uso para todos os requisitos?
+ - Resposta: Não 
+ - Modificações: A fazer.
+
+---
