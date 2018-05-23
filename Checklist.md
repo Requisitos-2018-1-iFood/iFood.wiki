@@ -10,7 +10,7 @@
 
 ---
 
-# RichPicture
+### RichPicture
 
 1 - Todos os pontos de vista estão definidos em richpictures separados?
 * Resposta: Sim
@@ -23,7 +23,7 @@
 
 ---
 
-# Argumentação
+### Argumentação
 
 1 - Foi utilizada a ferramenta ACE em todas as argumentações?
 * Resposta: Sim
@@ -37,7 +37,7 @@
 
 ---
 
-# Atas de Reunião
+### Atas de Reunião
 
 1 - Todas as reuniões possuem atas?
 * Resposta: Não
@@ -56,7 +56,7 @@
 
 ---
 
-# Léxico
+### Léxico
 
 1 - Os léxicos estão padronizados em sua representação?
  - Resposta: Sim
@@ -95,7 +95,7 @@
 
 ---
 
-# Cenário
+### Cenário
 
 1 - Todos os cenários possuem título?
  - Resposta: Sim
@@ -140,36 +140,46 @@
 
 ---
 
-# Sprint e Backlog 
+### Sprint e Backlog 
 
 1 - Todas as histórias estão quebradas em tasks?
 - Resposta: Não
+
 2 - Todas as histórias possuem critério de aceitação?
 - Resposta: Não
+
 3 - Todas as histórias possuem responsáveis?
 - Resposta: Não
+
 4 - Para cada task existe um critério de aceitação?
 - Resposta: Não
+
 5 - Os critérios de aceitação estão referenciados aos seus respectivos critérios de aceitação?
 - Resposta: Não
 - Modificações: A fazer
+
 6 - Todas os critérios de aceitação estão de acordo com os requisitos da história?
 - Resposta: Não
-- Modificações: 
+- Modificações: A fazer
+
 7 - Todas as tasks englobam o que as histórias devem fazer?
 - Resposta: Não 
+
 8 - Todas as sprints estão divididas igualitariamente de acordo com a quantidade de pontos?
 - Resposta: Não 
+
 9 - Todas as sprints possuem uma duração definida?
 - Resposta: Não
+
 10 - Todas as sprints possuem identificador?
 - Resposta: Não 
+
 11 - Todas o product backlog foi planejados dentro de sprints?
 - Resposta: Não 
 
 ---
 
-# Épicos e Features
+### Épicos e Features
 
 1 - Todos os épicos existentes derivam do tema proposto?
 - Resposta: Não
@@ -198,7 +208,7 @@
 
 ---
 
-# iStar 
+### iStar 
 
 1 - Os Atores estão bem definidos?
 - Resposta: Sim.
@@ -268,7 +278,7 @@
 
 ---
 
-# Especificação de Casos de Uso
+### Especificação de Casos de Uso
 
 1 - Todas as pré-condições estão devidamente informadas nas regras de negócio?
  - Resposta: Não
@@ -299,3 +309,56 @@
  - Modificações: A fazer.
 
 ---
+
+### Diagrama de Casos de Uso
+
+1 - Os diagramas de casos de uso estão condizentes com os cenários e os casos de uso da aplicação?
+ - Resposta: Não
+ - Modificações: a fazer
+
+2 - As relações include e extend estão definidas corretamente?
+ - Resposta: Não.
+ - Modificações: a fazer
+
+3 - O diagrama de cada escopo do projeto está definido?
+ - Resposta: Sim.
+
+4 - Existem diagramas para todos os requisitos?
+ - Resposta: Não 
+ - Modificações: A fazer.
+
+---
+
+### Especificação suplementar
+
+1 - A especificação suplementar segue o modelo FURPS+?
+ - Resposta: Sim
+
+2 - Todos os tópicos da especificação suplementar estão bem definidos e enumerados?
+ - Resposta: Sim
+
+3 - Os requisitos não funcionais estão bem definidos na especificação suplementar?
+ - Reposta: Apenas os requisitos capturados pelo FURPS+ (Maiores detalhes com relação aos requisitos não funcionais podem ser encontrados no [NFR Framework](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework))
+
+---
+
+### NFR Framework
+1 - Ambos diagramas SIG (check e uncheck) estão definidos?
+ - Resposta: Não
+
+2 - Todos os requisitos não funcionais possuem operationalizing softgoals?
+ - Resposta: Sim
+
+3 - O caminho para os operationalizing soft goals possuem claim softgoals suficientes?
+ - Resposta: Não
+ - Modificações: a fazer
+
+4 - As contributions (make, help, hurt, etc) estão bem definidas nos diagramas SIG?
+ - Resposta: Não
+ - Modificações: a fazer
+
+5 - As relações AND e OR estão bem definidas nos diagramas SIG?
+ - Resposta: Sim
+
+---
+
