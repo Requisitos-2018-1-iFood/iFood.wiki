@@ -37,6 +37,8 @@
 
 ### [Módulo V - Análise](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/M%C3%B3dulo-V---An%C3%A1lise)
 * [Checklist](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Checklist)
+* [Politicas de verificação e Validação](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Politicas-de-Verifica%C3%A7%C3%A3o-e-Valida%C3%A7%C3%A3o)
+
 ---
 
 ### Módulo VI - Pós-Rastreabilidade - Gerência II
