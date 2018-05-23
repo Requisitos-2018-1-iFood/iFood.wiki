@@ -20,6 +20,9 @@
   [UC11 - Adicionar um prato ao carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#11-uc11---adicionar-um-prato-ao-carrinho)<br />
   [UC12 - Realizar Pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#12-uc12--realizar-pedido)<br />
   [UC13 - Realizar Pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#13-uc13---realizar-pagamento)<br />
+  [UC14 - Deslogar do aplicativo do iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#14-uc14---deslogar-do-aplicativo-do-ifood)
+  [UC15 - Visualizar histórico de pedidos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#15-uc15---visualizar-hist%C3%B3rico-de-pedidos)
+
 
 ## 1. UC01 - Cadastrar-se no iFood
 ### 1.1 Descrição
@@ -575,7 +578,7 @@ Esse caso de uso se refere ao encerramento da sessão do usuário no aplicativo 
 <br />
 <br />
 
-## 14. UC15 - Visualizar histórico de pedidos
+## 15. UC15 - Visualizar histórico de pedidos
 
 ### 15.1 Descrição
 Esse caso de uso se refere ao encerramento da sessão do usuário no aplicativo do iFood.
