@@ -7,6 +7,7 @@
 |09/04/2018|   0.3    |  Acrescentando mais léxicos |  Bruno Dantas, João Vitor   |
 |10/04/2018|   0.4    |  Melhorando os léxicos, principalmente os impactos |  Bruno Dantas, João Vitor, Paulo Victor, Victor Gomide  |
 |10/04/2018|  1.0      | Adicionando atas de reuniões  | Bruno Dantas |
+|22/05/2018|  1.1      | Refatoração do documento  | Diego Resende |
   
 #### Pré-Rastreabilidade
 
