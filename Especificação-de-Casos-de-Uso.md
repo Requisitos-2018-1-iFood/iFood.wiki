@@ -20,7 +20,7 @@
   [UC11 - Adicionar um prato ao carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#11-uc11---adicionar-um-prato-ao-carrinho)<br />
   [UC12 - Realizar Pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#12-uc12--realizar-pedido)<br />
   [UC13 - Realizar Pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#13-uc13---realizar-pagamento)<br />
-  [UC14 - Deslogar do aplicativo do iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#14-uc14---deslogar-do-aplicativo-do-ifood)
+  [UC14 - Deslogar do aplicativo do iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#14-uc14---deslogar-do-aplicativo-do-ifood)<br />
   [UC15 - Visualizar histórico de pedidos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#15-uc15---visualizar-hist%C3%B3rico-de-pedidos)
 
 
