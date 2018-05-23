@@ -534,3 +534,76 @@ O usuário realiza o pagamento dos pratos que estão no carrinho.
 
 <br />
 <br />
+
+## 14. UC14 - Deslogar do aplicativo do iFood
+
+### 14.1 Descrição
+Esse caso de uso se refere ao encerramento da sessão do usuário no aplicativo do iFood.
+
+### 14.2 Ator
+[Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio).
+
+### 14.3 Pré-condições
+- Possuir o aplicativo do iFood instalado
+- Conexão estável com a internet
+- Usuário estar logado no sistema.
+
+### 14.4 Pós-condições
+- Usuário possui sua sessão encerrada no aplicativo.
+
+### 14.5 Fluxo de Eventos
+#### 14.5.1 Fluxo Principal
+<ol>
+  <li>Usuário acessa o menu de configurações, clicando em sua foto ou avatar.</li>
+  <li>Usuário seleciona a aba "configurações".</li>
+  <li>Usuário clica em "sair".</li>
+  <li>O aplicativo redireciona o usuário para o menu de configurações com a sessão encerrada.</li>
+</ol>
+
+#### 14.5.2 Fluxo Alternativo [FA01] - Cancelar o encerramento de sessão
+<ol>
+  <li>Usuário desiste de encerrar a sessão.</li>
+  <li>Usuário continua logado no aplicativo.</li>
+</ol>
+
+#### 14.5.2 Fluxo de Exceção [FE01] - Falta de conexão com internet
+<ol>
+  <li>O aplicativo retorna uma mensagem de erro.</li>
+  <li>Usuário tem sua sessão encerrada pelo aplicativo.</li>
+</ol>
+
+<br />
+<br />
+
+## 14. UC15 - Visualizar histórico de pedidos
+
+### 15.1 Descrição
+Esse caso de uso se refere ao encerramento da sessão do usuário no aplicativo do iFood.
+
+### 15.2 Ator
+[Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio).
+
+### 15.3 Pré-condições
+- Possuir o aplicativo do iFood instalado
+- Conexão estável com a internet
+- Usuário estar logado no sistema.
+
+### 15.4 Pós-condições
+- Usuário possui sua sessão encerrada no aplicativo.
+
+### 15.5 Fluxo de Eventos
+#### 15.5.1 Fluxo Principal
+<ol>
+  <li>Usuário acessa o menu de configurações, clicando em sua foto ou avatar.</li>
+  <li>Usuário seleciona a aba "pedidos".</li>
+  <li>O aplicativo redireciona o usuário para uma página com todos os seus pedidos.</li>
+</ol>
+
+#### 15.5.2 Fluxo Alternativo [FA01] - Usuário não possui nenhum pedido realizado
+<ol>
+  <li>Usuário acessa o histórico de pedidos.</li>
+  <li>Aplicativo envia mensagem informando que o usuário não possui pedidos.</li>
+</ol>
+
+<br />
+<br />
