@@ -26,7 +26,7 @@ Após, organizamos nossos pensamentos na forma de um **mapa mental**, com o iFoo
 
 ### Documento de Requisitos Levantados
 
-#### Requisitos Levantados
+#### Requisitos Funcionais:
 
 - O sistema deve ser capaz de intermediar compras entre os usuários e os restaurantes;
 - O sistema deve ser capaz de permitir o cadastro dos seus clientes;
@@ -57,9 +57,25 @@ Após, organizamos nossos pensamentos na forma de um **mapa mental**, com o iFoo
 - O usuário deve ser capaz de se cadastrar com a conta do facebook;
 - O usuário deve ser capaz de editar seus dados, enedereços e suas avaliações;
 - O usuário deve ser capaz de receber notificações de novos restaurantes, promoções e avisos gerais;
+- O usuário deve ser capaz de ver o status do seu pedido em:
+  - Realizado;
+  - Não realizado;
+  - Sendo preparado;
+  - Saindo para entrega;
+- O usuário deverá ser capaz de limpar o histórico de busca;
+- O usuário deve ser capaz de efetuar pagamento pelo aplicativo;
 
-[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-1.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-1.jpg)
-[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-2.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-2.jpg)
+#### Requisitos Não-Funcionais:
+
+- O sistema deve estar disponível para as plataformas:
+  - Android;
+  - iOS;
+  - Windows Phone;
+- O sistema deve se conectar com o sistema de localização do aparelho de usuário;
+- O sistema deve otimizar a utilização do dados móveis;
+- O sistema deve se mostrar disponível 24 horas por dia, 7 dias por semana;
+- O sistema deve efetuar transações bancárias corretamente no caso do pagamento pelo aplicativo;
+- O sistema deve informar o usuário sobre eventuais falhas de conexão;
 
 ### Mapa Mental
 
