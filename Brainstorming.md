@@ -74,7 +74,8 @@ Após, organizamos nossos pensamentos na forma de um **mapa mental**, com o iFoo
 - O sistema deve se conectar com o sistema de localização do aparelho de usuário;
 - O sistema deve otimizar a utilização do dados móveis;
 - O sistema deve se mostrar disponível 24 horas por dia, 7 dias por semana;
-- O sistema deve efetuar transações bancárias corretamente no caso do pagamento pelo aplicativo;
+- O sistema deve ser responsável pela segurança e privacidade dos dados bancários dos usuários;
+- O sistema deve efetuar a transação corretamente no caso do pagamento pelo aplicativo;
 - O sistema deve informar o usuário sobre eventuais falhas de conexão;
 
 ### Mapa Mental
