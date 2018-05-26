@@ -6,7 +6,7 @@
 |03/04/2018|   0.2    | Adição do registro dos requisitos levantados | Victor Gomide |
 |04/04/2018|   0.3    | Modifica redirecionamento das imagens | João Vitor |
 |10/04/2018|   1.0    | Adicionando Ata de reunião | Bruno Dantas |
-|10/05/2018|   1.1    | Adaptação do Documento | Paulo Lopes |
+|26/05/2018|   1.1    | Adaptação do Documento | Paulo Lopes |
 
 #### Pré-Rastreabilidade
 
@@ -40,6 +40,23 @@ Após, organizamos nossos pensamentos na forma de um **mapa mental**, com o iFoo
 - O sistema deve possuir as seguintes informações sobre o restaurante:
   - Formas de pagamento aceitas;
   - Horário de funcionamento;
+- O sistema deve permitir ao usuário escolher a localização de entrega do pedido, as opções devem ser:
+  - Usando a localização atual;
+  - Inserindo a localização manualmente (informando CEP e em seguida o número, ou informando campo por campo);
+  - A partir do histórico de endereções (necessita estar logado e ter realizado ao menos um pedido);
+- O sistema deve disponibilizar restaurantes com desconto e sugestões de restaurantes;
+- O sistema deve disponibilizar o histórico completo dos pedidos do usuário;
+- O sistema deve informar ao usuário através de uma mensagem que o restaurante está fechado;
+- O sistema deve informar ao usuário a avaliação, a categoria, a distância de um restaurante e a média do tempo de entrega do prato;
+- O usuário deve ser capaz de avaliar os restaurantes;
+- O usuário deve ser capaz de comentar suas avaliações dos restaurantes;
+- O usuário deve ser capaz de favoritar o restaurante;
+- O usuário devidamente logado desse ser capaz de recomendar um restaurante, caso este não esteja cadastrado no sistema da seguinte forma:
+  - O usuário pode votar em algum restaurante já sugerido;
+  - O usuário pode recomendar um novo restaurante;
+- O usuário deve ser capaz de se cadastrar com a conta do facebook;
+- O usuário deve ser capaz de editar seus dados, enedereços e suas avaliações;
+- O usuário deve ser capaz de receber notificações de novos restaurantes, promoções e avisos gerais;
 
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-1.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-1.jpg)
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-2.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-2.jpg)
