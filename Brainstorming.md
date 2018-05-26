@@ -28,6 +28,8 @@ Após, organizamos nossos pensamentos na forma de um **mapa mental**, com o iFoo
 
 #### Requisitos Levantados
 
+- O sistema deve ser capaz de intermediar compras entre os usuários e os restaurantes
+
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-1.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-1.jpg)
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-2.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-2.jpg)
 
