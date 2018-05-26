@@ -28,7 +28,18 @@ Após, organizamos nossos pensamentos na forma de um **mapa mental**, com o iFoo
 
 #### Requisitos Levantados
 
-- O sistema deve ser capaz de intermediar compras entre os usuários e os restaurantes
+- O sistema deve ser capaz de intermediar compras entre os usuários e os restaurantes;
+- O sistema deve ser capaz de permitir o cadastro dos seus clientes;
+- O sistema deve listar os restaurantes de acordo com a sua localização inserida;
+- O sistema deve listar o cardápio do restaurante;
+- O sistema deve permitir que os restaurantes modifiquem seus cardápios;
+- O sistema deve permitir a busca por restaurantes e pratos;
+- O sistema deve identificar a disponibilidade do restaurante;
+- O sistema deve permitir a aplicação de filtros durante a busca;
+- O sistema deve disponibilizar filtros avançados para a busca, para que o usuário encontre o que deseja mais rápido e precisamente;
+- O sistema deve possuir as seguintes informações sobre o restaurante:
+  - Formas de pagamento aceitas;
+  - Horário de funcionamento;
 
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-1.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-1.jpg)
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-2.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Arquivos/Requisitos-2.jpg)
