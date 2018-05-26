@@ -6,7 +6,7 @@
 |03/04/2018|   0.2    | Adição do registro dos requisitos levantados | Victor Gomide |
 |04/04/2018|   0.3    | Modifica redirecionamento das imagens | João Vitor |
 |10/04/2018|   1.0    | Adicionando Ata de reunião | Bruno Dantas |
-|26/05/2018|   1.1    | Adaptação do Documento | Paulo Lopes |
+|26/05/2018|   2.0    | Adaptação do Documento | Paulo Lopes |
 
 #### Pré-Rastreabilidade
 
@@ -80,4 +80,4 @@ Após, organizamos nossos pensamentos na forma de um **mapa mental**, com o iFoo
 
 ### Mapa Mental
 
-[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/blob/master/brainstorm/Brainstorming_v2.0.jpg" width="624" height="280">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/blob/master/brainstorm/Brainstorming_v2.0.jpg)
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/brainstorm/Brainstorming_v2.0.jpg" width="624" height="280">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/brainstorm/Brainstorming_v2.0.jpg)
