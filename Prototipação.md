@@ -5,6 +5,7 @@
 |02/04/2018|   0.1    |  Adicionado Protótipos |  João Vitor  |
 |08/04/2018|   0.2    |  Adicionado textos aos protótipos |  João Vitor  |
 |10/04/2018|   1.0    |  Adicionado as atas de reuniões |  Bruno Dantas  |
+|26/05/2018|   2.0    |  Adicionando textos explicativos da Prototipagem | Bruno Dantas |
 
 #### Pré-Rastreabilidade
 
@@ -14,13 +15,20 @@
 
 ## Prototipação
 
-> "**Prototipação** é uma técnica de elicitação de requisitos que permite a construção de um protótipo inicial do sistema proposto."
+> "**Prototipação** é uma técnica de elicitação de requisitos que permite a construção de um modelo inicial do sistema proposto."
 
 ---
 <p align="justify">
-Para o desenvolvimento do seguinte artefato o grupo resolveu que, seria realizada uma discussão de ideias de acordo com as respostas do questionário realizado e também dos richpictures realizados anteriormente. Após um consenso o artefato seria realizado como um todo.
+Para o desenvolvimento do seguinte artefato o grupo resolveu que seria realizada uma discussão de ideias recolhidas pelos artefatos já feitos, levando em consideração principalmente as respostas do questionário realizado, e também dos richpictures realizados anteriormente. Após um consenso o artefato seria realizado como um todo.
+
+Além disso, foi abordado também o fato de que faríamos a prototipagem de apenas das novas funcionalidades levantadas pelo grupo, visto que o aplicativo já existe.
 </p>
 
+* [Implementação da funcionalidade de Chat](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Prototipa%C3%A7%C3%A3o/_edit#prototipa%C3%A7%C3%A3o-chat)
+* [Implementação da função de Cancelar Pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Prototipa%C3%A7%C3%A3o/_edit#prototipa%C3%A7%C3%A3o-cancelar-pedido)
+* [Implementação do Rastreamento de Pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Prototipa%C3%A7%C3%A3o/_edit#prototipa%C3%A7%C3%A3o-rastrear-pedido)
+
+---
 
 ## Prototipação chat
 
