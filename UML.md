@@ -6,13 +6,13 @@
 
 ---
 
-### Diagrama de Visitante
+### Diagrama de Visitante - Fluxo Básico
 
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/caso_de_uso_restaurante_visitante.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/caso_de_uso_restaurante_visitante.jpg)
 
 ---
 
-### Diagrama de Usuário
+### Diagrama de Usuário - Fluxo Básico
 
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/caso_de_uso_usu%C3%A1rio_restaurante.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/caso_de_uso_usu%C3%A1rio_restaurante.jpg)
 
