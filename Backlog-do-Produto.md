@@ -7,6 +7,13 @@
 | 25/04/2018 | 0.2.1 | adicionando e modificando user stories| Martha Dantas |
 | 27/05/2018 | 1.0 | modificando prioridade e relacionando com Moscow | Martha Dantas e Victor Gomide |
 
+---
+#### Pré-Rastreabilidade
+
+* [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reuni%C3%A3o:-Backlog-do-Produto)
+
+---
+
 Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Dantas, Victor Gomide, Paulo Lopes
 
 ## Épicos e User Stories
