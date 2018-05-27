@@ -9,6 +9,13 @@
 |10/04/2018|   1.0    | Adicionando links para o léxico | Martha Dantas      | 
 |27/05/2018|   1.1    | Adicionando novos requisitos | Martha Dantas, Victor Gomide | 
 
+---
+#### Pré-Rastreabilidade
+
+* [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reuni%C3%A3o:-MoSCoW)
+
+---
+
 ## Requisitos Funcionais:
 
 | ID | Descrição | Comentários      |   Valor de Negócio   |  Conflito de ideias |
