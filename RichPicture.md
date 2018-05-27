@@ -14,6 +14,11 @@
 > "**RichPicture** é uma maneira de explorar, reconhecer e definir uma situação e expressá-la através de diagramas para criar um modelo mental preliminar. Ajuda a abrir a discussão e chegar a uma compreensão ampla e compartilhada de uma situação."
 
 ---
+#### Pré-Rastreabilidade
+
+* [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reuni%C3%A3o:-RichPicture)
+
+---
 #### Versões anteriores
 - [Versão 1.0](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/RichPicture---Vers%C3%A3o-01)
 - [Versão 2.0](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/RichPicture----Vers%C3%A3o-02)
