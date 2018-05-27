@@ -2,7 +2,7 @@
 
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
-|30/03/2018|   0.1    |  Criação do documento  |  Paulo Lopes  |
+|27/05/2018|   0.1    |  Criação do documento  |  Paulo Lopes  |
 
 
 ### Entrevista
