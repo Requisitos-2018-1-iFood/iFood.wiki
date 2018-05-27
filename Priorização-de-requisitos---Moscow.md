@@ -42,7 +42,7 @@
 | 27 | O sistema deve mostrar “o [carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#carrinho)”, contendo a lista de comidas selecionadas e a opção de adicionar mais itens. | | Must Have | --- |
 | 28 | Ao visualizar o [carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#carrinho) o sistema deve mostrar a opção de confirmação do [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido).  |  | Must Have | --- |
 | 29 | Antes de finalizar o [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) o sistema deve mostrar o resumo do [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido).  |  | Should Have | --- |
-| 30 | O sistema deve permitir o [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) escolher a [forma de pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#formas-de-pagamento), pelo próprio [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) ou pelo [entregador](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#entregador) |  | Must Have | --- |
+| 30 | O sistema deve permitir o [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) escolher a [forma de pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#formas-de-pagamento), pelo próprio [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) ou pelo [entregador](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#entregador) | No caso de pagamento direto ao entregador, deve ser informado se há a necessidade de troco | Must Have | --- |
 | 31 | O sistema deve mostrar a lista de [restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) favoritos do [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) logado.  |  | Would have | --- |
 | 32 | Ao realizar o [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) o sistema deve permitir ao [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) incluir [adicionais](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#adicional) ao seu [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido). |  | Must Have | --- |
 | 33 | Antes de adicionar ao [carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#carrinho), o sistema deve permitir a inclusão de observações ao [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido).  |  | Must Have | --- |
@@ -56,6 +56,13 @@
 | 41 | O sistema deve permitir ao usuário/visitante escolher um prato. | | Must Have | --- |
 | 42 | O sistema deve prover ao usuário o acesso à sua Política de Privacidade e aos Termos e Condições, de modo que o usuário esteja ciente das relações legais a qual está inserido. | | Must Have | --- |
 | 43 | O sistema deve permitir ao usuário o login. | | Must Have | --- |
+| 44 | O sistema deve permitir ao usuário a exclusão de sua conta. | | Should Have | --- |
+| 45 | O sistema deve permitir a inclusão de descontos no pagamento. | | Should Have | --- |
+| 46 | O sistema deve permitir que o usuário informe seu CPF/CNPJ para a inclusão na nota fiscal. | | Could Have | --- |
+| 47 | O sistema deve permitir que o usuário se comunique por mensagens com o restaurante. | | Should Have | --- |
+| 48 | O sistema deve permitir o rastreamento em tempo real do pedido. | | Could Have | --- |
+| 49 | O sistema deve permitir que o usuário cancele um pedido. | Deve ocorrer antes que o pedido comece a ser preparado. | Should Have | --- |
+
 
 ## Requisitos não Funcionais:
 
