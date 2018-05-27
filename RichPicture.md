@@ -4,10 +4,10 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |18/03/2018|   0.1    |  Criação do documento |  Bruno Dantas, Paulo Lopes  |
 |18/03/2018|   0.2    |  Adicionando protótipos |  Bruno Dantas, Paulo Lopes  |
-|19/03/2018|   0.3    |   Adicionando gerais    | Paulo Lopes, Martha Dantas  |
-|01/04/2018|   0.4    | Atualizando o RichPicture| Bruno Dantas              |
-|02/04/2018|   0.5    |  Mudando redirecionamento das imagens |  João Vitor |
-|10/04/2018|   0.6    |  Adicionando links para léxicos e cenários |  Victor Gomide |
+|19/03/2018|   1.0    |   Adicionando gerais    | Paulo Lopes, Martha Dantas  |
+|01/04/2018|   2.0    | Atualizando o RichPicture| Bruno Dantas              |
+|02/04/2018|   2.1    |  Mudando redirecionamento das imagens |  João Vitor |
+|10/04/2018|   3.0    |  Adicionando links para léxicos e cenários |  Victor Gomide |
 
 ## RichPicture
 
