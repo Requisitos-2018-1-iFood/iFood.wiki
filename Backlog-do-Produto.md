@@ -6,6 +6,7 @@
 | 24/04/2018 | 0.2 | Adição de user stories  | Bruno Dantas, João Vitor, Martha Dantas, Victor Gomide, Diego Resende, Paulo Lopes, Lucas Gomes |
 | 25/04/2018 | 0.2.1 | adicionando e modificando user stories| Martha Dantas |
 | 27/05/2018 | 1.0 | modificando prioridade e relacionando com Moscow | Martha Dantas e Victor Gomide |
+| 27/05/2018 | 1.1 | Adicionando ata de reunião | Paulo Lopes |
 
 ---
 #### Pré-Rastreabilidade
