@@ -7,7 +7,7 @@
 |02/03/2018|   0.3    | Adicionando coluna de conflito .| Bruno Dantas, Victor Gomide |
 |08/04/2018|   0.4    | Adicionando links para página de conflitos | Diego Resende, Victor Gomide |
 |10/04/2018|   1.0    | Adicionando links para o léxico | Martha Dantas      | 
-
+|27/05/2018|   1.1    | Adicionando novos requisitos | Martha Dantas, Victor Gomide | 
 
 ## Requisitos Funcionais:
 
@@ -55,6 +55,7 @@
 | 40 | O sistema deve possuir informações para contato com a empresa IFOOD. | | Could Have | --- |
 | 41 | O sistema deve permitir ao usuário/visitante escolher um prato. | | Must Have | --- |
 | 42 | O sistema deve prover ao usuário o acesso à sua Política de Privacidade e aos Termos e Condições, de modo que o usuário esteja ciente das relações legais a qual está inserido. | | Must Have | --- |
+| 43 | O sistema deve permitir ao usuário o login. | | Must Have | --- |
 
 ## Requisitos não Funcionais:
 
