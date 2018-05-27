@@ -53,6 +53,7 @@
 | 38 | O sistema deve mostrar ao [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) os histórico das [avaliações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#avalia%C3%A7%C3%A3o) realizadas pelo mesmo. |  | Should Have | --- |
 | 39 | O sistema deve permitir ao [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) cadastrado logar e deslogar do [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo). |  | Could Have | --- |
 | 40 | O sistema deve possuir informações para contato com a empresa IFOOD. | | Could Have | --- |
+| 41 | O sistema deve permitir ao usuário/visitante escolher um prato. | | Must Have | --- |
 
 ## Requisitos não Funcionais:
 
