@@ -9,8 +9,12 @@ Histórico de Revisões
 
 As entrevistas têm como objetivo entender a relação do usuário com a aplicação IFOOD. Afim de deixar os stakeholders mais confortáveis, as entrevistas foram feitas via online e de maneira informal. 
 
-[Ata das entrevistas](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Entrevistas/ata_entrevistas_usu%C3%A1rios.png)
+#### Pré-Rastreabilidade
 
+* [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reuni%C3%A3o:-Entrevista)
+* [Ata das entrevistas](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Entrevistas/ata_entrevistas_usu%C3%A1rios.png)
+
+---
 ### Descrição dos Stakeholders Em Foco
 
 Pessoas que passam maior parte do tempo fora de casa e que não costumam cozinhar ou ter alguém que cozinhe em casa. 
