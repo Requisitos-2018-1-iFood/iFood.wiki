@@ -2,7 +2,7 @@
 
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
-|02/04/2018|   0.1    |  Criação do documento  |  Paulo Lopes  |
+|15/03/2018|   0.1    |  Criação do documento  |  Paulo Lopes  |
 
 
 ### Rich Picture
