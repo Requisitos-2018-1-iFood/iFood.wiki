@@ -8,6 +8,7 @@
 |01/04/2018|   2.0    | Atualizando o RichPicture| Bruno Dantas              |
 |02/04/2018|   2.1    |  Mudando redirecionamento das imagens |  João Vitor |
 |10/04/2018|   3.0    |  Adicionando links para léxicos e cenários |  Victor Gomide |
+|27/05/2018|   3.1    |  Adicionando Ata de Reunião | Paulo Lopes |
 
 ## RichPicture
 
