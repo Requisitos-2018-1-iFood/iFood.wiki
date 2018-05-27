@@ -2,12 +2,12 @@
 
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
-|15/03/2018|   0.1    |  Criação do documento  |  Paulo Lopes  |
+|27/05/2018|   0.1    |  Criação do documento  |  Paulo Lopes  |
 
 
 ### Rich Picture
  
-Reunião realizada no dia 27/03/2018 de 09:00 às 11:30, presencialmente.
+Reunião realizada no dia 15/03/2018 de 09:00 às 11:30, presencialmente.
 
 ### Participantes
 
