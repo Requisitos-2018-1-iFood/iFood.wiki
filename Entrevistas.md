@@ -2,7 +2,8 @@ Histórico de Revisões
 
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
-|02/04/2018|   0.1    |       Entrevistas      |        Martha Dantas        |
+|02/04/2018|   1.0    |       Entrevistas      |        Martha Dantas        |
+|27/05/2018|   1.1    | Adicionando Ata de Reunião |  Paulo Lopes |
 
 
 # Entrevistas
