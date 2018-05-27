@@ -8,6 +8,7 @@
 |08/04/2018|   0.4    | Adicionando links para página de conflitos | Diego Resende, Victor Gomide |
 |10/04/2018|   1.0    | Adicionando links para o léxico | Martha Dantas      | 
 |27/05/2018|   1.1    | Adicionando novos requisitos | Martha Dantas, Victor Gomide | 
+|27/05/2018|   1.2    | Adicionando ata de reunião | Paulo Lopes | 
 
 ---
 #### Pré-Rastreabilidade
