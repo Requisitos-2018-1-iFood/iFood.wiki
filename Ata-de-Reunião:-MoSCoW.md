@@ -5,7 +5,7 @@
 |27/05/2018|   0.1    |  Criação do documento  |  Paulo Lopes  |
 
 
-### Entrevista
+### MoSCoW
  
 Reunião realizada no dia 26/03/2018 de 09:00 às 11:30, presencialmente.
 
