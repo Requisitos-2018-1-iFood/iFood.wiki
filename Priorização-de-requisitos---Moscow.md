@@ -54,6 +54,7 @@
 | 39 | O sistema deve permitir ao [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) cadastrado logar e deslogar do [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo). |  | Could Have | --- |
 | 40 | O sistema deve possuir informações para contato com a empresa IFOOD. | | Could Have | --- |
 | 41 | O sistema deve permitir ao usuário/visitante escolher um prato. | | Must Have | --- |
+| 42 | O sistema deve prover ao usuário o acesso à sua Política de Privacidade e aos Termos e Condições, de modo que o usuário esteja ciente das relações legais a qual está inserido. | | Must Have | --- |
 
 ## Requisitos não Funcionais:
 
