@@ -26,8 +26,8 @@ Reunião realizada no dia 06/05/2018 de 09:00 às 13:30, virtualmente.
 |  Tópico/Assunto       |      Modelagem de requisitos      |
 |:----------:|:------------------------:|
 | Discussão  |  Como coletar todos os requisitos não funcionaispara o NFR's  |
-| O que foi feito | Um SR geral contendo todos os atores e funcionalidades, e depois os SR's para especificar cada ator |
-| Como foi feito | O grupo junto ia discutindo e evoluindo o Geral, e depois dividido em subgrupos para fazer os SR's |
+| O que foi feito | Um NFR geral contendo informações gerais como segurança, e depois NFR's específicos para o iFood|
+| Como foi feito | O grupo junto ia discutindo e evoluindo o Geral, e depois individualmente cada integrante fez de algo específico |
 | Onde foi feito |  Via Hangout  |
 | Por que foi feito | Por conta da necessidade da modelagem de requisitos não funcionais, assim utilizando uma de suas técnicas, o NFR Framework  |
 | Conclusões | Vários novos requisitos não funcionais e tarefas foram compreendidas, assim como especificadas com as operacionalizações |
