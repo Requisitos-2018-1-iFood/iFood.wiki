@@ -4,6 +4,7 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |17/04/2018|   0.1    |  Abertura de documento |  Bruno Dantas  |
 |17/04/2018|   0.2    | Elaboração das especificações | Martha Dantas        |
+|28/05/2018|   1.0    | Adição da ata de reunião| Paulo Lopes |
 
 ---
 #### Pré-Rastreabilidade
