@@ -23,7 +23,7 @@ Reunião realizada no dia 17/04/2018 de 20:00 às 22:30, virtualmente.
 
 ### Discussão
 
-|  Tópico/Assunto       |      Elicitação de requisitos      |
+|  Tópico/Assunto       |      Modelagem de requisitos      |
 |:----------:|:------------------------:|
 | Discussão  |  Elaboração da especificação suplementar  |
 | O que foi feito | Foi feito toda a especificação Suplementar do aplicativo |
