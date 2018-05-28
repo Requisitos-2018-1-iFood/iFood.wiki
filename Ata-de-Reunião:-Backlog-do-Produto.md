@@ -23,7 +23,7 @@ Reunião realizada no dia 23/04/2018 de 20:00 às 22:30, virtualmente.
 
 ### Discussão
 
-|  Tópico/Assunto       |      Elicitação de requisitos      |
+|  Tópico/Assunto       |      Modelagem de requisitos      |
 |:----------:|:------------------------:|
 | Discussão  |  Como realizar o Backlog do Produto aproveitando os artefatos já criados  |
 | O que foi feito | As histórias de usuário para o Backlog |
