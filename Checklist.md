@@ -9,6 +9,12 @@
 ## CheckList
 É um método de verificação, onde é averiguado todos os pontos dos artefatos. E fazendo a checagem dos requisitos que foram ou não feitos.
 
+---
+#### Pré-Rastreabilidade
+
+* [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reuni%C3%A3o:-Checklist)
+
+---
 
 
 ### RichPicture
