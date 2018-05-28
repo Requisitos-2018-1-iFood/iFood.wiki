@@ -4,7 +4,8 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |14/05/2018|   0.1    |  Criação do documento | Bruno Dantas, Diego Resende, João Vitor, Martha Dantas, Paulo Victor, Victor Gomide  |
 |14/05/2018|   0.2    | Adição do diagrama sd do istar | Bruno Dantas |
-|16/05/2018|   0.3    | Adição de novas versões dos documentos | João Vitor |
+|16/05/2018|   1.0    | Adição de novas versões dos documentos | João Vitor |
+|28/05/2018|   1.1    | Adição da ata de reunião | Paulo Lopes |
 
 ---
 #### Pré-Rastreabilidade
