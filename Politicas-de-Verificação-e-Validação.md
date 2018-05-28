@@ -6,6 +6,13 @@
 | 23/05/2018 | 1.1 | Criação da verificação do documento de RichPicture |Martha Dantas, Victor |
 <br />
 
+---
+#### Pré-Rastreabilidade
+
+* [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reuni%C3%A3o:-Verificação-e-Validação)
+
+---
+
 Dada a extensão dos artefatos criados, faz-se necessária a criação de uma política de verificação e validação dos requisitos levantados.
 
 # Verificação
