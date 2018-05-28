@@ -5,6 +5,12 @@
 |17/04/2018|   0.1    |  Abertura de documento |  Bruno Dantas  |
 |17/04/2018|   0.2    | Elaboração das especificações | Martha Dantas        |
 
+---
+#### Pré-Rastreabilidade
+
+* [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reunião:-Especificação-Suplementar)
+
+---
 ___
 
 ## Sumário
