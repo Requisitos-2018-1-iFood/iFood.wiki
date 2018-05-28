@@ -25,7 +25,7 @@ Reunião realizada no dia 06/05/2018 de 09:00 às 13:30, virtualmente.
 
 |  Tópico/Assunto       |      Modelagem de requisitos      |
 |:----------:|:------------------------:|
-| Discussão  |  Como coletar todos os requisitos não funcionaispara o NFR's  |
+| Discussão  |  Como coletar todos os requisitos não funcionais para o NFR's  |
 | O que foi feito | Um NFR geral contendo informações gerais como segurança, e depois NFR's específicos para o iFood|
 | Como foi feito | O grupo junto ia discutindo e evoluindo o Geral, e depois individualmente cada integrante fez de algo específico |
 | Onde foi feito |  Via Hangout  |
