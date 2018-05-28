@@ -11,7 +11,6 @@
 * [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reunião:-Especificação-Suplementar)
 
 ---
-___
 
 ## Sumário
 
