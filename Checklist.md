@@ -9,7 +9,7 @@
 ## CheckList
 É um método de verificação, onde é averiguado todos os pontos dos artefatos. E fazendo a checagem dos requisitos que foram ou não feitos.
 
----
+
 
 ### RichPicture
 
