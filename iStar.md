@@ -6,6 +6,13 @@
 |14/05/2018|   0.2    | Adição do diagrama sd do istar | Bruno Dantas |
 |16/05/2018|   0.3    | Adição de novas versões dos documentos | João Vitor |
 
+---
+#### Pré-Rastreabilidade
+
+* [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reuni%C3%A3o:-iStar)
+
+---
+
 <br />
 <p align="justify"> De acordo com a metodologia iStar, os requisitos foram classificados como "Objetivos". Esses objetivos foram divididos entre Hardgoals e Softgoals.
 Os Hardgoals são definidos como objetivos binários, ou seja, objetivos que são ou não cumpridos, sem nenhum tipo de contestação. 
