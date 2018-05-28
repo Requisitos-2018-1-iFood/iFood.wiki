@@ -3,8 +3,15 @@
 |    Data    |  Versão |        Descrição       |        Autores          |
 |:----------:|:-------:|:----------------------:|:-----------------------:|
 |  17/04/2018  | 0.1 | Abertura do documento | Bruno Dantas |
+|  28/05/2018  | 1.0 | Adição da ata de reunião | Paulo Lopes |
 
 ---
+#### Pré-Rastreabilidade
+
+* [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reuni%C3%A3o:-UML)
+
+---
+
 
 ### Diagrama de Visitante - Fluxo Básico
 
