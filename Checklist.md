@@ -2,9 +2,10 @@
 
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
-|22/05/2018|   0.1    |  Criação do documento |  Bruno Dantas, Diego Resende, João Vitor, Martha Dantas, Lucas Gomes e Paulo Victor |
-|22/05/2018|   0.2    |  Adição dos checklist |  Bruno Dantas, Diego Resende, João Vitor, Martha Dantas, Lucas Gomes e Paulo Victor |
-|23/05/2018|   0.2.1  | update nos checklist|  Martha Dantas |
+|22/05/2018|   0.1    |  Criação do documento |  Bruno Dantas, Diego Resende, João Vitor, Martha Dantas, Lucas Gomes e Paulo Lopes |
+|22/05/2018|   0.2    |  Adição dos checklist |  Bruno Dantas, Diego Resende, João Vitor, Martha Dantas, Lucas Gomes e Paulo Lopes |
+|23/05/2018|   1.0  | Update nos checklist|  Martha Dantas |
+|28/05/2018|   1.1  | Adição da ata de reunião | Paulo Lopes |
 
 ## CheckList
 É um método de verificação, onde é averiguado todos os pontos dos artefatos. E fazendo a checagem dos requisitos que foram ou não feitos.
