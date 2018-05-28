@@ -2,8 +2,9 @@
 
 |  Data  |  Versão  |  Descrição  |  Autor(es)  |
 |:--------:|:-----------:|:---------------:|:---------------:|
-| 22/05/2018 | 1.0 | Criação da verificação do documento de especificação de casos de uso | Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Dantas, Paulo Victor |
-| 23/05/2018 | 1.1 | Criação da verificação do documento de RichPicture |Martha Dantas, Victor |
+| 22/05/2018 | 1.0 | Criação da verificação do documento de especificação de casos de uso | Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Dantas, Paulo Lopes |
+| 23/05/2018 | 1.1 | Criação da verificação do documento de RichPicture |Martha Dantas, Victor Gomide |
+| 28/05/2018 | 1.2 | Adição da ata de reunião | Paulo Lopes |
 <br />
 
 ---
