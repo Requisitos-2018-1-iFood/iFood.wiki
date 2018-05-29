@@ -5,7 +5,7 @@ Wiki da matéria <b>Requisitos de Software</b> da Universidade de Brasília - Fa
 
 Equipe de requisitos:
 
-|                                   |  Matrícula |        GitHub       |           E-mail           |
+|                  Nome             |  Matrícula |        GitHub       |           E-mail           |
 |:---------------------------------:|:----------:|:-------------------:|:--------------------------:|
 |       Bruno Dantas       | 15/0120371 | [@BrunoOliveiraDantas](https://github.com/BrunoOliveiraDantas) | oliveiradantas96@gmail.com |
 |     Diego Resende     | 15/0152183 | [@wdresende](https://github.com/wdresende)      |     wdresende@gmail.com    |
