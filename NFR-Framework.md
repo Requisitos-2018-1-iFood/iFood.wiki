@@ -28,6 +28,9 @@ São Utilizados para elicitar Requisitos não funcionais.
    * [Diversidade na lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework/_edit#diversidade-na-lista-de-restaurantes)
 * [Versão 3](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework/_edit#vers%C3%A3o-30)
    * [Confiabilidade dos Restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework/_edit#confiabilidade-dos-restaurantes)
+
+---
+
 ### Versão 1.0
 
 ### Sistema Básico
