@@ -6,6 +6,7 @@
 |23/05/2018|   1.0    |  Adição de novos NFRs | João Vitor  |
 |28/05/2018|   1.1   | Adição da ata de reunião | Paulo Lopes |
 |29/05/2018|   2.0   | Adição da Confiabilidade dos Restaurantes |Bruno Dantas, João Vitor |
+|30/05/2018|   2.1   | Adição do Aumento de Lucro do Ifood |Bruno Dantas, João Vitor |
 
 ## NFR Framework
 
@@ -27,7 +28,10 @@ São Utilizados para elicitar Requisitos não funcionais.
    * [Baixo Tempo de Entrega](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework/_edit#nfr-baixo-tempo-de-entrega)
    * [Diversidade na lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework/_edit#diversidade-na-lista-de-restaurantes)
 * [Versão 3](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework/_edit#vers%C3%A3o-30)
-   * [Confiabilidade dos Restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework/_edit#confiabilidade-dos-restaurantes)
+   * [Confiabilidade dos Restaurantes e Aumento de lucro do iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework/_edit#confiabilidade-dos-restaurantes-e-aumento-de-lucro-do-ifood)
+   * [Confiabilidade dos Restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework/_edit#confiabilidade-dos-restaurantes)  
+   * [Aumento de lucro do iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework/_edit#aumento-de-lucro-do-ifood)
+
 
 ---
 
@@ -53,6 +57,16 @@ São Utilizados para elicitar Requisitos não funcionais.
 
 ### Versão 3.0
 
+### Confiabilidade dos Restaurantes e Aumento de Lucro do iFood
+
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/NFR%20Framework/Confiabilidade%20e%20Maior%20Lucro.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/NFR%20Framework/Confiabilidade%20e%20Maior%20Lucro.jpg)
+
 ### Confiabilidade dos Restaurantes
 
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/NFR%20Framework/Confiabilidade%20dos%20Restaurantes.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/NFR%20Framework/Confiabilidade%20dos%20Restaurantes.jpg)
+
+
+### Aumento de Lucro do iFood
+
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/NFR%20Framework/MaiorLucro.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/NFR%20Framework/MaiorLucro.jpg)
+
