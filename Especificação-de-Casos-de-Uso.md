@@ -420,7 +420,7 @@ Visitante ou Usuário.
     <li>Localização é trocada.</li>
 <br />
 
-## UC11 - Adicionar um prato ao carrinho
+## 11 UC11 - Adicionar um prato ao carrinho
 [Voltar ao Índice](#Índice)
 
 ### 11.1 Descrição
