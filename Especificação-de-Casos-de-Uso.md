@@ -10,7 +10,7 @@
 * [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reuni%C3%A3o:-Especifica%C3%A7%C3%A3o-de-Uso)
 ---
 ## Índice
-  [UC01 - Cadastrar-se no iFood.](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#1-uc01---cadastrar-se-no-ifood)<br />
+  [UC01 - Cadastrar-se no iFood.](#1-uc01---cadastrar-se-no-ifood)<br />
   [UC02 - Visualizar o descobrir.](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#2-uc02---visualizar-o-descobrir)<br />
   [UC03 - Visualizar o Menu de Configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#3-uc03---visualizar-o-menu-de-configura%C3%A7%C3%B5es)<br />
   [UC04 - Buscar restaurante ou prato](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#4-uc04---buscar-restaurante-ou-prato)<br />
