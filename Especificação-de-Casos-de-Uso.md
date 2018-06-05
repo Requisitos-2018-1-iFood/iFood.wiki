@@ -11,20 +11,20 @@
 ---
 ## Índice
   [UC01 - Cadastrar-se no iFood.](#1-uc01---cadastrar-se-no-ifood)<br />
-  [UC02 - Visualizar o descobrir.](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#2-uc02---visualizar-o-descobrir)<br />
-  [UC03 - Visualizar o Menu de Configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#3-uc03---visualizar-o-menu-de-configura%C3%A7%C3%B5es)<br />
-  [UC04 - Buscar restaurante ou prato](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#4-uc04---buscar-restaurante-ou-prato)<br />
-  [UC05 - Configurar outras notificações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#5-uc05---configurar-outras-notifica%C3%A7%C3%B5es)<br />
-  [UC06 - Visualizar avaliações de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#6-uc06---visualizar-avalia%C3%A7%C3%B5es-de-restaurantes)<br />
-  [UC07 - Sugerir restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#7-uc07---sugerir-restaurante)<br />
- [UC08 - Recomendar restaurante (via lista de restaurantes)](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#8-uc08--recomendar-restaurantevia-lista-de-restaurantes)<br />
-  [UC09 - Adicionar restaurante aos favoritos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#9-uc09---adicionar-um-restaurante-aos-favoritos)<br />
-  [UC10 - Trocar endereço](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#10-uc10---trocar-endere%C3%A7o)<br />
-  [UC11 - Adicionar um prato ao carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#11-uc11---adicionar-um-prato-ao-carrinho)<br />
-  [UC12 - Realizar Pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#12-uc12--realizar-pedido)<br />
-  [UC13 - Realizar Pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#13-uc13---realizar-pagamento)<br />
-  [UC14 - Deslogar do aplicativo do iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#14-uc14---deslogar-do-aplicativo-do-ifood)<br />
-  [UC15 - Visualizar histórico de pedidos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#15-uc15---visualizar-hist%C3%B3rico-de-pedidos)
+  [UC02 - Visualizar o descobrir.](#2-uc02---visualizar-o-descobrir)<br />
+  [UC03 - Visualizar o Menu de Configurações](#3-uc03---visualizar-o-menu-de-configura%C3%A7%C3%B5es)<br />
+  [UC04 - Buscar restaurante ou prato](#4-uc04---buscar-restaurante-ou-prato)<br />
+  [UC05 - Configurar outras notificações](#5-uc05---configurar-outras-notifica%C3%A7%C3%B5es)<br />
+  [UC06 - Visualizar avaliações de restaurantes](#6-uc06---visualizar-avalia%C3%A7%C3%B5es-de-restaurantes)<br />
+  [UC07 - Sugerir restaurante](#7-uc07---sugerir-restaurante)<br />
+ [UC08 - Recomendar restaurante (via lista de restaurantes)](#8-uc08--recomendar-restaurantevia-lista-de-restaurantes)<br />
+  [UC09 - Adicionar restaurante aos favoritos](#9-uc09---adicionar-um-restaurante-aos-favoritos)<br />
+  [UC10 - Trocar endereço](#10-uc10---trocar-endere%C3%A7o)<br />
+  [UC11 - Adicionar um prato ao carrinho](#11-uc11---adicionar-um-prato-ao-carrinho)<br />
+  [UC12 - Realizar Pedido](#12-uc12--realizar-pedido)<br />
+  [UC13 - Realizar Pagamento](#13-uc13---realizar-pagamento)<br />
+  [UC14 - Deslogar do aplicativo do iFood](#14-uc14---deslogar-do-aplicativo-do-ifood)<br />
+  [UC15 - Visualizar histórico de pedidos](#15-uc15---visualizar-hist%C3%B3rico-de-pedidos)
 <br />
 <br />
 ## 1. UC01 - Cadastrar-se no iFood
@@ -41,37 +41,37 @@ Visitante
 ### 1.5 Fluxo de Eventos
 #### 1.5.1 Fluxo principal
 <ol>
-    <li>1. Visitante acessa o aplicativo do iFood</li>
-    <li>2. Visitante clica no menu ícone "Eu"</li>
-    <li>3. Visitante clica em "Entrar ou cadastrar"</li>
-    <li>4. Visitante clica em "Quero me cadastrar"</li>
-    <li>5. Visitante clica em "Entrar com o Facebook"[FA01] [FA02]</li>
-    <li>6. Visitante é redirecionado para o Facebook _caso esteja logado em sua conta do Facebook o visitante já é cadastrado no iFood_</li>
-    <li>7. Visitante realiza login no Facebook</li>
-    <li>8. Visitante permite o iFood utilizar suas informações do Facebook</li>
-    <li>9. Visitante é redirecionado para seu perfil</li>
+    <li>Visitante acessa o aplicativo do iFood</li>
+    <li>Visitante clica no menu ícone "Eu"</li>
+    <li>Visitante clica em "Entrar ou cadastrar"</li>
+    <li>Visitante clica em "Quero me cadastrar"</li>
+    <li>Visitante clica em "Entrar com o Facebook"[FA01] [FA02]</li>
+    <li>Visitante é redirecionado para o Facebook _caso esteja logado em sua conta do Facebook o visitante já é cadastrado no iFood_</li>
+    <li>Visitante realiza login no Facebook</li>
+    <li>Visitante permite o iFood utilizar suas informações do Facebook</li>
+    <li>Visitante é redirecionado para seu perfil</li>
 </ol>
 <br />
 #### 1.5.2 Fluxo Alternativo FA01: Entrar com número de celular
 <ol>
-    <li>1. Visitante clica no botão "Entrar com o Número do Celular".[FE01]</li>
-    <li>2. Visitante é redirecionado para uma aba onde escolhe o DDI do país e digita o seu número de celular.</li>
-    <li>3. Visitante recebe uma sms no número de celular informado com um código de login.</li>
-<li>4. Visitante é redirecionado para uma aba no Ifood para inserir o código recebido.</li>
-    <li>5. Visitante é redirecionado para o seu perfil.</li>
+    <li>Visitante clica no botão "Entrar com o Número do Celular".[FE01]</li>
+    <li>Visitante é redirecionado para uma aba onde escolhe o DDI do país e digita o seu número de celular.</li>
+    <li>Visitante recebe uma sms no número de celular informado com um código de login.</li>
+<li>Visitante é redirecionado para uma aba no Ifood para inserir o código recebido.</li>
+    <li>Visitante é redirecionado para o seu perfil.</li>
 </ol>
 #### 1.5.3 Fluxo Alternativo FA02: Entrar com email
 <ol>
-    <li>1. Visitante preenche os campos: nome, telefone, email e senha. [FE01]</li>
-    <li>2. Visitante clica em "Criar conta".</li>
-    <li>3. Visitante recebe mensagem de criação de conta no iFood em seu email.</li>
-    <li>4. Visitante é redirecionado para o seu perfil.</li>
+    <li>Visitante preenche os campos: nome, telefone, email e senha. [FE01]</li>
+    <li>Visitante clica em "Criar conta".</li>
+    <li>Visitante recebe mensagem de criação de conta no iFood em seu email.</li>
+    <li>Visitante é redirecionado para o seu perfil.</li>
 </ol>
 #### 1.5.4 Fluxo de Exceção FE01: Campos preenchidos incorretamente
 <ol>
-    <li>1. Visitante preenche os campos de forma incorreta</li>
-    <li>2. O campo é limpo</li>
-    <li>4. Volta para os passos 1 do [FA01] ou 2 do [FA02].</li>
+    <li>Visitante preenche os campos de forma incorreta</li>
+    <li>O campo é limpo</li>
+    <li>Volta para os passos 1 do [FA01] ou 2 do [FA02].</li>
 </ol>
 <br />
 <br />
@@ -90,15 +90,15 @@ Este caso de uso refere-se ao acesso do filtro descobrir pelo [visitante]() ou [
 ### 2.5 Fluxo de Eventos
 #### 2.5.1 Fluxo principal
 <ol>
-    <li>1. Visitante acessa o aplicativo do iFood</li>
-    <li>2. Visitante clica no menu ícone "Descobrir"</li>
-    <li>3. Visitante é redirecionado para lista sugerida pelo iFood com o filtro descobrir[FE01]</li>
+    <li>Visitante acessa o aplicativo do iFood</li>
+    <li>Visitante clica no menu ícone "Descobrir"</li>
+    <li>Visitante é redirecionado para lista sugerida pelo iFood com o filtro descobrir[FE01]</li>
 </ol>
 <br />
 #### 2.5.2 Fluxo de Exceção FE01: Lista sugerida pelo iFood não é mostrada corretamente
 <ol>
-    <li>1. Visitante recarrega aplicativo.</li>
-    <li>2. Volta para o passo 2 do fluxo principal</li>
+    <li>Visitante recarrega aplicativo.</li>
+    <li>Volta para o passo 2 do fluxo principal</li>
 </ol>
 <br />
 <br />
@@ -117,17 +117,17 @@ Este caso de uso refere-se ao acesso do menu de configurações pelo [visitante]
 ### 3.5 Fluxo de Eventos
 #### 3.5.1 Fluxo principal
 <ol>
-    <li>1. Visitante ou usuário acessa o aplicativo do iFood</li>
-    <li>2. Visitante ou usuário clica no ícone "Eu"</li>
-    <li>3. Visitante ou usuário [FE01]</li>
-    <li>4. Usuário clica no botão "configurações", que possui a forma de uma engrenagem.</li>
-    <li>5. Menu de configurações é acessado com sucesso</li>
+    <li>Visitante ou usuário acessa o aplicativo do iFood</li>
+    <li>Visitante ou usuário clica no ícone "Eu"</li>
+    <li>Visitante ou usuário [FE01]</li>
+    <li>Usuário clica no botão "configurações", que possui a forma de uma engrenagem.</li>
+    <li>Menu de configurações é acessado com sucesso</li>
 </ol>
 <br />
 #### 3.5.2 Fluxo de Exceção FE01: Menu de configurações não é carregado
 <ol>
-    <li>1. Visitante recarrega aplicativo.</li>
-    <li>2. Volta para o passo 2 do fluxo principal</li>
+    <li>Visitante recarrega aplicativo.</li>
+    <li>Volta para o passo 2 do fluxo principal</li>
 </ol>
 <br />
 <br />
@@ -146,21 +146,21 @@ Este caso de uso refere-se a busca de restaurante ou prato pelo [visitante]() ou
 ### Fluxo de Eventos
 #### 4.5.1 Fluxo principal
 <ol>
-    <li>1. Visitante ou usuário acessa o aplicativo do iFood</li>
-    <li>2. Visitante ou usuário acessa o campo de pesquisa</li>
-    <li>3. Visitante ou usuário insere palavras-chave de sua pesquisa[FA01]</li>
-    <li>4. Visitante ou usuário visualiza o restaurante ou prato resultante ou da pesquisa[FE01]</li>
+    <li>Visitante ou usuário acessa o aplicativo do iFood</li>
+    <li>Visitante ou usuário acessa o campo de pesquisa</li>
+    <li>Visitante ou usuário insere palavras-chave de sua pesquisa[FA01]</li>
+    <li>Visitante ou usuário visualiza o restaurante ou prato resultante ou da pesquisa[FE01]</li>
 </ol>
 <br />
 #### 4.5.2 Fluxo de Exceção FE01: Prato ou resultante não existente
 <ol>
-    <li>1. Visitante ou usuário recebe mensagem da inexistência do prato ou restaurante.</li>
-    <li>2. Volta para o passo 2 do fluxo principal</li>
+    <li>Visitante ou usuário recebe mensagem da inexistência do prato ou restaurante.</li>
+    <li>Volta para o passo 2 do fluxo principal</li>
 </ol>
 #### 4.5.3 Fluxo Alternativo FA01: O visitante ou usuário desiste da pesquisa
 <ol>
-    <li>1. Visitante ou usuário não confirma a pesquisa de restaurante ou prato.</li>
-    <li>2. O restaurante ou prato não é pesquisado</li>
+    <li>Visitante ou usuário não confirma a pesquisa de restaurante ou prato.</li>
+    <li>O restaurante ou prato não é pesquisado</li>
 </ol>
 <br />
 <br />
@@ -180,12 +180,12 @@ Este caso de uso refere-se a configuração de outra notificação pelo [usuári
 ### 5.5 Fluxo de Eventos
 #### 5.5.1 Fluxo principal
 <ol>
-    <li>1. Visitante ou usuário acessa o aplicativo do iFood</li>
-    <li>2. Visitante ou usuário clica no ícone "Eu"</li>
-    <li>3. Visitante ou usuário [FE01]</li>
-    <li>4. Usuário clica no botão "configurações", que possui a forma de uma engrenagem.</li>
-    <li>5. Usuário clica em "notificações"</li>
-    <li>6. Usuário ativa ou desativa as "notificações"</li>
+    <li>Visitante ou usuário acessa o aplicativo do iFood</li>
+    <li>Visitante ou usuário clica no ícone "Eu"</li>
+    <li>Visitante ou usuário [FE01]</li>
+    <li>Usuário clica no botão "configurações", que possui a forma de uma engrenagem.</li>
+    <li>Usuário clica em "notificações"</li>
+    <li>Usuário ativa ou desativa as "notificações"</li>
 </ol>
 <br />
 ## 6 UC06 - Visualizar avaliações de restaurantes
@@ -204,22 +204,22 @@ Usuários e Visitantes
 ### 6.5 Fluxo de Eventos
 #### 6.5.1 Fluxo principal
 <ol>
-    <li>1. O Usuário e/ou visitante inicia o aplicativo</li>
-    <li>2. O Usuário e/ou visitante seleciona o restaurante</li>
-    <li>3. O Usuário e/ou visitante acessa a aba de avaliações do restaurante</li>
-    <li>4. As avaliações feitas são mostradas para o usuário e/ou visitante</li>
+    <li>O Usuário e/ou visitante inicia o aplicativo</li>
+    <li>O Usuário e/ou visitante seleciona o restaurante</li>
+    <li>O Usuário e/ou visitante acessa a aba de avaliações do restaurante</li>
+    <li>As avaliações feitas são mostradas para o usuário e/ou visitante</li>
 </ol>
 <br />
 #### 6.5.2 Fluxo Alternativo FA01: Acessar Carrinho
 <ol>
-<li>1. O usuário e/ou visitante clica no ícone do carrinho.</li>
-    <li>2. O usuário e/ou visitante sai da página com avaliações.</li>
+<li>O usuário e/ou visitante clica no ícone do carrinho.</li>
+    <li>O usuário e/ou visitante sai da página com avaliações.</li>
 </ol>
 <br />
 #### 6.5.3 Fluxo Alternativo FA02: Voltar para a página anterior
 <ol>
-<li>1. O usuário e/ou visitante clica no ícone para voltar à página anterior.</li>
-<li>2. O usuário e/ou visitante retorna a página com a lista de restaurantes.</li>
+<li>O usuário e/ou visitante clica no ícone para voltar à página anterior.</li>
+<li>O usuário e/ou visitante retorna a página com a lista de restaurantes.</li>
 </ol>
 <br />
 <br />
@@ -238,22 +238,22 @@ Usuários
 ### 6.5 Fluxo de Eventos
 #### 6.5.1 Fluxo principal
 <ol>
-<li>1. O usuário acessa a página de perfil.</li>
-<li>2. O usuário acessa as configurações.</li>
-<li>3. O usuário clica em sugerir restaurantes.</li>
-<li>4. O usuário vota em um restaurante sugerido pelo aplicativo.</li>
-<li>5. O usuário sugere um novo restaurante informando email, nome do estabelecimento e contato</li>
+<li>O usuário acessa a página de perfil.</li>
+<li>O usuário acessa as configurações.</li>
+<li>O usuário clica em sugerir restaurantes.</li>
+<li>O usuário vota em um restaurante sugerido pelo aplicativo.</li>
+<li>O usuário sugere um novo restaurante informando email, nome do estabelecimento e contato</li>
 </ol>
 <br />
 #### 6.5.2 Fluxo Alternativo FA01: Busca restaurante
 <ol>
-<li> 1. O usuário busca um restaurante para votar.</li>
-    <li>2. O usuário vota no restaurante buscado.</li>
+<li>O usuário busca um restaurante para votar.</li>
+    <li>O usuário vota no restaurante buscado.</li>
 </ol>
 #### 6.5.3 Fluxo Alternativo FA02: Voltar para a página anterior
 <ol>
-<li>1. O usuário clica no ícone para voltar à página anterior.</li>
-<li>2. O usuário retorna a página de configurações..</li>
+<li>O usuário clica no ícone para voltar à página anterior.</li>
+<li>O usuário retorna a página de configurações..</li>
 </ol>
 <br />
 <br />
@@ -272,23 +272,23 @@ Usuários
 ### 7.5 Fluxo de Eventos
 #### 7.5.1 Fluxo principal
 <ol>
-<li>1. O usuário inicia aplicação.</li>
-<li>2. O usuário visualiza a lista de restaurantes.</li>
-<li>3. O usuário clica em sugerir restaurante.</li>
-<li>4. O usuário vota em um restaurante sugerido.</li>
-<li>5. O usuário sugere um novo restaurante.</li>
+<li>O usuário inicia aplicação.</li>
+<li>O usuário visualiza a lista de restaurantes.</li>
+<li>O usuário clica em sugerir restaurante.</li>
+<li>O usuário vota em um restaurante sugerido.</li>
+<li>O usuário sugere um novo restaurante.</li>
 </ol>
 <br />
 #### 7.5.2 Fluxo Alternativo FA01: Inserir localização manualmente
 <ol>
-    <li>1. O usuário busca um restaurante para votar.</li>
-    <li>2. O usuário vota no restaurante buscado.</li>
+    <li>O usuário busca um restaurante para votar.</li>
+    <li>O usuário vota no restaurante buscado.</li>
 </ol>
 <br />
 #### 7.5.3 Fluxo Alternativo FA02: Voltar para a página anterior
 <ol>
-<li>1. O usuário clica no ícone para voltar à página anterior.</li>
-<li>2. O usuário retorna a página de configurações.</li>
+<li>O usuário clica no ícone para voltar à página anterior.</li>
+<li>O usuário retorna a página de configurações.</li>
 </ol>
 <br />
 <br />
@@ -308,19 +308,19 @@ Usuário
 ### 8.5 Fluxo de Eventos
 #### 8.5.1 Fluxo principal
 <ol>
-<li>1. O usuário inicia aplicação.</li>
-<li>2. O usuário busca o restaurante desejado.</li>
-<li>3. O usuário acessa a página do restaurante que deseja favoritar.</li>
-<li>4. O usuário clica no botão "Favoritar restaurante", que possui a forma de um coração.</li>
-<li>5. O restaurante é adicionado à lista de favoritos do usuário.</li>
+<li>O usuário inicia aplicação.</li>
+<li>O usuário busca o restaurante desejado.</li>
+<li>O usuário acessa a página do restaurante que deseja favoritar.</li>
+<li>O usuário clica no botão "Favoritar restaurante", que possui a forma de um coração.</li>
+<li>O restaurante é adicionado à lista de favoritos do usuário.</li>
 </ol>
 <br />
 #### 8.5.2 Fluxo Alternativo FA01: Selecionar restaurante na lista
 <ol>
-<li>1. O usuário visualiza a lista de restaurantes próximos.</li>
-<li>2. O usuário acessa a página do restaurante que deseja favoritar.</li>
-<li>3. O usuário clica no botão "Favoritar restaurante", que possui a forma de um coração.</li>
-<li>4. O restaurante é adicionado à lista de favoritos do usuário.</li>
+<li>O usuário visualiza a lista de restaurantes próximos.</li>
+<li>O usuário acessa a página do restaurante que deseja favoritar.</li>
+<li>O usuário clica no botão "Favoritar restaurante", que possui a forma de um coração.</li>
+<li>O restaurante é adicionado à lista de favoritos do usuário.</li>
 </ol>
 <br />
 
@@ -648,3 +648,5 @@ São listados os restaurantes em duas listas, disponíveis e não disponíveis.
     4. Voltar para passo [FP02].
 <br />
 <br />
+
+
