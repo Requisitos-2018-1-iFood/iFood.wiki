@@ -20,7 +20,7 @@
   [UC06 - Visualizar avaliações de restaurantes](#6-uc06---visualizar-avalia%C3%A7%C3%B5es-de-restaurantes)<br />
   [UC07 - Sugerir restaurante](#7-uc07---sugerir-restaurante)<br />
  [UC08 - Recomendar restaurante (via lista de restaurantes)](#8-uc08--recomendar-restaurantevia-lista-de-restaurantes)<br />
-  [UC09 - Adicionar restaurante aos favoritos](#9-uc09---adicionar-um-restaurante-aos-favoritos)<br />
+  [UC09 - Adicionar restaurante aos favoritos](#9-uc09---adicionar-restaurante-aos-favoritos)<br />
   [UC10 - Trocar endereço](#10-uc10---trocar-endere%C3%A7o)<br />
   [UC11 - Adicionar um prato ao carrinho](#11-uc11---adicionar-um-prato-ao-carrinho)<br />
   [UC12 - Realizar Pedido](#12-uc12--realizar-pedido)<br />
