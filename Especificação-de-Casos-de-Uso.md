@@ -23,7 +23,7 @@
   [UC09 - Adicionar restaurante aos favoritos](#9-uc09---adicionar-um-restaurante-aos-favoritos)<br />
   [UC10 - Trocar endereço](#10-uc10---trocar-endere%C3%A7o)<br />
   [UC11 - Adicionar um prato ao carrinho](#11-uc11---adicionar-um-prato-ao-carrinho)<br />
-  [UC12 - Realizar Pedido](#12-uc12--realizar-pedido)<br />
+  [UC12 - Realizar Pedido](#12-uc12---realizar-pedido)<br />
   [UC13 - Realizar Pagamento](#13-uc13---realizar-pagamento)<br />
   [UC14 - Deslogar do aplicativo do iFood](#14-uc14---deslogar-do-aplicativo-do-ifood)<br />
   [UC15 - Visualizar histórico de pedidos](#15-uc15---visualizar-hist%C3%B3rico-de-pedidos)
