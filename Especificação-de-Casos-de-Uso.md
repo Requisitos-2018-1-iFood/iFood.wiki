@@ -51,7 +51,7 @@ Visitante
     <li>Visitante permite o iFood utilizar suas informações do Facebook</li>
     <li>Visitante é redirecionado para seu perfil</li>
 </ol>
-<br />
+
 #### 1.5.2 Fluxo Alternativo FA01: Entrar com número de celular
 <ol>
     <li>Visitante clica no botão "Entrar com o Número do Celular".[FE01]</li>
@@ -60,6 +60,7 @@ Visitante
 <li>Visitante é redirecionado para uma aba no Ifood para inserir o código recebido.</li>
     <li>Visitante é redirecionado para o seu perfil.</li>
 </ol>
+
 #### 1.5.3 Fluxo Alternativo FA02: Entrar com email
 <ol>
     <li>Visitante preenche os campos: nome, telefone, email e senha. [FE01]</li>
