@@ -6,26 +6,28 @@
 |  27/05/2018  | 0.3 | Adicionando a ata de reunião | Paulo Lopes |
 |  05/06/2018  | 1.0 | Atualização das especificações de casos de Uso | Martha Dantas, Paulo Lopes |
 ---
+
 #### Pré-Rastreabilidade
 * [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reuni%C3%A3o:-Especifica%C3%A7%C3%A3o-de-Uso)
 ---
 ## Índice
-  [UC01 - Cadastrar-se no iFood.](#1-uc01---cadastrar-se-no-ifood)<br />
-  [UC02 - Visualizar o descobrir.](#2-uc02---visualizar-o-descobrir)<br />
-  [UC03 - Visualizar o Menu de Configurações](#3-uc03---visualizar-o-menu-de-configura%C3%A7%C3%B5es)<br />
-  [UC04 - Buscar restaurante ou prato](#4-uc04---buscar-restaurante-ou-prato)<br />
-  [UC05 - Configurar outras notificações](#5-uc05---configurar-outras-notifica%C3%A7%C3%B5es)<br />
-  [UC06 - Visualizar avaliações de restaurantes](#6-uc06---visualizar-avalia%C3%A7%C3%B5es-de-restaurantes)<br />
-  [UC07 - Sugerir restaurante](#7-uc07---sugerir-restaurante)<br />
- [UC08 - Recomendar restaurante (via lista de restaurantes)](#8-uc08--recomendar-restaurantevia-lista-de-restaurantes)<br />
-  [UC09 - Adicionar restaurante aos favoritos](#9-uc09---adicionar-um-restaurante-aos-favoritos)<br />
-  [UC10 - Trocar endereço](#10-uc10---trocar-endere%C3%A7o)<br />
-  [UC11 - Adicionar um prato ao carrinho](#11-uc11---adicionar-um-prato-ao-carrinho)<br />
-  [UC12 - Realizar Pedido](#12-uc12--realizar-pedido)<br />
-  [UC13 - Realizar Pagamento](#13-uc13---realizar-pagamento)<br />
-  [UC14 - Deslogar do aplicativo do iFood](#14-uc14---deslogar-do-aplicativo-do-ifood)<br />
-  [UC15 - Visualizar histórico de pedidos](#15-uc15---visualizar-hist%C3%B3rico-de-pedidos)
-<br />
+<ol>
+    <li>[UC01 - Cadastrar-se no iFood.](#1-uc01---cadastrar-se-no-ifood)</li>
+    <li>[UC02 - Visualizar o descobrir.](#2-uc02---visualizar-o-descobrir)</li>
+<li>[UC03 - Visualizar o Menu de Configurações](#3-uc03---visualizar-o-menu-de-configura%C3%A7%C3%B5es)</li>
+<li>[UC04 - Buscar restaurante ou prato](#4-uc04---buscar-restaurante-ou-prato)</li>
+<li>[UC05 - Configurar outras notificações](#5-uc05---configurar-outras-notifica%C3%A7%C3%B5es)</li>
+<li>[UC06 - Visualizar avaliações de restaurantes](#6-uc06---visualizar-avalia%C3%A7%C3%B5es-de-restaurantes)</li>
+<li>[UC07 - Sugerir restaurante](#7-uc07---sugerir-restaurante)</li>
+<li>[UC08 - Recomendar restaurante (via lista de restaurantes)](#8-uc08--recomendar-restaurantevia-lista-de-restaurantes)</li>
+<li>[UC09 - Adicionar restaurante aos favoritos](#9-uc09---adicionar-um-restaurante-aos-favoritos)</li>
+<li>[UC10 - Trocar endereço](#10-uc10---trocar-endere%C3%A7o)</li>
+<li>[UC11 - Adicionar um prato ao carrinho](#11-uc11---adicionar-um-prato-ao-carrinho)</li>
+<li>[UC12 - Realizar Pedido](#12-uc12--realizar-pedido)</li>
+<li>[UC13 - Realizar Pagamento](#13-uc13---realizar-pagamento)</li>
+<li>[UC14 - Deslogar do aplicativo do iFood](#14-uc14---deslogar-do-aplicativo-do-ifood)</li>
+<li>[UC15 - Visualizar histórico de pedidos](#15-uc15---visualizar-hist%C3%B3rico-de-pedidos)</li>
+</ol>
 <br />
 ## 1. UC01 - Cadastrar-se no iFood
 [Voltar ao Índice](#Índice)
@@ -60,7 +62,6 @@ Visitante
 <li>Visitante é redirecionado para uma aba no Ifood para inserir o código recebido.</li>
     <li>Visitante é redirecionado para o seu perfil.</li>
 </ol>
-
 #### 1.5.3 Fluxo Alternativo FA02: Entrar com email
 <ol>
     <li>Visitante preenche os campos: nome, telefone, email e senha. [FE01]</li>
@@ -647,7 +648,3 @@ São listados os restaurantes em duas listas, disponíveis e não disponíveis.
 **Fluxo de Exceção FE01:** Restaurantes não são encontrados
     3. O aplicativo retorna uma mensagem que não encontro nenhum restaurante.
     4. Voltar para passo [FP02].
-<br />
-<br />
-
-
