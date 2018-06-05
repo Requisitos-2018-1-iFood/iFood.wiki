@@ -4,7 +4,7 @@
 |:----------:|:-------:|:----------------------:|:-----------------------:|
 |  17/04/2018  | 0.1 | Abertura do documento | João Vitor  |
 |  17/04/2018  | 0.2 | Adicionando as especificações dos casos de uso  | Lucas Gomes  |
-|  27/05/2018  | 1.0 | Adicionando a ata de reunião | Paulo Lopes |
+|  27/05/2018  | 0.3 | Adicionando a ata de reunião | Paulo Lopes |
 
 ---
 #### Pré-Rastreabilidade
