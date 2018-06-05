@@ -12,8 +12,8 @@
 ---
 ## Índice
 <ol>
-    <li> [UC01 - Cadastrar-se no iFood.](#1-uc01---cadastrar-se-no-ifood)</li>
-    <li> [UC02 - Visualizar o descobrir.](#2-uc02---visualizar-o-descobrir)</li>
+<li> [UC01 - Cadastrar-se no iFood.](#1-uc01---cadastrar-se-no-ifood)</li>
+<li> [UC02 - Visualizar o descobrir.](#2-uc02---visualizar-o-descobrir)</li>
 <li> [UC03 - Visualizar o Menu de Configurações](#3-uc03---visualizar-o-menu-de-configura%C3%A7%C3%B5es)</li>
 <li> [UC04 - Buscar restaurante ou prato](#4-uc04---buscar-restaurante-ou-prato)</li>
 <li> [UC05 - Configurar outras notificações](#5-uc05---configurar-outras-notifica%C3%A7%C3%B5es)</li>
