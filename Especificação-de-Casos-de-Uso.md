@@ -11,6 +11,7 @@
 * [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reuni%C3%A3o:-Especifica%C3%A7%C3%A3o-de-Uso)
 ---
 ## Índice
+
 <ol>
 <li> [UC01 - Cadastrar-se no iFood.](#1-uc01---cadastrar-se-no-ifood)</li>
 <li> [UC02 - Visualizar o descobrir.](#2-uc02---visualizar-o-descobrir)</li>
