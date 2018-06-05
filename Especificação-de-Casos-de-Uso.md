@@ -34,35 +34,34 @@
 <br />
 <br />
 
-## UC01 - Cadastrar-se no iFood
+## 1. UC01 - Cadastrar-se no iFood
 
-[UC01 - Cadastrar-se no iFood](#Índice)
+### 1.1 Descrição
+Este caso de uso refere-se à criação uma conta pessoal por cada [visitante]().
 
-**Descrição:** Este caso de uso refere-se à criação uma conta pessoal por cada [visitante]().
+### 1.2 Ator Principal
+Visitante
 
-**Ator:** Visitante
+### 1.3 Pré-condições
+- Possuir o aplicativo do iFood instalado
+- Conexão estável com a internet
 
-**Pré-condições:**
+### 1.4 Pós-condições
+- Criação de conta pessoal por conta do visitante no iFood
 
-* Possuir o aplicativo do iFood instalado
-* Conexão estável com a internet
-
-**Pós-condições:**
-
-* Criação de conta pessoal por conta do visitante no iFood
-
-**Fluxo principal:**
-
-    1. Visitante acessa o aplicativo do iFood
-    2. Visitante clica no menu ícone "Eu"
-    3. Visitante clica em "Entrar ou cadastrar"
-    4. Visitante clica em "Quero me cadastrar"
-    5. Visitante clica em "Entrar com o Facebook"[FA01] [FA02]
-    6. Visitante é redirecionado para o Facebook _caso esteja logado em sua conta do Facebook o visitante já é cadastrado no iFood_
-    7. Visitante realiza login no Facebook
-    8. Visitante permite o iFood utilizar suas informações do Facebook
-    9. Visitante é redirecionado para seu perfil
-
+### 1.5 Fluxo de Eventos
+#### 1.5.1 Fluxo principal
+<ol>
+    <li>1. Visitante acessa o aplicativo do iFood</li>
+    <li>2. Visitante clica no menu ícone "Eu"</li>
+    <li>3. Visitante clica em "Entrar ou cadastrar"</li>
+    <li>4. Visitante clica em "Quero me cadastrar"</li>
+    <li>5. Visitante clica em "Entrar com o Facebook"[FA01] [FA02]</li>
+    <li>6. Visitante é redirecionado para o Facebook _caso esteja logado em sua conta do Facebook o visitante já é cadastrado no iFood_</li>
+    <li>7. Visitante realiza login no Facebook</li>
+    <li>8. Visitante permite o iFood utilizar suas informações do Facebook</li>
+    <li>9. Visitante é redirecionado para seu perfil</li>
+</ol>
 <br />
 
 **Fluxo Alternativo FA01:** Entrar com número de celular
