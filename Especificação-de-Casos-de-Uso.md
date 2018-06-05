@@ -343,7 +343,7 @@ Usuários
 </ol>
 <br />
 
-## 9 UC09 -  Adicionar um restaurante aos favoritos
+## 9 UC09 - Adicionar um restaurante aos favoritos
 [Voltar ao índice](#Índice)
 
 ### 9.1 Descrição
