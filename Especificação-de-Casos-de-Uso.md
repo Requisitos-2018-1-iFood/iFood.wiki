@@ -10,6 +10,7 @@
 #### Pré-Rastreabilidade
 * [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reuni%C3%A3o:-Especifica%C3%A7%C3%A3o-de-Uso)
 ---
+
 ## Índice
   [UC01 - Cadastrar-se no iFood.](#1-uc01---cadastrar-se-no-ifood)<br />
   [UC02 - Visualizar o descobrir.](#2-uc02---visualizar-o-descobrir)<br />
@@ -27,18 +28,23 @@
   [UC14 - Deslogar do aplicativo do iFood](#14-uc14---deslogar-do-aplicativo-do-ifood)<br />
   [UC15 - Visualizar histórico de pedidos](#15-uc15---visualizar-hist%C3%B3rico-de-pedidos)
 <br />
-<br />
+
 ## 1. UC01 - Cadastrar-se no iFood
 [Voltar ao Índice](#Índice)
+
 ### 1.1 Descrição
 Este caso de uso refere-se à criação uma conta pessoal por cada [visitante]().
+
 ### 1.2 Ator Principal
 Visitante
+
 ### 1.3 Pré-condições
 - Possuir o aplicativo do iFood instalado
 - Conexão estável com a internet
+
 ### 1.4 Pós-condições
 - Criação de conta pessoal por conta do visitante no iFood
+
 ### 1.5 Fluxo de Eventos
 #### 1.5.1 Fluxo principal
 <ol>
@@ -61,6 +67,7 @@ Visitante
 <li>Visitante é redirecionado para uma aba no Ifood para inserir o código recebido.</li>
     <li>Visitante é redirecionado para o seu perfil.</li>
 </ol>
+
 #### 1.5.3 Fluxo Alternativo FA02: Entrar com email
 <ol>
     <li>Visitante preenche os campos: nome, telefone, email e senha. [FE01]</li>
@@ -68,6 +75,7 @@ Visitante
     <li>Visitante recebe mensagem de criação de conta no iFood em seu email.</li>
     <li>Visitante é redirecionado para o seu perfil.</li>
 </ol>
+
 #### 1.5.4 Fluxo de Exceção FE01: Campos preenchidos incorretamente
 <ol>
     <li>Visitante preenche os campos de forma incorreta</li>
@@ -75,19 +83,23 @@ Visitante
     <li>Volta para os passos 1 do [FA01] ou 2 do [FA02].</li>
 </ol>
 <br />
-<br />
 
 ## 2 UC02 - Visualizar o descobrir
 [Voltar ao Índice](#Índice)
+
 ### 2.1 Descrição
 Este caso de uso refere-se ao acesso do filtro descobrir pelo [visitante]() ou [usuário]().
+
 ### 2.2 Ator Principal
 [Visitante]()/[usuário]()
+
 ### 2.3 Pré-condições
 - Possuir o aplicativo do iFood instalado
 - Conexão estável com a internet
+
 ### 2.4 Pós-condições
 - Visualização da lista sugerida pelo iFood com o filtro descobrir
+
 ### 2.5 Fluxo de Eventos
 #### 2.5.1 Fluxo principal
 <ol>
@@ -96,25 +108,30 @@ Este caso de uso refere-se ao acesso do filtro descobrir pelo [visitante]() ou [
     <li>Visitante é redirecionado para lista sugerida pelo iFood com o filtro descobrir[FE01]</li>
 </ol>
 <br />
+
 #### 2.5.2 Fluxo de Exceção FE01: Lista sugerida pelo iFood não é mostrada corretamente
 <ol>
     <li>Visitante recarrega aplicativo.</li>
     <li>Volta para o passo 2 do fluxo principal</li>
 </ol>
 <br />
-<br />
 
 ## 3 UC03 - Visualizar o menu de configurações
 [Voltar ao Índice](#Índice)
+
 ### 3.1 Descrição
 Este caso de uso refere-se ao acesso do menu de configurações pelo [visitante]() ou [usuário]().
+
 ### 3.2 Ator Principal
 [Visitante]()/[usuário]()
+
 ### 3.3 Pré-condições
 - Possuir o aplicativo do iFood instalado
 - Conexão estável com a internet
+
 ### 3.4 Pós-condições
 - Visualização do menu de configurações pessoais
+
 ### 3.5 Fluxo de Eventos
 #### 3.5.1 Fluxo principal
 <ol>
@@ -125,25 +142,30 @@ Este caso de uso refere-se ao acesso do menu de configurações pelo [visitante]
     <li>Menu de configurações é acessado com sucesso</li>
 </ol>
 <br />
+
 #### 3.5.2 Fluxo de Exceção FE01: Menu de configurações não é carregado
 <ol>
     <li>Visitante recarrega aplicativo.</li>
     <li>Volta para o passo 2 do fluxo principal</li>
 </ol>
 <br />
-<br />
 
 ## 4 UC04 - Buscar restaurante ou prato
 [Voltar ao Índice](#Índice)
+
 ### 4.1 Descrição
 Este caso de uso refere-se a busca de restaurante ou prato pelo [visitante]() ou [usuário]().
+
 ### 4.2 Ator Principal
 [Visitante]()/[usuário]()
+
 ### 4.3 Pré-condições
 - Possuir o aplicativo do iFood instalado
 - Conexão estável com a internet
+
 ### 4.4 Pós-condições:
 - Visualização dos restaurantes ou pratos pesquisados
+
 ### Fluxo de Eventos
 #### 4.5.1 Fluxo principal
 <ol>
@@ -153,31 +175,37 @@ Este caso de uso refere-se a busca de restaurante ou prato pelo [visitante]() ou
     <li>Visitante ou usuário visualiza o restaurante ou prato resultante ou da pesquisa[FE01]</li>
 </ol>
 <br />
+
 #### 4.5.2 Fluxo de Exceção FE01: Prato ou resultante não existente
 <ol>
     <li>Visitante ou usuário recebe mensagem da inexistência do prato ou restaurante.</li>
     <li>Volta para o passo 2 do fluxo principal</li>
 </ol>
+
 #### 4.5.3 Fluxo Alternativo FA01: O visitante ou usuário desiste da pesquisa
 <ol>
     <li>Visitante ou usuário não confirma a pesquisa de restaurante ou prato.</li>
     <li>O restaurante ou prato não é pesquisado</li>
 </ol>
 <br />
-<br />
 
 ## 5 UC05 - Configurar outras notificações
 [Voltar ao Índice](#Índice)
+
 ### 5.1 Descrição
 Este caso de uso refere-se a configuração de outra notificação pelo [usuário]().
+
 ### 5.2 Ator Principal
 [usuário]()
+
 ### 5.3 Pré-condições
 - Possuir o aplicativo do iFood instalado
 - Conexão estável com a internet
 - Possuir conta no iFood
+
 ### 5.4 Pós-condições
 - Configurações de outras notificações por parte do usuário
+
 ### 5.5 Fluxo de Eventos
 #### 5.5.1 Fluxo principal
 <ol>
@@ -189,19 +217,25 @@ Este caso de uso refere-se a configuração de outra notificação pelo [usuári
     <li>Usuário ativa ou desativa as "notificações"</li>
 </ol>
 <br />
+
 ## 6 UC06 - Visualizar avaliações de restaurantes
 [Voltar ao Índice](#Índice)
+
 ### 6.1 Descrição
 Permite que o usuário e/ou visitante  possa visualizar todas as avaliações que já foram feitas
+
 ### 6.2 Ator Principal
 Usuários e Visitantes
+
 ### 6.3 Pré-condições
 - Ter acesso a internet
 - Ter o aplicativo instalado no aparelho
 - Perfil do restaurante existir no aplicativo
 - Usuário ou visitante ter visualizado perfil do restaurante
+
 ### 6.4 Pós-condições
 - Avaliações do restaurante são mostradas na tela
+
 ### 6.5 Fluxo de Eventos
 #### 6.5.1 Fluxo principal
 <ol>
@@ -211,33 +245,40 @@ Usuários e Visitantes
     <li>As avaliações feitas são mostradas para o usuário e/ou visitante</li>
 </ol>
 <br />
+
 #### 6.5.2 Fluxo Alternativo FA01: Acessar Carrinho
 <ol>
 <li>O usuário e/ou visitante clica no ícone do carrinho.</li>
     <li>O usuário e/ou visitante sai da página com avaliações.</li>
 </ol>
 <br />
+
 #### 6.5.3 Fluxo Alternativo FA02: Voltar para a página anterior
 <ol>
 <li>O usuário e/ou visitante clica no ícone para voltar à página anterior.</li>
 <li>O usuário e/ou visitante retorna a página com a lista de restaurantes.</li>
 </ol>
 <br />
-<br />
+
 ## 7 UC07 - Sugerir restaurante (via configurações do perfil)
 [Voltar ao índice](#Índice)
-### 6.1 Descrição
+
+### 7.1 Descrição
 Permite que o usuário possa sugerir novos restaurantes pré-selecionados pelo aplicativo por meio de votação ou sugerindo um novo restaurante não citado pelo aplicativo 
-### 6.2 Ator Principal
+
+### 7.2 Ator Principal
 Usuários
-### 6.3 Pré-condições
+
+### 7.3 Pré-condições
 - Usuário estar logado no sistema.
 - O Usuário deve entrar na aba do perfil.
 - O Usuário deve entrar nas de configurações.
-### 6.4 Pós-condições
+
+### 7.4 Pós-condições
 - O aplicativo retorna uma mensagem de confirmação da sugestão
-### 6.5 Fluxo de Eventos
-#### 6.5.1 Fluxo principal
+
+### 7.5 Fluxo de Eventos
+#### 7.5.1 Fluxo principal
 <ol>
 <li>O usuário acessa a página de perfil.</li>
 <li>O usuário acessa as configurações.</li>
@@ -246,32 +287,39 @@ Usuários
 <li>O usuário sugere um novo restaurante informando email, nome do estabelecimento e contato</li>
 </ol>
 <br />
-#### 6.5.2 Fluxo Alternativo FA01: Busca restaurante
+
+#### 7.5.2 Fluxo Alternativo FA01: Busca restaurante
 <ol>
 <li>O usuário busca um restaurante para votar.</li>
     <li>O usuário vota no restaurante buscado.</li>
 </ol>
-#### 6.5.3 Fluxo Alternativo FA02: Voltar para a página anterior
+
+#### 7.5.3 Fluxo Alternativo FA02: Voltar para a página anterior
 <ol>
 <li>O usuário clica no ícone para voltar à página anterior.</li>
 <li>O usuário retorna a página de configurações..</li>
 </ol>
 <br />
-<br />
-## 7 UC08 - Recomendar restaurante(via lista de restaurantes)
+
+## 8 UC08 - Recomendar restaurante(via lista de restaurantes)
 [Voltar ao índice](#Índice)
-### 7.1 Descrição
+
+### 8.1 Descrição
 Permite que o usuário possa sugerir novos restaurantes direto da lista dos restaurantes
-### 7.2 Ator Principal
+
+### 8.2 Ator Principal
 Usuários
-### 7.3 Pré-condições
+
+### 8.3 Pré-condições
 - Usuário deve iniciar o aplicativo.
 - Usuário estar logado no sistema.
 - O Usuário deve entrar nas de configurações.
-### 7.4 Pós-condições
+
+### 8.4 Pós-condições
 - Restaurante é recomendado a ser incluído no iFood.
-### 7.5 Fluxo de Eventos
-#### 7.5.1 Fluxo principal
+
+### 8.5 Fluxo de Eventos
+#### 8.5.1 Fluxo principal
 <ol>
 <li>O usuário inicia aplicação.</li>
 <li>O usuário visualiza a lista de restaurantes.</li>
@@ -280,34 +328,41 @@ Usuários
 <li>O usuário sugere um novo restaurante.</li>
 </ol>
 <br />
-#### 7.5.2 Fluxo Alternativo FA01: Inserir localização manualmente
+
+#### 8.5.2 Fluxo Alternativo FA01: Inserir localização manualmente
 <ol>
     <li>O usuário busca um restaurante para votar.</li>
     <li>O usuário vota no restaurante buscado.</li>
 </ol>
 <br />
-#### 7.5.3 Fluxo Alternativo FA02: Voltar para a página anterior
+
+#### 8.5.3 Fluxo Alternativo FA02: Voltar para a página anterior
 <ol>
 <li>O usuário clica no ícone para voltar à página anterior.</li>
 <li>O usuário retorna a página de configurações.</li>
 </ol>
 <br />
-<br />
-## 8 UC09 -  Adicionar um restaurante aos favoritos
+
+## 9 UC09 -  Adicionar um restaurante aos favoritos
 [Voltar ao índice](#Índice)
-### 8.1 Descrição
+
+### 9.1 Descrição
 Permite que o usuário adicione um restaurante à sua lista de favoritos.
-### 8.2 Ator Principal
+
+### 9.2 Ator Principal
 Usuário
-### 8.3 Pré-condições
+
+### 9.3 Pré-condições
 - Usuário deve iniciar o aplicativo.
 - Usuário deve estar cadastrado no sistema.
 - Usuário deve estar logado no sistema.
 - O Usuário deve estar na página do restaurante que deseja favoritar.
-### 8.4 Pós-condições
+
+### 9.4 Pós-condições
 -  Restaurante adicionado à lista de favoritos.
-### 8.5 Fluxo de Eventos
-#### 8.5.1 Fluxo principal
+
+### 9.5 Fluxo de Eventos
+#### 9.5.1 Fluxo principal
 <ol>
 <li>O usuário inicia aplicação.</li>
 <li>O usuário busca o restaurante desejado.</li>
@@ -316,7 +371,8 @@ Usuário
 <li>O restaurante é adicionado à lista de favoritos do usuário.</li>
 </ol>
 <br />
-#### 8.5.2 Fluxo Alternativo FA01: Selecionar restaurante na lista
+
+#### 9.5.2 Fluxo Alternativo FA01: Selecionar restaurante na lista
 <ol>
 <li>O usuário visualiza a lista de restaurantes próximos.</li>
 <li>O usuário acessa a página do restaurante que deseja favoritar.</li>
@@ -325,31 +381,45 @@ Usuário
 </ol>
 <br />
 
-## UC10 - Trocar endereço
+## 10 UC10 - Trocar endereço
 [UC10 - Trocar endereço](#Índice)
-**Descrição:** Este caso de uso refere-se à trocar a localização atual do [visitante]() ou [usuário]().
-**Ator:** Visitante ou Usuário.
-**Pré-condições:**
-* Possuir o aplicativo do iFood instalado.
-* Conexão estável com a internet.
-**Pós-condições:**
-* Sistema respondendo coerentemente com a localização inserida.
-**Fluxo principal:**
-    1. Visitante ou usuário acessa o aplicativo do iFood
-    2. Visitante ou usuário clica no ícone "TROCAR"
-    3. Visitante ou usuário seleciona a opção “Usar minha localização”
-    4. Localização é trocada usando GPS do aparelho
+
+### 10.1 Descrição
+Este caso de uso refere-se à trocar a localização atual do [visitante]() ou [usuário]().
+
+### 10.2 Ator Principal
+Visitante ou Usuário.
+
+### 10.3 Pré-condições
+- Possuir o aplicativo do iFood instalado.
+- Conexão estável com a internet.
+
+### 10.4 Pós-condições
+- Sistema respondendo coerentemente com a localização inserida.
+
+### 10.5 Fluxo de Eventos
+#### 10.5.1 Fluxo principal
+<ol>
+    <li> Visitante ou usuário acessa o aplicativo do iFood</li>
+    <li> Visitante ou usuário clica no ícone "TROCAR"</li>
+    <li> Visitante ou usuário seleciona a opção “Usar minha localização”</li>
+    <li> Localização é trocada usando GPS do aparelho</li>
+</ol>
+
+#### 10.5.2 Fluxo Alternativo FA01: Inserir endereço manualmente
+<ol>    
+<li> Visitante ou usuário seleciona a opção "Inserir endereço".</li>
+    <li> Visitante ou usuário coloca seu CEP para ajudar, ou vai diretamente preencher os campos: estado, cidade, endereço, número.</li>
+    <li> Visitante ou usuário seleciona o endereço sugerido pelo aplicativo.</li>
+    <li> Localização é trocada.</li>
+</ol>
+
+#### 10.5.3 Fluxo Alternativo FA02: Utilizar últimos endereços utilizados
+<ol>
+    <li>Visitante ou usuário seleciona dentre os endereços listados na tabela “Últimos endereços usados”</li>
+    <li>Localização é trocada.</li>
 <br />
-**Fluxo Alternativo FA01:** Inserir endereço manualmente
-    1. Visitante ou usuário seleciona a opção "Inserir endereço".
-    2. Visitante ou usuário coloca seu CEP para ajudar, ou vai diretamente preencher os campos: estado, cidade, endereço, número.
-    3. Visitante ou usuário seleciona o endereço sugerido pelo aplicativo.
-    4. Localização é trocada.
-**Fluxo Alternativo FA02:** Utilizar últimos endereços utilizados
-    1. Visitante ou usuário seleciona dentre os endereços listados na tabela “Últimos endereços usados”
-    2. Localização é trocada.
-<br />
-<br />
+
 ## UC11 - Adicionar um prato ao carrinho
 [UC11 - Adicionar um prato ao carrinho](#Índice)
 **Descrição:** Após a escolha do [prato]() desejado o [usuário]()/[visitante]() envia-o para o [carrinho]() .
