@@ -18,7 +18,7 @@
   [UC04 - Buscar restaurante ou prato](#4-uc04---buscar-restaurante-ou-prato)<br />
   [UC05 - Configurar outras notificações](#5-uc05---configurar-outras-notifica%C3%A7%C3%B5es)<br />
   [UC06 - Visualizar avaliações de restaurantes](#6-uc06---visualizar-avalia%C3%A7%C3%B5es-de-restaurantes)<br />
-  [UC07 - Sugerir restaurante](#7-uc07---sugerir-restaurante)<br />
+  [UC07 - Sugerir restaurante](#7-uc07---sugerir-restaurante-via-configurações-do-perfil)<br />
  [UC08 - Recomendar restaurante (via lista de restaurantes)](#8-uc08---recomendar-restaurantevia-lista-de-restaurantes)<br />
   [UC09 - Adicionar restaurante aos favoritos](#9-uc09---adicionar-um-restaurante-aos-favoritos)<br />
   [UC10 - Trocar endereço](#10-uc10---trocar-endere%C3%A7o)<br />
