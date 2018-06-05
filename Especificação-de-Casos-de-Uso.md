@@ -18,8 +18,8 @@
   [UC04 - Buscar restaurante ou prato](#4-uc04---buscar-restaurante-ou-prato)<br />
   [UC05 - Configurar outras notificações](#5-uc05---configurar-outras-notifica%C3%A7%C3%B5es)<br />
   [UC06 - Visualizar avaliações de restaurantes](#6-uc06---visualizar-avalia%C3%A7%C3%B5es-de-restaurantes)<br />
-  [UC07 - Sugerir restaurante](#7-uc07---sugerir-restaurante-via-configurações-do-perfil)<br />
- [UC08 - Recomendar restaurante (via lista de restaurantes)](#8-uc08---recomendar-restaurantevia-lista-de-restaurantes)<br />
+  [UC07 - Sugerir restaurante](#7-uc07---sugerir-restaurante)<br />
+ [UC08 - Recomendar restaurante (via lista de restaurantes)](#8-uc08--recomendar-restaurantevia-lista-de-restaurantes)<br />
   [UC09 - Adicionar restaurante aos favoritos](#9-uc09---adicionar-um-restaurante-aos-favoritos)<br />
   [UC10 - Trocar endereço](#10-uc10---trocar-endere%C3%A7o)<br />
   [UC11 - Adicionar um prato ao carrinho](#11-uc11---adicionar-um-prato-ao-carrinho)<br />
@@ -382,7 +382,7 @@ Usuário
 <br />
 
 ## 10 UC10 - Trocar endereço
-[UC10 - Trocar endereço](#Índice)
+[Voltar ao Índice](#Índice)
 
 ### 10.1 Descrição
 Este caso de uso refere-se à trocar a localização atual do [visitante]() ou [usuário]().
@@ -421,97 +421,133 @@ Visitante ou Usuário.
 <br />
 
 ## UC11 - Adicionar um prato ao carrinho
-[UC11 - Adicionar um prato ao carrinho](#Índice)
-**Descrição:** Após a escolha do [prato]() desejado o [usuário]()/[visitante]() envia-o para o [carrinho]() .
-**Ator:** [Usuário]()/[visitante]()
-**Pré-condições:**
-* Possuir o [aplicativo]() do [iFood]() instalado
-* Conexão estável com a internet
-**Pós-condições:**
-* Adição dos [pratos]() no [carrinho]().
-**Fluxo principal:**
-    1. Visitante/usuário acessa o aplicativo do iFood.
-    2. Visitante/usuário visualiza a lista de restaurantes.
-    3. Visitante/usuário seleciona um restaurante desejado.
-    4. Visitante/usuário visualiza o cardápio do restaurante.
-    5. Visitante/usuário seleciona prato desejado.
-    6. Visitante/usuário adiciona os adicionais.
-    7. Visitante/usuário visualiza o prato e o valor total.
-    8. Visitante/usuário seleciona o botão “adicionar ao carrinho”.
-    9. Visitante/usuário é encaminhado para a página do carrinho.
-    10. Visitante/usuário visualiza todos os pratos escolhidos.
-    11. Visitante/usuário visualiza o valor total com a taxa de entrega.
-<br />
-**Fluxo Alternativo FA01:** Adicionar mais itens ao carrinho
-    1. Visitante/usuário após já terem escolhido o primeiro prato, clica no botão “Adicionar mais itens”.
-    2. Visitante/usuário seleciona outro restaurante ou prato.
-    3. Visitante/usuário adiciona os adicionais.
-    4. Visitante/usuário visualiza o prato e o valor total.
-    5. Visitante/usuário seleciona o botão “adicionar ao carrinho”.
-    6. Visitante/usuário visualiza todos os pratos escolhidos.
-    7. Visitante/usuário visualiza o valor total com a taxa de entrega.
-**Fluxo Alternativo FA02:** Altera quantidade dos pratos
-    1. Visitante/usuário enviar o prato desejado ao carrinho.
-    2. Visitante/usuário seleciona o botão de “+”, para adicionar mais um prato do mesmo, ou clica no botão de “-”, para retirar o prato.
-    3. O valor total dos pratos é alterado automaticamente.
-<br />
-- [UC12- Realizar Pedido](#uc0X)
-<br />
-<br />
-## UC0X - Realizar Pedido
-[Clique aqui para voltar ao índice](#Índice)
-**Descrição:** Concluir as etapas de escolha de restaurante e de pratos com seus adicionais, assim como o realizar pagamento. 
-**Ator:** Usuários
-**Pré-condições:**
-* Usuário estar logado no sistema.
-* Adicionar prato ao carrinho
-* O Usuário deve entrar nas de configurações.
-**Pós-condições:**
-*  Entrega do prato pedido realizada pelo entregador.
-**Fluxo principal:**
-O usuário seleciona o prato.
-O usuário adiciona o prato ao carrinho.
-O usuário escolhe a forma de pagamento.
-O usuário finaliza o pagamento.
-O aplicativo apresenta status do pedido.
+[Voltar ao Índice](#Índice)
+
+### 11.1 Descrição
+Após a escolha do [prato]() desejado o [usuário]()/[visitante]() envia-o para o [carrinho]() .
+
+### 11.2 Ator Principal
+[Usuário]()/[visitante]()
+
+### 11.3 Pré-condições
+- Possuir o [aplicativo]() do [iFood]() instalado
+- Conexão estável com a internet
+
+### 11.4 Pós-condições
+- Adição dos [pratos]() no [carrinho]().
+
+### 11.5 Fluxo de Eventos
+#### 11.5.1 Fluxo principal
+<ol>
+<li> Visitante/usuário acessa o aplicativo do iFood.</li>
+    <li> Visitante/usuário visualiza a lista de restaurantes.</li>
+    <li> Visitante/usuário seleciona um restaurante desejado.</li>
+    <li> Visitante/usuário visualiza o cardápio do restaurante.</li>
+    <li> Visitante/usuário seleciona prato desejado.</li>
+    <li> Visitante/usuário adiciona os adicionais.</li>
+    <li> Visitante/usuário visualiza o prato e o valor total.</li>
+    <li> Visitante/usuário seleciona o botão “adicionar ao carrinho”.</li>
+    <li> Visitante/usuário é encaminhado para a página do carrinho.</li>
+    <li> Visitante/usuário visualiza todos os pratos escolhidos.</li>
+    <li> Visitante/usuário visualiza o valor total com a taxa de entrega.</li>
+</ol>
+
+#### 11.5.2 Fluxo Alternativo FA01: Adicionar mais itens ao carrinho
+<ol>
+<li> Visitante/usuário após já terem escolhido o primeiro prato, clica no botão “Adicionar mais itens”.</li>
+    <li> Visitante/usuário seleciona outro restaurante ou prato.</li>
+    <li> Visitante/usuário adiciona os adicionais.</li>
+    <li> Visitante/usuário visualiza o prato e o valor total.</li>
+    <li> Visitante/usuário seleciona o botão “adicionar ao carrinho”.</li>
+<li> Visitante/usuário visualiza todos os pratos escolhidos.</li>
+    <li> Visitante/usuário visualiza o valor total com a taxa de entrega.</li>
+</ol>
+
+#### 11.5.3 Fluxo Alternativo FA02: Altera quantidade dos pratos
+<ol>
+<li> Visitante/usuário enviar o prato desejado ao carrinho.</li>
+    <li> Visitante/usuário seleciona o botão de “+”, para adicionar mais um prato do mesmo, ou clica no botão de “-”, para retirar o prato.</li>
+    <li> O valor total dos pratos é alterado automaticamente.</li>
+</ol>
 <br />
 
-**Fluxo Alternativo FA01:**  Adicionar comentário ao pedido
-    4. O usuário adiciona comentário ao pedido.
-    5. Voltar para o passo [FP04].
+## 12 UC12 - Realizar Pedido
+[Voltar ao índice](#Índice)
 
-**Fluxo de Exceção FE01:** Restaurante fechado
-    1.    O usuário escolhe o restaurante fora do horário de funcionamento.
-    2.     O aplicativo avisa ao usuário que o restaurante está fora do horário de funcionamento.
+### 12.1 Descrição
+Concluir as etapas de escolha de restaurante e de pratos com seus adicionais, assim como o realizar pagamento. 
+
+### 12.2 Ator Principal
+Usuários
+
+### 12.3 Pré-condições
+- Usuário estar logado no sistema.
+- Adicionar prato ao carrinho
+- O Usuário deve entrar nas de configurações.
+
+### 12.4 Pós-condições
+-  Entrega do prato pedido realizada pelo entregador.
+
+### 12.5 Fluxo de Eventos
+#### 12.5.1 Fluxo principal
+<ol>
+<li> O usuário seleciona o prato.</li>
+<li> O usuário adiciona o prato ao carrinho.</li>
+<li> O usuário escolhe a forma de pagamento.</li>
+<li> O usuário finaliza o pagamento.</li>
+<li> O aplicativo apresenta status do pedido.</li>
+</ol>
+
+#### 12.5.2 Fluxo Alternativo FA01:  Adicionar comentário ao pedido
+<ol>
+<li> O usuário adiciona comentário ao pedido.</li>
+    <li> Voltar para o passo [FP04].</li>
+</ol>
+
+#### 12.5.3 Fluxo de Exceção FE01: Restaurante fechado
+<ol>
+<li> O usuário escolhe o restaurante fora do horário de funcionamento.</li>
+    <li> O aplicativo avisa ao usuário que o restaurante está fora do horário de funcionamento.</li>
+</ol>
 <br />
+
+## 13 UC13 - Realizar Pagamento
+[Voltar ao índice](#Índice)
+
+### 13.1 Descrição
+O usuário realiza o pagamento dos pratos que estão no carrinho. 
+
+### 13.2 Ator Principal
+Usuários
+
+### 13.3 Pré-condições
+- Possuir pratos no carrinho.
+
+### 13.4 Pós-condições
+-  Pagamento ter sido realizado com sucesso.
+
+### 13.5 Fluxo de Eventos
+#### 13.5.1 Fluxo principal
+<ol>
+<li> O usuário escolhe a forma de pagamento.</li>
+<li> O Usuário insere os dados necessários da forma escolhida para o pagamento.</li>
+<li> O pagamento é processado.</li>
+<li> O aplicativo informa a aceitação da forma de pagamento.</li>
+</ol>
+
+#### 13.5.2 Fluxo Alternativo FA01: Cancela o pedido
+<ol>
+<li> O usuário desiste do pagamento do pedido.</li>
+<li> O usuário remove os pedidos do carrinho.</li>
+</ol>
+
+#### 13.5.3 Fluxo de Exceção FE01: Pagamento não autorizado
+<ol>
+<li> O aplicativo retorna uma mensagem para escolha de outra forma de pagamento</li>
+<li> O usuário retorna à página anterior para escolha de outra forma de pagamento.</li>
+</ol>
 <br />
-- [UC13 - Realizar Pagamento](#uc0X)
-<br />
-<br />
-## UC13 - Realizar Pagamento
-[Clique aqui para voltar ao índice](#Índice)
-**Descrição:** O usuário realiza o pagamento dos pratos que estão no carrinho. 
-**Ator:** Usuários
-**Pré-condições:**
-* Possuir pratos no carrinho.
-**Pós-condições:**
-*  Pagamento ter sido realizado com sucesso.
-**Fluxo principal:**
-O usuário escolhe a forma de pagamento.
-O Usuário insere os dados necessários da forma escolhida para o pagamento.
-O pagamento é processado.
-O aplicativo informa a aceitação da forma de pagamento.
-<br />
-**Fluxo Alternativo FA01:** Cancela o pedido
-O usuário desiste do pagamento do pedido.
-O usuário remove os pedidos do carrinho.
-**Fluxo de Exceção FE01:** Pagamento não autorizado
-O aplicativo retorna uma mensagem para escolha de outra forma de pagamento
-O usuário retorna a página anterior para escolha de outra forma de pagamento.
-<br />
-<br />
-victor
-login-----
+
 ## 16. UC16 - Efetuar login no iFood
 ### 16.1 Descrição
 Este caso de uso trata do acesso do [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) à sua conta pessoal, criada por ele por meio do cadastro.
