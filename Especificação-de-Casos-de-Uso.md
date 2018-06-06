@@ -4,7 +4,7 @@
 |  17/04/2018  | 0.1 | Abertura do documento | João Vitor  |
 |  17/04/2018  | 0.2 | Adicionando as especificações dos casos de uso  | Lucas Gomes  |
 |  27/05/2018  | 0.3 | Adicionando a ata de reunião | Paulo Lopes |
-|  05/06/2018  | 1.0 | Atualização das especificações de casos de Uso | Martha Dantas, Paulo Lopes |
+|  05/06/2018  | 1.0 | Atualização das especificações de casos de Uso | Martha Dantas, Paulo Lopes, Bruno Dantas |
 ---
 
 #### Pré-Rastreabilidade
@@ -26,7 +26,8 @@
   [UC12 - Realizar Pedido](#12-uc12---realizar-pedido)<br />
   [UC13 - Realizar Pagamento](#13-uc13---realizar-pagamento)<br />
   [UC14 - Deslogar do aplicativo do iFood](#14-uc14---deslogar-do-aplicativo-do-ifood)<br />
-  [UC15 - Visualizar histórico de pedidos](#15-uc15---visualizar-hist%C3%B3rico-de-pedidos)
+  [UC15 - Visualizar histórico de pedidos](#15-uc15---visualizar-hist%C3%B3rico-de-pedidos)<br />
+  [UC19 - Acessar Perfil de Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso/_edit#19-uc19---acessar-perfil-de-usu%C3%A1rio)
 <br />
 
 ## 1. UC01 - Cadastrar-se no iFood
@@ -650,46 +651,54 @@ Visitante ou [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Mo
 </ol>
 <br />
 <br />
-------------
-perfil de usuario
-------------
+
+
 ## 19. UC19 - Acessar Perfil de Usuário
+[Voltar ao Índice](#Índice)
+
 ### 19.1 Descrição
 Este caso de uso destina-se à visualização e edição de dados pessoais pelo [usuário]().
-### 19.2 Ator
+
+### 19.2 Ator Principal
 [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio)
+
 ### 19.3 Pré-condições
 - Possuir o aplicativo do iFood instalado
 - Conexão estável com a internet
+
 ### 19.4 Pós-condições
 - Dados pessoais são visualizados e alterados.
+
 ### 19.5 Fluxo de Eventos
 #### 19.5.1 Fluxo Principal
 <ol>
-<li>Usuário acessa o aplicativo do iFood.</li>
-<li>Usuário acessa aba de “Perfil”.</li>
-        <li>Usuário visualiza suas informações.</li>
+   <li>Usuário acessa o aplicativo do iFood.</li>
+   <li>Usuário acessa aba de “Perfil”.</li>
+   <li>Usuário visualiza suas informações.</li>
 </ol>
-#### 19.5.2 Fluxo Alternativo [FA01] - Editar dados pessoais
+
+#### 19.5.2 Fluxo Alternativo FA01: Editar dados pessoais
 <ol>
-<li>Usuário acessa as configurações.</li>
-<li>Usuário edita dados pessoais.</li>
-        <li>Sistema altera dados pessoais do usuário.</li>
+   <li>Usuário acessa as configurações.</li>
+   <li>Usuário edita dados pessoais.</li>
+   <li>Sistema altera dados pessoais do usuário.</li>
 </ol>
-#### 19.5.3 Fluxo Alternativo [FA02] - Editar dados pessoais
+
+#### 19.5.3 Fluxo Alternativo FA02: Editar dados pessoais
 <ol>
-<li>Usuário visualiza o histórico da avaliações feitas por ele.</li>
+   <li>Usuário visualiza o histórico da avaliações feitas por ele.</li>
 </ol>
+
 #### 19.5.4 Fluxo de Exceção [FE01] - Dados inseridos de forma incorreta
 <ol>
-<li>O sistema mostra mensagem de dados incorretos.</li>
-<li>Os campos são limpos.</li>
-        <li>Volta para o passo 1 do fluxo principal.</li>
+   <li>O sistema mostra mensagem de dados incorretos.</li>
+   <li>Os campos são limpos.</li>
+   <li>Volta para o passo 1 do fluxo principal.</li>
 </ol>
 
 <br />
-<br />
-------------
+
+-----
 - [UC16 - Visualizar Perfil de Restaurante](#uc16)
 <br />
 <br />
