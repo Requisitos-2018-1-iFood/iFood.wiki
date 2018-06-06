@@ -24,6 +24,7 @@
 
 | Requisito    	| Documento Fonte | Técnica de elicitação |    Contexto     |
 | ----------------- | ------------------------ | ---------------------------- | ------------------ |
+| O usuário deve ser capaz de editar seus dados, endereços e suas avaliações | --- | Observação participativa | Edição de dados pessoais do Ifood. |
 
 ## Requisitos não Funcionais
 
