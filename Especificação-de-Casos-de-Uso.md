@@ -813,24 +813,24 @@ Usuários/Visitantes
 <li> O Usuário/visitante seleciona um restaurante.</li>
 <li> Perfil de restaurante é  acessado.</li>
 <li> Lista dos pratos é mostrada na tela.</li>
-<ol/>
+</ol>
 
 #### 20.5.2 Fluxo Alternativo FA01: Visualizar avaliações
 <ol>
-<li>Usuário/visitante seleciona aba de avaliações do restaurante.</li>
-<ol/>
+<li> Usuário/visitante seleciona aba de avaliações do restaurante.</li>
+</ol>
 
 #### 20.5.3 Fluxo Alternativo FA02: Visualizar Informações
 <ol>
-<li>Usuário/visitante seleciona aba de informações do restaurante.</li>
-<ol/>
+<li> Usuário/visitante seleciona aba de informações do restaurante.</li>
+</ol>
 
 #### 20.5.4 Fluxo de Exceção FE01: Erro na apresentação do Perfil de Restaurantes
 <ol>
 <li> O aplicativo retorna uma mensagem de erro.</li>
 <li> Usuário/visitante retorna para a lista de restaurantes.</li>
 <li> Voltar para passo [FP03].</li>
-<ol/>
+</ol>
 <br />
 
 ## 21 UC21 - Listar restaurantes nas proximidades
