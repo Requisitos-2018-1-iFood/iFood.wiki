@@ -75,8 +75,6 @@
 
 | Requisito    	| Especificação suplementar | iStar |    NFR    | implementação |
 | ----------------- | ------------------------------------ | ------- | ----------- | -------------------- |
-| Requisito    	| Especificação suplementar | iStar |    NFR    | implementação |
-| ----------------- | ------------------------------------ | ------- | ----------- | -------------------- |
 | O sistema deve estar disponível para todas as principais plataformas (Android, IOS e Windows Phone) | [RNF 1](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Prioriza%C3%A7%C3%A3o-de-requisitos---Moscow#requisitos-n%C3%A3o-funcionais) | | [Portabilidade do sistema](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework#sistema-b%C3%A1sico) | |
 | O sistema deve se conectar com o sistema de localização do aparelho do usuário | [RNF 2](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Prioriza%C3%A7%C3%A3o-de-requisitos---Moscow#requisitos-n%C3%A3o-funcionais) | [Sistema de localização preciso](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/istar#strategic-rationale-model-geralsr)| [Usar localização](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework#sistema-b%C3%A1sico) | |
 | O sistema deve otimizar a utilização de dados móveis | [RNF 3](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Prioriza%C3%A7%C3%A3o-de-requisitos---Moscow#requisitos-n%C3%A3o-funcionais) | | [Desempenho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework#sistema-b%C3%A1sico) | |
