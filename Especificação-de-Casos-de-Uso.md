@@ -11,6 +11,9 @@
 * [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reuni%C3%A3o:-Especifica%C3%A7%C3%A3o-de-Uso)
 ---
 
+#### Outras Versões
+* [Versão 0.3](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso---Vers%C3%A3o-0.3)
+
 ## Índice
   [UC01 - Cadastrar-se no iFood.](#1-uc01---cadastrar-se-no-ifood)<br />
   [UC02 - Visualizar o descobrir.](#2-uc02---visualizar-o-descobrir)<br />
@@ -27,6 +30,9 @@
   [UC13 - Realizar Pagamento](#13-uc13---realizar-pagamento)<br />
   [UC14 - Deslogar do aplicativo do iFood](#14-uc14---deslogar-do-aplicativo-do-ifood)<br />
   [UC15 - Visualizar histórico de pedidos](#15-uc15---visualizar-hist%C3%B3rico-de-pedidos)<br />
+  [UC16 - Efetuar login no iFood](#16-uc16---efetuar-login-no-ifood)<br />
+  [UC17 - Utilizar Filtros de Busca](#17-uc17---utilizar-filtros-de-busca)<br />
+  [UC18 - Limpar histórico de Busca](#18-uc18---limpar-hist%C3%B3rico-de-busca)<br />
   [UC19 - Acessar Perfil de Usuário](#19-uc19---acessar-perfil-de-usu%C3%A1rio)
 <br />
 
@@ -576,14 +582,14 @@ Esse caso de uso se refere ao encerramento da sessão do usuário no aplicativo 
 
 #### 14.5.2 Fluxo Alternativo [FA01] - Cancelar o encerramento de sessão
 <ol>
-<li>Usuário desiste de encerrar a sessão.</li>
-<li>Usuário continua logado no aplicativo.</li>
+<li> Usuário desiste de encerrar a sessão.</li>
+<li> Usuário continua logado no aplicativo.</li>
 </ol>
 
 #### 14.5.2 Fluxo de Exceção [FE01] - Falta de conexão com internet
 <ol>
-<li>O aplicativo retorna uma mensagem de erro.</li>
-<li>Usuário tem sua sessão encerrada pelo aplicativo.</li>
+<li> O aplicativo retorna uma mensagem de erro.</li>
+<li> Usuário tem sua sessão encerrada pelo aplicativo.</li>
 </ol>
 <br />
 
@@ -614,12 +620,12 @@ Esse caso de uso se refere ao encerramento da sessão do usuário no aplicativo 
 
 #### 15.5.2 Fluxo Alternativo [FA01] - Usuário não possui nenhum pedido realizado
 <ol>
-<li>Usuário acessa o histórico de pedidos.</li>
-<li>Aplicativo envia mensagem informando que o usuário não possui pedidos.</li>
+<li> Usuário acessa o histórico de pedidos.</li>
+<li> Aplicativo envia mensagem informando que o usuário não possui pedidos.</li>
 </ol>
 <br />
 
-## 16. UC16 - Efetuar login no iFood
+## 16 UC16 - Efetuar login no iFood
 [Voltar ao índice](#Índice)
 
 ### 16.1 Descrição
@@ -638,52 +644,52 @@ Este caso de uso trata do acesso do [usuário](https://github.com/Requisitos-201
 ### 16.5 Fluxo de Eventos
 #### 16.5.1 Fluxo Principal
 <ol>
-<li>Usuário acessa o aplicativo do iFood.</li>
-<li>Usuário acessa aba de “Perfil”.</li>
-        <li>Usuário clica em "Entrar ou cadastrar".</li>
-        <li>Usuário clica em "Entrar com o Facebook".</li>
-        <li>Usuário é redirecionado para o Facebook _caso esteja logado em sua conta do Facebook o visitante já é logado no iFood_.</li>
-        <li>Usuário realiza login no Facebook.</li>
-        <li>Usuário permite o iFood utilizar suas informações do Facebook.</li>
-        <li>Usuário é redirecionado para seu perfil.</li>
+<li> Usuário acessa o aplicativo do iFood.</li>
+<li> Usuário acessa aba de “Perfil”.</li>
+        <li> Usuário clica em "Entrar ou cadastrar".</li>
+        <li> Usuário clica em "Entrar com o Facebook".</li>
+        <li> Usuário é redirecionado para o Facebook _caso esteja logado em sua conta do Facebook o visitante já é logado no iFood_.</li>
+        <li> Usuário realiza login no Facebook.</li>
+        <li> Usuário permite o iFood utilizar suas informações do Facebook.</li>
+        <li> Usuário é redirecionado para seu perfil.</li>
 </ol>
 
 #### 16.5.2 Fluxo Alternativo [FA01] - Entrar com número de celular
 <ol>
-        <li>Usuário clica no botão "Entrar com o Número do Celular".</li>
-        <li>Usuário é redirecionado para uma aba onde escolhe o DDI do país e digita o seu número de celular.</li>
-        <li>Usuário recebe uma sms no número de celular informado com um código de login.</li>
-        <li>Usuário é redirecionado para uma aba no Ifood para inserir o código recebido.</li>
-        <li>Usuário é redirecionado para o seu perfil.</li>
+        <li> Usuário clica no botão "Entrar com o Número do Celular".</li>
+        <li> Usuário é redirecionado para uma aba onde escolhe o DDI do país e digita o seu número de celular.</li>
+        <li> Usuário recebe uma sms no número de celular informado com um código de login.</li>
+        <li> Usuário é redirecionado para uma aba no Ifood para inserir o código recebido.</li>
+        <li> Usuário é redirecionado para o seu perfil.</li>
 </ol>
 
 #### 16.5.3 Fluxo Alternativo [FA02] - Entrar com email
 <ol>
-        <li>Visitante preenche os campos: email e senha.</li>
-        <li>Visitante clica em “Login”.</li>
-        <li>Visitante é redirecionado para o seu perfil.</li>
+        <li> Visitante preenche os campos: email e senha.</li>
+        <li> Visitante clica em “Login”.</li>
+        <li> Visitante é redirecionado para o seu perfil.</li>
 </ol>
 
 #### 16.5.4 Fluxo de Exceção [FE01] - Email não cadastrado
 <ol>
-        <li>O sistema mostra mensagem de email/senha incorretos.</li>
-        <li>Os campos são limpos.</li>
-        <li>Volta para o passo 1 do FA02.</li>
+        <li> O sistema mostra mensagem de email/senha incorretos.</li>
+        <li> Os campos são limpos.</li>
+        <li> Volta para o passo 1 do FA02.</li>
 </ol>
 
 #### 16.5.5 Fluxo de Exceção [FE02] - Senha incorreta
 <ol>
-        <li>O sistema mostra mensagem de email/senha incorretos.</li>
-        <li>Os campos são limpos.</li>
-        <li>Volta para o passo 1 do FA02.</li>
+        <li> O sistema mostra mensagem de email/senha incorretos.</li>
+        <li> Os campos são limpos.</li>
+        <li> Volta para o passo 1 do FA02.</li>
 </ol>
 <br />
 
-## 17. UC17 - Utilizar Filtros de Busca
+## 17 UC17 - Utilizar Filtros de Busca
 ### 17.1 Descrição
 Este caso de uso refere-se ao uso pelo [visitante]() ou [usuário]() dos filtros de busca básicos e avançados disponíveis.
 
-### 17.2 Ator
+### 17.2 Ator Principal
 Visitante ou [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio)
 
 ### 17.3 Pré-condições
@@ -696,26 +702,26 @@ Visitante ou [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Mo
 ### 17.5 Fluxo de Eventos
 #### 17.5.1 Fluxo Principal
 <ol>
-<li>Usuário acessa o aplicativo do iFood.</li>
-<li>Usuário seleciona um dos filtros predefinidos.</li>
-<li>Sistema disponibiliza resultados da busca.</li>
+<li> Usuário acessa o aplicativo do iFood.</li>
+<li> Usuário seleciona um dos filtros predefinidos.</li>
+<li> Sistema disponibiliza resultados da busca.</li>
 </ol>
 
 #### 17.5.2 Fluxo Alternativo [FA01] - Utilizar filtros personalizados
 <ol>
-        <li>Usuário acessa o campo de busca.</li>
-        <li>Usuário clica no ícone de filtros personalizados.</li>
-        <li>Usuário personaliza sua busca baseado em ordenação, opções de entrega, formas de pagamento e tipo de cozinha.</li>
-        <li>Sistema disponibiliza resultados da busca.</li>
+        <li> Usuário acessa o campo de busca.</li>
+        <li> Usuário clica no ícone de filtros personalizados.</li>
+        <li> Usuário personaliza sua busca baseado em ordenação, opções de entrega, formas de pagamento e tipo de cozinha.</li>
+        <li> Sistema disponibiliza resultados da busca.</li>
 </ol>
 <br />
 
-## 18. UC18 - Limpar Histórico de Busca
+## 18 UC18 - Limpar Histórico de Busca
 
 ### 18.1 Descrição
 Este caso de uso trata da exclusão de dados de buscas anteriores pelo [visitante]() ou [usuário]().
 
-### 18.2 Ator
+### 18.2 Ator Principal
 Visitante ou [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio)
 
 ### 18.3 Pré-condições
@@ -728,14 +734,14 @@ Visitante ou [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Mo
 ### 18.5 Fluxo de Eventos
 #### 18.5.1 Fluxo Principal
 <ol>
-<li>Usuário acessa o aplicativo do iFood.</li>
-<li>Usuário acessa menu de configurações.</li>
-    <li>Usuário clica em “Limpar histórico de busca”.</li>
-    <li>Sistema limpa histórico de busca.</li>
+<li> Usuário acessa o aplicativo do iFood.</li>
+<li> Usuário acessa menu de configurações.</li>
+    <li> Usuário clica em “Limpar histórico de busca”.</li>
+    <li> Sistema limpa histórico de busca.</li>
 </ol>
 <br />
 
-## 19. UC19 - Acessar Perfil de Usuário
+## 19 UC19 - Acessar Perfil de Usuário
 [Voltar ao Índice](#Índice)
 
 ### 19.1 Descrição
@@ -754,28 +760,28 @@ Este caso de uso destina-se à visualização e edição de dados pessoais pelo 
 ### 19.5 Fluxo de Eventos
 #### 19.5.1 Fluxo Principal
 <ol>
-   <li>Usuário acessa o aplicativo do iFood.</li>
-   <li>Usuário acessa aba de “Perfil”.</li>
-   <li>Usuário visualiza suas informações.</li>
+   <li> Usuário acessa o aplicativo do iFood.</li>
+   <li> Usuário acessa aba de “Perfil”.</li>
+   <li> Usuário visualiza suas informações.</li>
 </ol>
 
 #### 19.5.2 Fluxo Alternativo FA01: Editar dados pessoais
 <ol>
-   <li>Usuário acessa as configurações.</li>
-   <li>Usuário edita dados pessoais.</li>
-   <li>Sistema altera dados pessoais do usuário.</li>
+   <li> Usuário acessa as configurações.</li>
+   <li> Usuário edita dados pessoais.</li>
+   <li> Sistema altera dados pessoais do usuário.</li>
 </ol>
 
 #### 19.5.3 Fluxo Alternativo FA02: Editar dados pessoais
 <ol>
-   <li>Usuário visualiza o histórico da avaliações feitas por ele.</li>
+   <li> Usuário visualiza o histórico da avaliações feitas por ele.</li>
 </ol>
 
 #### 19.5.4 Fluxo de Exceção [FE01] - Dados inseridos de forma incorreta
 <ol>
-   <li>O sistema mostra mensagem de dados incorretos.</li>
-   <li>Os campos são limpos.</li>
-   <li>Volta para o passo 1 do fluxo principal.</li>
+   <li> O sistema mostra mensagem de dados incorretos.</li>
+   <li> Os campos são limpos.</li>
+   <li> Volta para o passo 1 do fluxo principal.</li>
 </ol>
 
 <br />
