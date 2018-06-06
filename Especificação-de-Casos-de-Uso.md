@@ -686,6 +686,8 @@ Este caso de uso trata do acesso do [usuário](https://github.com/Requisitos-201
 <br />
 
 ## 17 UC17 - Utilizar Filtros de Busca
+[Voltar ao Índice](#Índice)
+
 ### 17.1 Descrição
 Este caso de uso refere-se ao uso pelo [visitante]() ou [usuário]() dos filtros de busca básicos e avançados disponíveis.
 
@@ -717,6 +719,7 @@ Visitante ou [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Mo
 <br />
 
 ## 18 UC18 - Limpar Histórico de Busca
+[Voltar ao Índice](#Índice)
 
 ### 18.1 Descrição
 Este caso de uso trata da exclusão de dados de buscas anteriores pelo [visitante]() ou [usuário]().
@@ -783,39 +786,50 @@ Este caso de uso destina-se à visualização e edição de dados pessoais pelo 
    <li> Os campos são limpos.</li>
    <li> Volta para o passo 1 do fluxo principal.</li>
 </ol>
-
 <br />
 
------
-- [UC16 - Visualizar Perfil de Restaurante](#uc16)
-<br />
-<br />
-## UC15 - Visualizar Perfil de Restaurante
+## UC20 - Visualizar Perfil de Restaurante
 [Clique aqui para voltar ao índice](#Índice)
-**Descrição:** Visualização do cardápio do restaurante escolhido.
-**Ator:** Usuários/Visitantes
-**Pré-condições:**
-* Restaurantes nas proximidades terem sido listados
-**Pós-condições:**
-*  Perfil de restaurante ser acessado.
-*  Cardápio ser apresentado na tela.
-**Fluxo principal:**
-O usuário/visitante abre o aplicativo.
-O Usuário/visitante visualiza lista de restaurantes.
-O Usuário/visitante seleciona um restaurante.
-Perfil de restaurante é  acessado.
-Lista dos pratos é mostrada na tela.
-<br />
-**Fluxo Alternativo FA01:** Visualizar avaliações
-     6. Usuário/visitante seleciona aba de avaliações do restaurante.
-**Fluxo Alternativo FA02:** Visualizar Informações
-    6. Usuário/visitante seleciona aba de informações do restaurante.
-**Fluxo de Exceção FE01:** Erro na apresentação do Perfil de Restaurantes
-O aplicativo retorna uma mensagem de erro.
-Usuário/visitante retorna para a lista de restaurantes.
-Voltar para passo [FP03].
 
-<br />
+### 20.1 Descrição
+Visualização do cardápio do restaurante escolhido.
+
+### 20.2 Ator
+Usuários/Visitantes
+
+### 20.3 Pré-condições
+- Restaurantes nas proximidades terem sido listados
+
+### 20.4 Pós-condições
+-  Perfil de restaurante ser acessado.
+-  Cardápio ser apresentado na tela.
+
+### 20.5 Fluxo de Eventos
+#### 20.5.1 Fluxo principal
+<ol>
+<li> O usuário/visitante abre o aplicativo.</li>
+<li> O Usuário/visitante visualiza lista de restaurantes.</li>
+<li> O Usuário/visitante seleciona um restaurante.</li>
+<li> Perfil de restaurante é  acessado.</li>
+<li> Lista dos pratos é mostrada na tela.</li>
+<ol/>
+
+#### 20.5.2 Fluxo Alternativo FA01: Visualizar avaliações
+<ol>
+<li>Usuário/visitante seleciona aba de avaliações do restaurante.</li>
+<ol/>
+
+#### 20.5.3 Fluxo Alternativo FA02: Visualizar Informações
+<ol>
+<li>Usuário/visitante seleciona aba de informações do restaurante.</li>
+<ol/>
+
+#### 20.5.4 Fluxo de Exceção FE01: Erro na apresentação do Perfil de Restaurantes
+<ol>
+<li> O aplicativo retorna uma mensagem de erro.</li>
+<li> Usuário/visitante retorna para a lista de restaurantes.</li>
+<li> Voltar para passo [FP03].</li>
+<ol/>
 <br />
 
 - [UC15 - Listar restaurantes nas proximidades](#uc15)
