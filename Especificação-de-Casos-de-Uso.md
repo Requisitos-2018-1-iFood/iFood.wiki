@@ -22,7 +22,7 @@
   [UC05 - Configurar outras notificações](#5-uc05---configurar-outras-notifica%C3%A7%C3%B5es)<br />
   [UC06 - Visualizar avaliações de restaurantes](#6-uc06---visualizar-avalia%C3%A7%C3%B5es-de-restaurantes)<br />
   [UC07 - Sugerir restaurante](#7-uc07---sugerir-restaurante)<br />
- [UC08 - Recomendar restaurante (via lista de restaurantes)](#8-uc08--recomendar-restaurantevia-lista-de-restaurantes)<br />
+  [UC08 - Recomendar restaurante (via lista de restaurantes)](#8-uc08--recomendar-restaurantevia-lista-de-restaurantes)<br />
   [UC09 - Adicionar restaurante aos favoritos](#9-uc09---adicionar-um-restaurante-aos-favoritos)<br />
   [UC10 - Trocar endereço](#10-uc10---trocar-endere%C3%A7o)<br />
   [UC11 - Adicionar um prato ao carrinho](#11-uc11---adicionar-um-prato-ao-carrinho)<br />
@@ -33,8 +33,9 @@
   [UC16 - Efetuar login no iFood](#16-uc16---efetuar-login-no-ifood)<br />
   [UC17 - Utilizar Filtros de Busca](#17-uc17---utilizar-filtros-de-busca)<br />
   [UC18 - Limpar histórico de Busca](#18-uc18---limpar-hist%C3%B3rico-de-busca)<br />
-  [UC19 - Acessar Perfil de Usuário](#19-uc19---acessar-perfil-de-usu%C3%A1rio)
-<br />
+  [UC19 - Acessar Perfil de Usuário](#19-uc19---acessar-perfil-de-usu%C3%A1rio)<br />
+  [UC20 - Visualizar Perfil de Restaurente](#20-uc20---visualizar-perfil-de-restaurante)<br />
+  [UC21 - Listar Restaurantes nas Proximidades](#21-uc21---listar-restaurantes-nas-proximidades)<br />
 
 ## 1. UC01 - Cadastrar-se no iFood
 [Voltar ao Índice](#Índice)
@@ -789,12 +790,12 @@ Este caso de uso destina-se à visualização e edição de dados pessoais pelo 
 <br />
 
 ## UC20 - Visualizar Perfil de Restaurante
-[Clique aqui para voltar ao índice](#Índice)
+[Voltar ao índice](#Índice)
 
 ### 20.1 Descrição
 Visualização do cardápio do restaurante escolhido.
 
-### 20.2 Ator
+### 20.2 Ator Principal
 Usuários/Visitantes
 
 ### 20.3 Pré-condições
@@ -832,35 +833,53 @@ Usuários/Visitantes
 <ol/>
 <br />
 
-- [UC15 - Listar restaurantes nas proximidades](#uc15)
-<br />
-<br />
-## UC15 - Listar restaurantes nas proximidades
-[Clique aqui para voltar ao índice](#Índice)
-**Descrição:** O aplicativo deve localizar os restaurantes cadastrados próximos ao usuário/visitante  e listá los na tela principal.
-**Ator:** Usuários/Visitantes
-**Pré-condições:**
-* Ter acesso ao sistema de GPS do aparelho.
-* Está numa região onde o Ifood já possui restaurantes cadastrados
-**Pós-condições:**
-*  Ser mostrado a lista de todos os restaurante nas proximidades
-**Fluxo principal:**
-O usuário/visitante abre o aplicativo.
-O usuário/visitante escolhe informar localização via GPS do seu aparelho.
-São listados os restaurantes em duas listas, disponíveis e não disponíveis.
-<br />
-**Fluxo Alternativo FA01:**
-     2. O usuário/visitante escolhe informar localização inserindo manualmente o endereço.
-     3. São listados os restaurantes em duas listas, disponíveis e não disponíveis.
-**Fluxo Alternativo FA02:**
-    2. O usuário/visitante escolhe informar localização pelo histórico de endereços.
-    3. O usuário faz login.
-    4. O usuário escolhe um endereço já cadastrado em seu perfil.  
-    5. São listados os restaurantes em duas listas, disponíveis e não disponíveis.        
-**Fluxo Alternativo FA03:**
-    2. O usuário/visitante escolhe informar localização pelo histórico de endereços.
-    3. O visitante faz cadastro.
-    4.  Voltar para [FP02] ou [FA02]
-**Fluxo de Exceção FE01:** Restaurantes não são encontrados
-    3. O aplicativo retorna uma mensagem que não encontro nenhum restaurante.
-    4. Voltar para passo [FP02].
+## UC21 - Listar restaurantes nas proximidades
+[Voltar ao índice](#Índice)
+
+### 21.1 Descrição
+O aplicativo deve localizar os restaurantes cadastrados próximos ao usuário/visitante  e listá los na tela principal.
+
+### 21.2 Ator Principal
+Usuários/Visitantes
+
+### 21.3 Pré-condições
+- Ter acesso ao sistema de GPS do aparelho.
+- Está numa região onde o Ifood já possui restaurantes cadastrados
+
+### 21.4 Pós-condições
+-  Ser mostrado a lista de todos os restaurante nas proximidades
+
+### 21.5 Fluxo de Eventos
+#### 21.5.1 Fluxo principal
+<ol>
+<li> O usuário/visitante abre o aplicativo.</li>
+<li> O usuário/visitante escolhe informar localização via GPS do seu aparelho.</li>
+<li> São listados os restaurantes em duas listas, disponíveis e não disponíveis.</li>
+</ol>
+
+#### 21.5.2 Fluxo Alternativo FA01:
+<ol>
+<li> O usuário/visitante escolhe informar localização inserindo manualmente o endereço.</li>
+<li> São listados os restaurantes em duas listas, disponíveis e não disponíveis.</li>
+</ol>
+
+#### 21.5.3 Fluxo Alternativo FA02:
+<ol>
+<li> O usuário/visitante escolhe informar localização pelo histórico de endereços.</li>
+<li> O usuário faz login.</li>
+<li> O usuário escolhe um endereço já cadastrado em seu perfil.</li>
+<li> São listados os restaurantes em duas listas, disponíveis e não disponíveis.</li>
+</ol>
+
+#### 21.5.4 Fluxo Alternativo FA03:
+<ol>
+<li> O usuário/visitante escolhe informar localização pelo histórico de endereços.</li>
+<li> O visitante faz cadastro.</li>
+<li> Voltar para [FP02] ou [FA02]</li>
+</ol>
+
+#### 21.5.5Fluxo de Exceção FE01:** Restaurantes não são encontrados
+<ol>
+<li> O aplicativo retorna uma mensagem que não encontro nenhum restaurante.</li>
+<li> Voltar para passo [FP02].</li>
+</ol>
