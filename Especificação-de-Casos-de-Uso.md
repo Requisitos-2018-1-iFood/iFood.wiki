@@ -4,7 +4,7 @@
 |  17/04/2018  | 0.1 | Abertura do documento | João Vitor  |
 |  17/04/2018  | 0.2 | Adicionando as especificações dos casos de uso  | Lucas Gomes  |
 |  27/05/2018  | 0.3 | Adicionando a ata de reunião | Paulo Lopes |
-|  05/06/2018  | 1.0 | Atualização das especificações de casos de Uso | Martha Dantas, Paulo Lopes, Bruno Dantas |
+|  05/06/2018  | 1.0 | Atualização das especificações de casos de Uso | Martha Dantas, Paulo Lopes, Bruno Dantas, Diego Resende |
 ---
 
 #### Pré-Rastreabilidade
@@ -36,6 +36,8 @@
   [UC19 - Acessar Perfil de Usuário](#19-uc19---acessar-perfil-de-usu%C3%A1rio)<br />
   [UC20 - Visualizar Perfil de Restaurante](#20-uc20---visualizar-perfil-de-restaurante)<br />
   [UC21 - Listar Restaurantes nas Proximidades](#21-uc21---listar-restaurantes-nas-proximidades)<br />
+  [UC22 - Acessar Termos de Uso do iFood](#22-uc22---acessar-termos-de-uso-do-ifood)<br />
+  [UC23 - Acessar Informações de contato do iFood](#23-uc23---acessar-informa%C3%A7%C3%B5es-de-contato-do-ifood)<br />
 
 ## 1. UC01 - Cadastrar-se no iFood
 [Voltar ao Índice](#Índice)
@@ -883,3 +885,86 @@ Usuários/Visitantes
 <li> O aplicativo retorna uma mensagem que não encontro nenhum restaurante.</li>
 <li> Voltar para passo [FP02].</li>
 </ol>
+
+<br />
+
+## 22 UC22 - Acessar Termos de Uso do ifood
+[Voltar ao índice](#Índice)
+
+### 22.1 Descrição
+O aplicativo deve disponibilizar as informações de termos e condições do aplicativo.
+
+### 22.2 Ator Principal
+Usuários/Visitantes
+
+### 22.3 Pré-condições
+- Acesso à internet
+
+### 22.4 Pós-condições
+-  Termos e condições mostrado na tela
+
+### 22.5 Fluxo de Eventos
+#### 22.5.1 Fluxo principal
+<ol>
+<li> O usuário/visitante abre o aplicativo.</li>
+<li> O Usuário/visitante acessa as configurações.</li>
+<li> O Usuário/visitante seleciona a opção "termos de uso"[FA01].</li>
+<li> Termos e condições são exibidas na tela.</li>
+</ol>
+
+#### 22.5.2 Fluxo Alternativo FA01: Acessar outras opções.
+<ol>
+<li> Usuário/visitante seleciona seleciona outra opção nas configurações.</li>
+</ol>
+
+#### 22.5.3 Fluxo de Exceção FE01: Acesso aos termos de uso sem internet.
+<ol>
+<li> O aplicativo retorna uma mensagem de erro.</li>
+<li> Usuário/visitante retorna para as configurações.</li>
+</ol>
+<br />
+
+## 23 UC23 - Acessar Informações de contato do iFood
+[Voltar ao índice](#Índice)
+
+### 23.1 Descrição
+O aplicativo deve disponibilizar acesso para contato com o ifood.
+
+### 23.2 Ator Principal
+Usuários/Visitantes
+
+### 23.3 Pré-condições
+- Acesso à internet
+- e-mail válido
+- Número de telefone
+
+### 23.4 Pós-condições
+-  Solicitação enviada com sucesso 
+
+### 23.5 Fluxo de Eventos
+#### 23.5.1 Fluxo principal
+<ol>
+<li> O usuário/visitante abre o aplicativo.</li>
+<li> O Usuário/visitante acessa as configurações.</li>
+<li> O Usuário/visitante seleciona a opção "Fale conosco"[FA01].</li>
+<li> O Usuário/visitante seleciona se o assunto é sobre o cliente ou restaurante.</li>
+<li> O Usuário/visitante seleciona para enviar uma nova solicitação[FA02].</li>
+<li> O Usuário/visitante insere seus dados junto com sua solicitação para o ifood.</li>
+</ol>
+
+#### 23.5.2 Fluxo Alternativo FA01: Acessar outras opções.
+<ol>
+<li> Usuário/visitante seleciona seleciona outra opção nas configurações.</li>
+</ol>
+
+#### 23.5.3 Fluxo Alternativo FA02: Acessar dúvidas com respostas pré definidas.
+<ol>
+<li> Usuário/visitante seleciona seleciona dúvidas mais comuns com respostas já definidas.</li>
+</ol>
+
+#### 23.5.3 Fluxo de Exceção FE01: Acesso aos termos de uso sem internet.
+<ol>
+<li> O aplicativo retorna uma mensagem de erro.</li>
+<li> Usuário/visitante retorna para as configurações.</li>
+</ol>
+<br />
