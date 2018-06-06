@@ -34,7 +34,7 @@
   [UC17 - Utilizar Filtros de Busca](#17-uc17---utilizar-filtros-de-busca)<br />
   [UC18 - Limpar histórico de Busca](#18-uc18---limpar-hist%C3%B3rico-de-busca)<br />
   [UC19 - Acessar Perfil de Usuário](#19-uc19---acessar-perfil-de-usu%C3%A1rio)<br />
-  [UC20 - Visualizar Perfil de Restaurente](#20-uc20---visualizar-perfil-de-restaurante)<br />
+  [UC20 - Visualizar Perfil de Restaurante](#20-uc20---visualizar-perfil-de-restaurante)<br />
   [UC21 - Listar Restaurantes nas Proximidades](#21-uc21---listar-restaurantes-nas-proximidades)<br />
 
 ## 1. UC01 - Cadastrar-se no iFood
@@ -789,7 +789,7 @@ Este caso de uso destina-se à visualização e edição de dados pessoais pelo 
 </ol>
 <br />
 
-## UC20 - Visualizar Perfil de Restaurante
+## 20 UC20 - Visualizar Perfil de Restaurante
 [Voltar ao índice](#Índice)
 
 ### 20.1 Descrição
@@ -833,7 +833,7 @@ Usuários/Visitantes
 <ol/>
 <br />
 
-## UC21 - Listar restaurantes nas proximidades
+## 21 UC21 - Listar restaurantes nas proximidades
 [Voltar ao índice](#Índice)
 
 ### 21.1 Descrição
