@@ -2,7 +2,7 @@
 
 | Data       | Versão | Descrição            | Autor             |
 |:----------:|:------:|:--------------------:|:-----------------:|
-| 05/06/2018 | 0.1 | Criação do documento  | Bruno Dantas |
+| 05/06/2018 | 0.1 | Criação do documento  | Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Victor Gomide |
 
 
 # Matrizes de Rastreabilidade
@@ -48,6 +48,12 @@
 | O sistema deve permitir o usuário escolher a forma de pagamento, pelo próprio aplicativo ou pelo entregador	. | --- | Observação participativa | Forma de pagamento via entregador com o dinheiro. |
 | O sistema deve permitir a inclusão de descontos no pagamento. | --- | Observação participativa e introspecção | Forma de pagamento adicionar o voucher. |
 | O sistema deve permitir que o usuário informe seu CPF/CNPJ para a inclusão na nota fiscal. | --- | Observação participativa e introspecção | Possibilidade de adicionar o CPF/CNPJ à nota fiscal.|
+| O sistema deve permitir o usuário visualizar a lista de restaurantes . | --- | Observação participativa | Visualização de lista de restaurantes. |
+| O sistema deve permitir o usuário adicionar um restaurante aos favoritos . | --- | Observação participativa | Adição de restaurante aos favoritos. |
+| O sistema deve permitir o usuário sugerir um restaurante ao iFood  . | --- | Observação participativa | Sugestão de novo restaurante ao iFood. |
+| O sistema deve permitir o usuário visualizar restaurantes próximos a sua localização . | --- | Observação participativa e instrospecção | Visualizar restaurantes próximos a localização atual. |
+| O sistema deve permitir o usuário saber quais restaurantes estão abertos . | --- | Observação participativa e instrospecção | Visualizar restaurantes abertos no período de utilização do aplicativo. |
+
 
 ---
 
