@@ -968,3 +968,39 @@ Usuários/Visitantes
 <li> Usuário/visitante retorna para as configurações.</li>
 </ol>
 <br />
+
+
+## 24 UC24 - Visualizar lista de restaurantes
+[Voltar ao índice](#Índice)
+
+### 24.1 Descrição
+O aplicativo deve disponibilizar uma lista de restaurantes disponíveis, informando se esse está aberto e também mostrar os restaurantes mais próximos a localização inserida pelo usuário.
+
+### 24.2 Ator Principal
+Usuários/Visitantes
+
+### 24.3 Pré-condições
+- Acesso à internet
+
+### 24.4 Pós-condições
+-  Lista de restaurantes é visualizada com sucesso 
+
+### 24.5 Fluxo de Eventos
+#### 24.5.1 Fluxo principal
+<ol>
+<li> O usuário/visitante abre o aplicativo.</li>
+<li> O Usuário/visitante define a sua localização[FA01].</li>
+<li> Lista de restaurantes é visualizada, com diferenciação de restaurantes abertos e fechados.</li>
+</ol>
+
+#### 24.5.2 Fluxo Alternativo FA01: Acessar outras opções.
+<ol>
+<li> Usuário/visitante visualiza restaurantes próximos a sua localização atual.</li>
+</ol>
+
+#### 24.5.3 Fluxo de Exceção FE01: Acesso aos termos de uso sem internet.
+<ol>
+<li> O aplicativo retorna uma mensagem de erro.</li>
+<li> Usuário/visitante se mantém no menu inicial do aplicativo.</li>
+</ol>
+<br />
