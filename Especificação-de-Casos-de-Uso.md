@@ -1,75 +1,1008 @@
-### Histórico de Revisões
-
-| Data       | Versão | Descrição            | Autor             |
-|:----------:|:------:|:--------------------:|:-----------------:|
-| 05/06/2018 | 0.1 | Criação do documento  | Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Victor Gomide |
-
-
-# Matrizes de Rastreabilidade
-
+# Histórico de Versão
+|    Data    |  Versão |        Descrição       |        Autores          |
+|:----------:|:-------:|:----------------------:|:-----------------------:|
+|  17/04/2018  | 0.1 | Abertura do documento | João Vitor  |
+|  17/04/2018  | 0.2 | Adicionando as especificações dos casos de uso  | Lucas Gomes  |
+|  27/05/2018  | 0.3 | Adicionando a ata de reunião | Paulo Lopes |
+|  05/06/2018  | 1.0 | Atualização das especificações de casos de Uso | Martha Dantas, Paulo Lopes, Bruno Dantas, Diego Resende |
 ---
 
-## Requisitos Funcionais
-
-### Forward-from
-
-| Requisito    	| Cenário | Caso de uso |    Epic     | User Story | Implementação |
-| ----------------- | ----------- | ------------------ | ------------- | ------------ | -------------------- |
-|O sistema deve permitir o usuário visualizar a lista de restaurantes  | [Visualizar lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#visualizar-lista-de-restaurantes) | [UC24 - Visualizar lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#24-uc24---visualizar-lista-de-restaurantes) |  [Como um usuário, eu desejo visualizar lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-um-usu%C3%A1rio-eu-desejo-ter-uma-lista-de-restaurantes-para-poder-visualiz%C3%A1-los-e-realizar-um-pedido-mais-tarde)  |  [Eu, como usuário desejo visualizar lista de restaurantes para poder visualizar qual restaurante irei realizar um pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-um-usu%C3%A1rio-eu-desejo-ter-uma-lista-de-restaurantes-para-poder-visualiz%C3%A1-los-e-realizar-um-pedido-mais-tarde)  |     |
-|O sistema deve permitir o usuário adicionar um restaurante aos favoritos | [Adicionar um restaurante aos favoritos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#adicionar-um-restaurante-aos-favoritos) | [UC09 - Adicionar um restaurante aos favoritos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#9-uc09---adicionar-um-restaurante-aos-favoritos)  | [Como um usuário, eu desejo adicionar restaurante aos favoritos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-um-usu%C3%A1rio-eu-desejo-ter-uma-lista-de-restaurantes-para-poder-visualiz%C3%A1-los-e-realizar-um-pedido-mais-tarde)  | [Eu, como um usuário, desejo adicionar restaurante aos favoritos para poder visualizar restaurantes de minha preferência com maior facilidade](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-um-usu%C3%A1rio-eu-desejo-ter-uma-lista-de-restaurantes-para-poder-visualiz%C3%A1-los-e-realizar-um-pedido-mais-tarde)  |   |
-|O sistema deve permitir o usuário sugerir um restaurante ao iFood | [Sugerir restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#sugerir-restaurantes)  | [UC07 - Sugerir restaurante (via configurações do perfil)](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#7-uc07---sugerir-restaurante-via-configura%C3%A7%C3%B5es-do-perfil) | [Como um usuário, eu desejo sugerir restaurante para o iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-um-usu%C3%A1rio-eu-desejo-ter-uma-lista-de-restaurantes-para-poder-visualiz%C3%A1-los-e-realizar-um-pedido-mais-tarde)  | [Eu, Como um usuário, eu desejo sugerir restaurante para o iFood para a inclusão de um novo restaurante no iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-um-usu%C3%A1rio-eu-desejo-ter-uma-lista-de-restaurantes-para-poder-visualiz%C3%A1-los-e-realizar-um-pedido-mais-tarde) | |
-|O sistema deve permitir o usuário visualizar restaurantes próximos a sua localização    | [Visualizar lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#visualizar-lista-de-restaurantes) | [UC24 - Visualizar lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#24-uc24---visualizar-lista-de-restaurantes) | [Como um usuário, eu desejo visualizar, na lista de restaurantes, apenas os restaurantes das proximidades](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-um-usu%C3%A1rio-eu-desejo-ter-uma-lista-de-restaurantes-para-poder-visualiz%C3%A1-los-e-realizar-um-pedido-mais-tarde)  | [Como um usuário, eu desejo visualizar, na lista de restaurantes, apenas os restaurantes das proximidades para assegurar que meu pedido será atendido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-um-usu%C3%A1rio-eu-desejo-ter-uma-lista-de-restaurantes-para-poder-visualiz%C3%A1-los-e-realizar-um-pedido-mais-tarde) | |
-|O sistema deve permitir o usuário saber quais restaurantes estão abertos    | [Visualizar lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#visualizar-lista-de-restaurantes)  | [UC24 - Visualizar lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#24-uc24---visualizar-lista-de-restaurantes)  | [Como um usuário, eu desejo saber quais restaurantes estão abertos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-um-usu%C3%A1rio-eu-desejo-ter-uma-lista-de-restaurantes-para-poder-visualiz%C3%A1-los-e-realizar-um-pedido-mais-tarde) | [Como um usuário, eu desejo saber quais restaurantes estão abertos para realizar meu pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-um-usu%C3%A1rio-eu-desejo-ter-uma-lista-de-restaurantes-para-poder-visualiz%C3%A1-los-e-realizar-um-pedido-mais-tarde)|  |
-| O usuário deve ser capaz de editar seus dados, endereços e suas avaliações. | [Perfil](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#perfil) | [UC19 - Acessar Perfil de Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#19-uc19---acessar-perfil-de-usu%C3%A1rio) | [Como um usuário, eu desejo manter um cadastro no aplicativo para que eu possa fazer o uso das funcionalidades do aplicativo em sua totalidade](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-um-usu%C3%A1rio-eu-desejo-manter-um-cadastro-no-aplicativo-para-que-eu-possa-fazer-o-uso-das-funcionalidades-do-aplicativo-em-sua-totalidade) | [Eu, como usuário desejo editar os dados do meu cadastro para manter meus dados atualizados](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-um-usu%C3%A1rio-eu-desejo-manter-um-cadastro-no-aplicativo-para-que-eu-possa-fazer-o-uso-das-funcionalidades-do-aplicativo-em-sua-totalidade) | --- |
-| O sistema deve permitir o usuário escolher a forma de pagamento, pelo próprio aplicativo ou pelo entregador	. | [Realizar pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pagamento) | [UC13 - Realizar Pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#13-uc13---realizar-pagamento) | [Como usuário, desejo efetuar um pagamento para que eu possa finalizar o meu pedido.](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-efetuar-um--pagamento-para-que-eu-possa-finalizar-o-meu-pedido) |[Eu, como usuário desejo escolher a forma de pagamento via aplicativo com o cartão de crédito para poder realizar o pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-efetuar-um--pagamento-para-que-eu-possa-finalizar-o-meu-pedido)| --- |
-| O sistema deve permitir o usuário escolher a forma de pagamento, pelo próprio aplicativo ou pelo entregador	 | [Realizar pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pagamento) | [UC13 - Realizar Pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#13-uc13---realizar-pagamento) | [Como usuário, desejo efetuar um pagamento para que eu possa finalizar o meu pedido.](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-efetuar-um--pagamento-para-que-eu-possa-finalizar-o-meu-pedido) | [Eu, como usuário desejo escolher a forma de pagamento via aplicativo com o Visa checkout para poder realizar o pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-efetuar-um--pagamento-para-que-eu-possa-finalizar-o-meu-pedido) | --- |
-| O sistema deve permitir o usuário escolher a forma de pagamento, pelo próprio aplicativo ou pelo entregador	 | [Realizar pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pagamento) | [UC13 - Realizar Pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#13-uc13---realizar-pagamento) | [Como usuário, desejo efetuar um pagamento para que eu possa finalizar o meu pedido.](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-efetuar-um--pagamento-para-que-eu-possa-finalizar-o-meu-pedido) | [Eu, como usuário desejo escolher a forma de pagamento via aplicativo com o Pagar com o Google](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-efetuar-um--pagamento-para-que-eu-possa-finalizar-o-meu-pedido) | --- |
-| O sistema deve permitir o usuário escolher a forma de pagamento, pelo próprio aplicativo ou pelo entregador	 | [Realizar pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pagamento) | [UC13 - Realizar Pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#13-uc13---realizar-pagamento) |[Como usuário, desejo efetuar um pagamento para que eu possa finalizar o meu pedido.](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-efetuar-um--pagamento-para-que-eu-possa-finalizar-o-meu-pedido)| [Eu, como usuário escolher a forma de pagamento via entregador com o cartão de débito](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-efetuar-um--pagamento-para-que-eu-possa-finalizar-o-meu-pedido) | --- |
-| O sistema deve permitir o usuário escolher a forma de pagamento, pelo próprio aplicativo ou pelo entregador	 | [Realizar Pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pedido) | [UC13 - Realizar Pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#13-uc13---realizar-pagamento) | [Como usuário, desejo efetuar um pagamento para que eu possa finalizar o meu pedido.](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-efetuar-um--pagamento-para-que-eu-possa-finalizar-o-meu-pedido) | [Eu, como usuário desejo escolher a forma de pagamento via entregador com dinheiro](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-efetuar-um--pagamento-para-que-eu-possa-finalizar-o-meu-pedido) | --- |
-| O sistema deve permitir a inclusão de descontos no pagamento. | [Realizar Pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pagamento) | [UC13 - Realizar Pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#13-uc13---realizar-pagamento) | [Como usuário, desejo efetuar um pagamento para que eu possa finalizar o meu pedido.](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-efetuar-um--pagamento-para-que-eu-possa-finalizar-o-meu-pedido) | [Eu, como usuário desejo usar o voucher para receber desconto no pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-efetuar-um--pagamento-para-que-eu-possa-finalizar-o-meu-pedido) | --- | 
-| O sistema deve permitir que o usuário informe seu CPF/CNPJ para a inclusão na nota fiscal. | [Realizar pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pagamento) | [UC13 - Realizar Pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#13-uc13---realizar-pagamento) | [Como usuário, desejo efetuar um pagamento para que eu possa finalizar o meu pedido.](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-efetuar-um--pagamento-para-que-eu-possa-finalizar-o-meu-pedido) | [Eu, como usuário desejo colocar o CPF/CNPJ para fins legais.](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-efetuar-um--pagamento-para-que-eu-possa-finalizar-o-meu-pedido) | --- |
-| O usuário deve ser capaz de editar seus dados, endereços e suas avaliações | [Perfil](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#perfil) | [UC19 - Acessar perfil de usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#19-uc19---acessar-perfil-de-usu%C3%A1rio) | [EP03 - Configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-configurar-o-aplicativo-para-uma-experi%C3%AAncia-personalizada) | [Eu, como usuário, desejo alterar dados do perfil para manter os dados pessoais atualizados.](https://github.com/Requisitos-2018-1-iFood/iFood/issues/15) | - |
-| O sistema deve permitir ao usuário escolher a localização de entrega do pedido, as opções devem ser: - Usando a localização atual; Inserindo a localização manualmente (informando CEP e em seguida o número, ou informando campo por campo) e A partir do histórico de endereços (necessita estar logado e ter realizado ao menos um pedido). | [Histórico de pedidos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#hist%C3%B3rico-de-pedidos) | [UC21 - Listar restaurantes nas proximidades](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#21-uc21---listar-restaurantes-nas-proximidades) | [EP03 - Configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-configurar-o-aplicativo-para-uma-experi%C3%AAncia-personalizada) | [Eu, como usuário, desejo visualizar histórico de endereços para selecionar um endereço desejado de forma mais fácil.](https://github.com/Requisitos-2018-1-iFood/iFood/issues/16) | - |
-| O sistema deve informar ao usuário a avaliação, a categoria, a distância de um restaurante e a média do tempo de entrega do prato | [Visualizar perfil de um restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#visualizar-perfil-de-um-restaurante) | [UC06 - Visualizar avaliações de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#6-uc06---visualizar-avalia%C3%A7%C3%B5es-de-restaurantes) | [EP03 - Configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-configurar-o-aplicativo-para-uma-experi%C3%AAncia-personalizada) | [Eu, como usuário, desejo visualizar avaliações para visualizar todas avaliações realizadas por mim além das avaliações pendentes.](https://github.com/Requisitos-2018-1-iFood/iFood/issues/17) | - |
-| O usuário deve ser capaz de receber notificações de novos restaurantes, promoções e avisos gerais | [Configurar outras notificações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#configurar-outras-notifica%C3%A7%C3%B5es) | [UC05 - Configurar outras notificações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#5-uc05---configurar-outras-notifica%C3%A7%C3%B5es) | [EP03 - Configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-configurar-o-aplicativo-para-uma-experi%C3%AAncia-personalizada) | [Eu, como usuário e/ou visitante, desejo configurar notificações para receber notificações do aplicativo sobre novidades.](https://github.com/Requisitos-2018-1-iFood/iFood/issues/18) | - |
-| O usuário deverá ser capaz de limpar o histórico de busca  | [Limpar histórico de busca](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#limpar-hist%C3%B3rico-de-busca) | [UC18 - Limpar histórico de Busca](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#18-uc18---limpar-hist%C3%B3rico-de-busca) | [EP03 - Configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-configurar-o-aplicativo-para-uma-experi%C3%AAncia-personalizada) | [Eu, como usuário e/ou visitante, desejo limpar histórico de busca para barra de busca não mostrar nenhum prato ou restaurante pesquisado anteriormente.](https://github.com/Requisitos-2018-1-iFood/iFood/issues/19) | - |
-| O sistema deve possuir informações para contato com a empresa ifood  | [Entrar em contato com o ifood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem%3A-Cen%C3%A1rio/_edit#entrar-em-contato-com-o-ifood)  |  [UC23 - Acessar informações de contatos do ifood](#https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso/_edit#23-uc23---acessar-informa%C3%A7%C3%B5es-de-contato-do-ifood)  | [Como usuário, desejo configurar o aplicativo para uma experiência personalizada](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-configurar-o-aplicativo-para-uma-experi%C3%AAncia-personalizada) | [Eu, como usuário e/ou visitante, desejo falar com ifood para tirar dúvidas sobre o aplicativo.](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-configurar-o-aplicativo-para-uma-experi%C3%AAncia-personalizada) | - |
-| O sistema deve prover ao usuário o acesso à sua política de privacidade e aos termos e condições, de modo que o usuário esteja ciente das relações legais a qual está inserido | [Acessar termos e condições do ifood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#acessar-termos-e-condi%C3%A7%C3%B5es-do-ifood) | [UC22 - Acessar termos e condições](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso/_edit#22-uc22---acessar-termos-de-uso-do-ifood) | [Como usuário, desejo configurar o aplicativo para uma experiência personalizada](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-configurar-o-aplicativo-para-uma-experi%C3%AAncia-personalizada) | [Eu, como usuário e/ou visitante, desejo visualizar termos e condições do iFood para visualizar os termos e condições aplicados à mim, ao utilizar o aplicativo.](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-configurar-o-aplicativo-para-uma-experi%C3%AAncia-personalizada) | - |
-| O sistema deve permitir ao usuário/visitante escolher um prato  | [Adicionar um prato ao carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#adicionar-um-prato-ao-carrinho) | [UC11 - Adicionar um prato ao carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#11-uc11---adicionar-um-prato-ao-carrinho) | [Como um usuário, eu desejo realizar um pedido para receber uma refeição no local onde desejo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-um-usu%C3%A1rio-eu-desejo-realizar-um-pedido-para-receber-uma-refei%C3%A7%C3%A3o-no-local-onde-desejo) | Eu, como usuário, desejo adicionar um prato ao carrinho para poder realizar o seu pagamento e finalizar o pedido | - |
-| O sistema deve ser capaz de intermediar compras entre os usuários e os restaurantes | [Realizar pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pagamento) | [UC13 - Realizar Pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#13-uc13---realizar-pagamento) | [Como um usuário, eu desejo realizar um pedido para receber uma refeição no local onde desejo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-um-usu%C3%A1rio-eu-desejo-realizar-um-pedido-para-receber-uma-refei%C3%A7%C3%A3o-no-local-onde-desejo) | Eu, como usuário, desejo realizar pagamento para poder receber o prato adicionado ao carrinho anteriormente | - |
-| O sistema deve permitir a busca por restaurantes e pratos | [Buscar restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#buscar-restaurante) | [UC04 - Buscar restaurante ou prato](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#4-uc04---buscar-restaurante-ou-prato) | [Como um usuário, eu desejo realizar um pedido para receber uma refeição no local onde desejo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-um-usu%C3%A1rio-eu-desejo-realizar-um-pedido-para-receber-uma-refei%C3%A7%C3%A3o-no-local-onde-desejo) | Eu, como usuário, desejo buscar pratos do meu interesse para poder acessar os detalhes do prato | - |
-| Ao realizar o pedido o sistema deve permitir ao usuário incluir adicionais ao seu pedido | [Adicionar um prato ao carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#adicionar-um-prato-ao-carrinho)*  | [UC11 - Adicionar um prato ao carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#11-uc11---adicionar-um-prato-ao-carrinho)* | [Como um usuário, eu desejo realizar um pedido para receber uma refeição no local onde desejo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-um-usu%C3%A1rio-eu-desejo-realizar-um-pedido-para-receber-uma-refei%C3%A7%C3%A3o-no-local-onde-desejo) | Eu, como usuário, desejo incluir adicionais ao prato para poder adicionar acompanhamento, bebida ou sobremesa ao prato relacionado | - |
-| O usuário deve ser capaz de editar seus dados, endereços e suas avaliações | [Perfil](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#perfil) | UC19 - Acessar perfil de usuário* | [Como usuário, desejo configurar o aplicativo para uma experiência personalizada](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#como-usu%C3%A1rio-desejo-configurar-o-aplicativo-para-uma-experi%C3%AAncia-personalizada) | Eu, como usuário, desejo alterar minha senha para poder ter uma nova senha | - |
-
+#### Pré-Rastreabilidade
+* [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reuni%C3%A3o:-Especifica%C3%A7%C3%A3o-de-Uso)
 ---
 
-### Backward-from
+#### Outras Versões
+* [Versão 0.3](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso---Vers%C3%A3o-0.3)
 
-| Requisito    	| Documento Fonte | Técnica de elicitação |    Contexto     |
-| ----------------- | ------------------------ | ---------------------------- | ------------------ |
-| O usuário deve ser capaz de editar seus dados, endereços e suas avaliações | --- | Observação participativa | Edição de dados pessoais do Ifood. |
-| O sistema deve permitir o usuário escolher a forma de pagamento, pelo próprio aplicativo ou pelo entregador	. | --- | Observação participativa | Forma de pagamento via cartão de crédito do Ifood. |
-| O sistema deve permitir o usuário escolher a forma de pagamento, pelo próprio aplicativo ou pelo entregador	. | --- | Observação participativa | Forma de pagamento via Visa checkout. |
-| O sistema deve permitir o usuário escolher a forma de pagamento, pelo próprio aplicativo ou pelo entregador	. | --- | Observação participativa |  Forma de pagamento via Materpass. |
-| O sistema deve permitir o usuário escolher a forma de pagamento, pelo próprio aplicativo ou pelo entregador	. | --- | Observação participativa | Forma de pagamento via entregador com o cartão de débito. |
-| O sistema deve permitir o usuário escolher a forma de pagamento, pelo próprio aplicativo ou pelo entregador	. | --- | Observação participativa | Forma de pagamento via entregador com o dinheiro. |
-| O sistema deve permitir a inclusão de descontos no pagamento. | --- | Observação participativa e introspecção | Forma de pagamento adicionar o voucher. |
-| O sistema deve permitir que o usuário informe seu CPF/CNPJ para a inclusão na nota fiscal. | --- | Observação participativa e introspecção | Possibilidade de adicionar o CPF/CNPJ à nota fiscal.|
-| O sistema deve permitir o usuário visualizar a lista de restaurantes . | --- | Observação participativa | Visualização de lista de restaurantes. |
-| O sistema deve permitir o usuário adicionar um restaurante aos favoritos . | --- | Observação participativa | Adição de restaurante aos favoritos. |
-| O sistema deve permitir o usuário sugerir um restaurante ao iFood  . | --- | Observação participativa | Sugestão de novo restaurante ao iFood. |
-| O sistema deve permitir o usuário visualizar restaurantes próximos a sua localização . | --- | Observação participativa e instrospecção | Visualizar restaurantes próximos a localização atual. |
-| O sistema deve permitir o usuário saber quais restaurantes estão abertos . | --- | Observação participativa e instrospecção | Visualizar restaurantes abertos no período de utilização do aplicativo. |
-| O sistema deve permitir ao usuário/visitante escolher um prato | Cardápio* | Observação participativa | Perfil do restaurante |
-| O sistema deve ser capaz de intermediar compras entre os usuários e os restaurantes | Página “Sobre o iFood”* | Introspecção | Pedido |  
-| O sistema deve permitir a busca por restaurantes e pratos | Campo de busca* | Observação participativa | Busca |
-| Ao realizar o pedido o sistema deve permitir ao usuário incluir adicionais ao seu pedido | Página de adicionais* | Observação participativa | Pedido |
-| O usuário deve ser capaz de editar seus dados, endereços e suas avaliações | Página de alteração de dados* | Observação participativa | Perfil de usuário |
+## Índice
+  [UC01 - Cadastrar-se no iFood.](#1-uc01---cadastrar-se-no-ifood)<br />
+  [UC02 - Visualizar o descobrir.](#2-uc02---visualizar-o-descobrir)<br />
+  [UC03 - Visualizar o Menu de Configurações](#3-uc03---visualizar-o-menu-de-configura%C3%A7%C3%B5es)<br />
+  [UC04 - Buscar restaurante ou prato](#4-uc04---buscar-restaurante-ou-prato)<br />
+  [UC05 - Configurar outras notificações](#5-uc05---configurar-outras-notifica%C3%A7%C3%B5es)<br />
+  [UC06 - Visualizar avaliações de restaurantes](#6-uc06---visualizar-avalia%C3%A7%C3%B5es-de-restaurantes)<br />
+  [UC07 - Sugerir restaurante](#7-uc07---sugerir-restaurante)<br />
+  [UC08 - Recomendar restaurante (via lista de restaurantes)](#8-uc08--recomendar-restaurantevia-lista-de-restaurantes)<br />
+  [UC09 - Adicionar restaurante aos favoritos](#9-uc09---adicionar-um-restaurante-aos-favoritos)<br />
+  [UC10 - Trocar endereço](#10-uc10---trocar-endere%C3%A7o)<br />
+  [UC11 - Adicionar um prato ao carrinho](#11-uc11---adicionar-um-prato-ao-carrinho)<br />
+  [UC12 - Realizar Pedido](#12-uc12---realizar-pedido)<br />
+  [UC13 - Realizar Pagamento](#13-uc13---realizar-pagamento)<br />
+  [UC14 - Deslogar do aplicativo do iFood](#14-uc14---deslogar-do-aplicativo-do-ifood)<br />
+  [UC15 - Visualizar histórico de pedidos](#15-uc15---visualizar-hist%C3%B3rico-de-pedidos)<br />
+  [UC16 - Efetuar login no iFood](#16-uc16---efetuar-login-no-ifood)<br />
+  [UC17 - Utilizar Filtros de Busca](#17-uc17---utilizar-filtros-de-busca)<br />
+  [UC18 - Limpar histórico de Busca](#18-uc18---limpar-hist%C3%B3rico-de-busca)<br />
+  [UC19 - Acessar Perfil de Usuário](#19-uc19---acessar-perfil-de-usu%C3%A1rio)<br />
+  [UC20 - Visualizar Perfil de Restaurante](#20-uc20---visualizar-perfil-de-restaurante)<br />
+  [UC21 - Listar Restaurantes nas Proximidades](#21-uc21---listar-restaurantes-nas-proximidades)<br />
+  [UC22 - Acessar Termos de Uso do iFood](#22-uc22---acessar-termos-de-uso-do-ifood)<br />
+  [UC23 - Acessar Informações de contato do iFood](#23-uc23---acessar-informa%C3%A7%C3%B5es-de-contato-do-ifood)<br />
+  [UC24 - Visualizar lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#24-uc24---visualizar-lista-de-restaurantes)
+<br />
 
----
+## 1. UC01 - Cadastrar-se no iFood
+[Voltar ao Índice](#Índice)
 
-## Requisitos não Funcionais
+### 1.1 Descrição
+Este caso de uso refere-se à criação uma conta pessoal por cada [visitante]().
 
-| Requisito    	| Especificação suplementar | iStar |    NFR    | implementação |
-| ----------------- | ------------------------------------ | ------- | ----------- | -------------------- |
+### 1.2 Ator Principal
+Visitante
 
+### 1.3 Pré-condições
+- Possuir o aplicativo do iFood instalado
+- Conexão estável com a internet
+
+### 1.4 Pós-condições
+- Criação de conta pessoal por conta do visitante no iFood
+
+### 1.5 Fluxo de Eventos
+#### 1.5.1 Fluxo principal
+<ol>
+    <li>Visitante acessa o aplicativo do iFood</li>
+    <li>Visitante clica no menu ícone "Eu"</li>
+    <li>Visitante clica em "Entrar ou cadastrar"</li>
+    <li>Visitante clica em "Quero me cadastrar"</li>
+    <li>Visitante clica em "Entrar com o Facebook"[FA01] [FA02]</li>
+    <li>Visitante é redirecionado para o Facebook _caso esteja logado em sua conta do Facebook o visitante já é cadastrado no iFood_</li>
+    <li>Visitante realiza login no Facebook</li>
+    <li>Visitante permite o iFood utilizar suas informações do Facebook</li>
+    <li>Visitante é redirecionado para seu perfil</li>
+</ol>
+
+#### 1.5.2 Fluxo Alternativo FA01: Entrar com número de celular
+<ol>
+    <li>Visitante clica no botão "Entrar com o Número do Celular".[FE01]</li>
+    <li>Visitante é redirecionado para uma aba onde escolhe o DDI do país e digita o seu número de celular.</li>
+    <li>Visitante recebe uma sms no número de celular informado com um código de login.</li>
+<li>Visitante é redirecionado para uma aba no Ifood para inserir o código recebido.</li>
+    <li>Visitante é redirecionado para o seu perfil.</li>
+</ol>
+
+#### 1.5.3 Fluxo Alternativo FA02: Entrar com email
+<ol>
+    <li>Visitante preenche os campos: nome, telefone, email e senha. [FE01]</li>
+    <li>Visitante clica em "Criar conta".</li>
+    <li>Visitante recebe mensagem de criação de conta no iFood em seu email.</li>
+    <li>Visitante é redirecionado para o seu perfil.</li>
+</ol>
+
+#### 1.5.4 Fluxo de Exceção FE01: Campos preenchidos incorretamente
+<ol>
+    <li>Visitante preenche os campos de forma incorreta</li>
+    <li>O campo é limpo</li>
+    <li>Volta para os passos 1 do [FA01] ou 2 do [FA02].</li>
+</ol>
+<br />
+
+## 2 UC02 - Visualizar o descobrir
+[Voltar ao Índice](#Índice)
+
+### 2.1 Descrição
+Este caso de uso refere-se ao acesso do filtro descobrir pelo [visitante]() ou [usuário]().
+
+### 2.2 Ator Principal
+[Visitante]()/[usuário]()
+
+### 2.3 Pré-condições
+- Possuir o aplicativo do iFood instalado
+- Conexão estável com a internet
+
+### 2.4 Pós-condições
+- Visualização da lista sugerida pelo iFood com o filtro descobrir
+
+### 2.5 Fluxo de Eventos
+#### 2.5.1 Fluxo principal
+<ol>
+    <li>Visitante acessa o aplicativo do iFood</li>
+    <li>Visitante clica no menu ícone "Descobrir"</li>
+    <li>Visitante é redirecionado para lista sugerida pelo iFood com o filtro descobrir[FE01]</li>
+</ol>
+<br />
+
+#### 2.5.2 Fluxo de Exceção FE01: Lista sugerida pelo iFood não é mostrada corretamente
+<ol>
+    <li>Visitante recarrega aplicativo.</li>
+    <li>Volta para o passo 2 do fluxo principal</li>
+</ol>
+<br />
+
+## 3 UC03 - Visualizar o menu de configurações
+[Voltar ao Índice](#Índice)
+
+### 3.1 Descrição
+Este caso de uso refere-se ao acesso do menu de configurações pelo [visitante]() ou [usuário]().
+
+### 3.2 Ator Principal
+[Visitante]()/[usuário]()
+
+### 3.3 Pré-condições
+- Possuir o aplicativo do iFood instalado
+- Conexão estável com a internet
+
+### 3.4 Pós-condições
+- Visualização do menu de configurações pessoais
+
+### 3.5 Fluxo de Eventos
+#### 3.5.1 Fluxo principal
+<ol>
+    <li>Visitante ou usuário acessa o aplicativo do iFood</li>
+    <li>Visitante ou usuário clica no ícone "Eu"</li>
+    <li>Visitante ou usuário [FE01]</li>
+    <li>Usuário clica no botão "configurações", que possui a forma de uma engrenagem.</li>
+    <li>Menu de configurações é acessado com sucesso</li>
+</ol>
+<br />
+
+#### 3.5.2 Fluxo de Exceção FE01: Menu de configurações não é carregado
+<ol>
+    <li>Visitante recarrega aplicativo.</li>
+    <li>Volta para o passo 2 do fluxo principal</li>
+</ol>
+<br />
+
+## 4 UC04 - Buscar restaurante ou prato
+[Voltar ao Índice](#Índice)
+
+### 4.1 Descrição
+Este caso de uso refere-se a busca de restaurante ou prato pelo [visitante]() ou [usuário]().
+
+### 4.2 Ator Principal
+[Visitante]()/[usuário]()
+
+### 4.3 Pré-condições
+- Possuir o aplicativo do iFood instalado
+- Conexão estável com a internet
+
+### 4.4 Pós-condições:
+- Visualização dos restaurantes ou pratos pesquisados
+
+### Fluxo de Eventos
+#### 4.5.1 Fluxo principal
+<ol>
+    <li>Visitante ou usuário acessa o aplicativo do iFood</li>
+    <li>Visitante ou usuário acessa o campo de pesquisa</li>
+    <li>Visitante ou usuário insere palavras-chave de sua pesquisa[FA01]</li>
+    <li>Visitante ou usuário visualiza o restaurante ou prato resultante ou da pesquisa[FE01]</li>
+</ol>
+<br />
+
+#### 4.5.2 Fluxo de Exceção FE01: Prato ou resultante não existente
+<ol>
+    <li>Visitante ou usuário recebe mensagem da inexistência do prato ou restaurante.</li>
+    <li>Volta para o passo 2 do fluxo principal</li>
+</ol>
+
+#### 4.5.3 Fluxo Alternativo FA01: O visitante ou usuário desiste da pesquisa
+<ol>
+    <li>Visitante ou usuário não confirma a pesquisa de restaurante ou prato.</li>
+    <li>O restaurante ou prato não é pesquisado</li>
+</ol>
+<br />
+
+## 5 UC05 - Configurar outras notificações
+[Voltar ao Índice](#Índice)
+
+### 5.1 Descrição
+Este caso de uso refere-se a configuração de outra notificação pelo [usuário]().
+
+### 5.2 Ator Principal
+[usuário]()
+
+### 5.3 Pré-condições
+- Possuir o aplicativo do iFood instalado
+- Conexão estável com a internet
+- Possuir conta no iFood
+
+### 5.4 Pós-condições
+- Configurações de outras notificações por parte do usuário
+
+### 5.5 Fluxo de Eventos
+#### 5.5.1 Fluxo principal
+<ol>
+    <li>Visitante ou usuário acessa o aplicativo do iFood</li>
+    <li>Visitante ou usuário clica no ícone "Eu"</li>
+    <li>Visitante ou usuário [FE01]</li>
+    <li>Usuário clica no botão "configurações", que possui a forma de uma engrenagem.</li>
+    <li>Usuário clica em "notificações"</li>
+    <li>Usuário ativa ou desativa as "notificações"</li>
+</ol>
+<br />
+
+## 6 UC06 - Visualizar avaliações de restaurantes
+[Voltar ao Índice](#Índice)
+
+### 6.1 Descrição
+Permite que o usuário e/ou visitante  possa visualizar todas as avaliações que já foram feitas
+
+### 6.2 Ator Principal
+Usuários e Visitantes
+
+### 6.3 Pré-condições
+- Ter acesso a internet
+- Ter o aplicativo instalado no aparelho
+- Perfil do restaurante existir no aplicativo
+- Usuário ou visitante ter visualizado perfil do restaurante
+
+### 6.4 Pós-condições
+- Avaliações do restaurante são mostradas na tela
+
+### 6.5 Fluxo de Eventos
+#### 6.5.1 Fluxo principal
+<ol>
+    <li>O Usuário e/ou visitante inicia o aplicativo</li>
+    <li>O Usuário e/ou visitante seleciona o restaurante</li>
+    <li>O Usuário e/ou visitante acessa a aba de avaliações do restaurante</li>
+    <li>As avaliações feitas são mostradas para o usuário e/ou visitante</li>
+</ol>
+<br />
+
+#### 6.5.2 Fluxo Alternativo FA01: Acessar Carrinho
+<ol>
+<li>O usuário e/ou visitante clica no ícone do carrinho.</li>
+    <li>O usuário e/ou visitante sai da página com avaliações.</li>
+</ol>
+<br />
+
+#### 6.5.3 Fluxo Alternativo FA02: Voltar para a página anterior
+<ol>
+<li>O usuário e/ou visitante clica no ícone para voltar à página anterior.</li>
+<li>O usuário e/ou visitante retorna a página com a lista de restaurantes.</li>
+</ol>
+<br />
+
+## 7 UC07 - Sugerir restaurante (via configurações do perfil)
+[Voltar ao índice](#Índice)
+
+### 7.1 Descrição
+Permite que o usuário possa sugerir novos restaurantes pré-selecionados pelo aplicativo por meio de votação ou sugerindo um novo restaurante não citado pelo aplicativo 
+
+### 7.2 Ator Principal
+Usuários
+
+### 7.3 Pré-condições
+- Usuário estar logado no sistema.
+- O Usuário deve entrar na aba do perfil.
+- O Usuário deve entrar nas de configurações.
+
+### 7.4 Pós-condições
+- O aplicativo retorna uma mensagem de confirmação da sugestão
+
+### 7.5 Fluxo de Eventos
+#### 7.5.1 Fluxo principal
+<ol>
+<li>O usuário acessa a página de perfil.</li>
+<li>O usuário acessa as configurações.</li>
+<li>O usuário clica em sugerir restaurantes.</li>
+<li>O usuário vota em um restaurante sugerido pelo aplicativo.</li>
+<li>O usuário sugere um novo restaurante informando email, nome do estabelecimento e contato</li>
+</ol>
+<br />
+
+#### 7.5.2 Fluxo Alternativo FA01: Busca restaurante
+<ol>
+<li>O usuário busca um restaurante para votar.</li>
+    <li>O usuário vota no restaurante buscado.</li>
+</ol>
+
+#### 7.5.3 Fluxo Alternativo FA02: Voltar para a página anterior
+<ol>
+<li>O usuário clica no ícone para voltar à página anterior.</li>
+<li>O usuário retorna a página de configurações..</li>
+</ol>
+<br />
+
+## 8 UC08 - Recomendar restaurante(via lista de restaurantes)
+[Voltar ao índice](#Índice)
+
+### 8.1 Descrição
+Permite que o usuário possa sugerir novos restaurantes direto da lista dos restaurantes
+
+### 8.2 Ator Principal
+Usuários
+
+### 8.3 Pré-condições
+- Usuário deve iniciar o aplicativo.
+- Usuário estar logado no sistema.
+- O Usuário deve entrar nas de configurações.
+
+### 8.4 Pós-condições
+- Restaurante é recomendado a ser incluído no iFood.
+
+### 8.5 Fluxo de Eventos
+#### 8.5.1 Fluxo principal
+<ol>
+<li>O usuário inicia aplicação.</li>
+<li>O usuário visualiza a lista de restaurantes.</li>
+<li>O usuário clica em sugerir restaurante.</li>
+<li>O usuário vota em um restaurante sugerido.</li>
+<li>O usuário sugere um novo restaurante.</li>
+</ol>
+<br />
+
+#### 8.5.2 Fluxo Alternativo FA01: Inserir localização manualmente
+<ol>
+    <li>O usuário busca um restaurante para votar.</li>
+    <li>O usuário vota no restaurante buscado.</li>
+</ol>
+<br />
+
+#### 8.5.3 Fluxo Alternativo FA02: Voltar para a página anterior
+<ol>
+<li>O usuário clica no ícone para voltar à página anterior.</li>
+<li>O usuário retorna a página de configurações.</li>
+</ol>
+<br />
+
+## 9 UC09 - Adicionar um restaurante aos favoritos
+[Voltar ao índice](#Índice)
+
+### 9.1 Descrição
+Permite que o usuário adicione um restaurante à sua lista de favoritos.
+
+### 9.2 Ator Principal
+Usuário
+
+### 9.3 Pré-condições
+- Usuário deve iniciar o aplicativo.
+- Usuário deve estar cadastrado no sistema.
+- Usuário deve estar logado no sistema.
+- O Usuário deve estar na página do restaurante que deseja favoritar.
+
+### 9.4 Pós-condições
+-  Restaurante adicionado à lista de favoritos.
+
+### 9.5 Fluxo de Eventos
+#### 9.5.1 Fluxo principal
+<ol>
+<li>O usuário inicia aplicação.</li>
+<li>O usuário busca o restaurante desejado.</li>
+<li>O usuário acessa a página do restaurante que deseja favoritar.</li>
+<li>O usuário clica no botão "Favoritar restaurante", que possui a forma de um coração.</li>
+<li>O restaurante é adicionado à lista de favoritos do usuário.</li>
+</ol>
+<br />
+
+#### 9.5.2 Fluxo Alternativo FA01: Selecionar restaurante na lista
+<ol>
+<li>O usuário visualiza a lista de restaurantes próximos.</li>
+<li>O usuário acessa a página do restaurante que deseja favoritar.</li>
+<li>O usuário clica no botão "Favoritar restaurante", que possui a forma de um coração.</li>
+<li>O restaurante é adicionado à lista de favoritos do usuário.</li>
+</ol>
+<br />
+
+## 10 UC10 - Trocar endereço
+[Voltar ao Índice](#Índice)
+
+### 10.1 Descrição
+Este caso de uso refere-se à trocar a localização atual do [visitante]() ou [usuário]().
+
+### 10.2 Ator Principal
+Visitante ou Usuário.
+
+### 10.3 Pré-condições
+- Possuir o aplicativo do iFood instalado.
+- Conexão estável com a internet.
+
+### 10.4 Pós-condições
+- Sistema respondendo coerentemente com a localização inserida.
+
+### 10.5 Fluxo de Eventos
+#### 10.5.1 Fluxo principal
+<ol>
+    <li> Visitante ou usuário acessa o aplicativo do iFood</li>
+    <li> Visitante ou usuário clica no ícone "TROCAR"</li>
+    <li> Visitante ou usuário seleciona a opção “Usar minha localização”</li>
+    <li> Localização é trocada usando GPS do aparelho</li>
+</ol>
+
+#### 10.5.2 Fluxo Alternativo FA01: Inserir endereço manualmente
+<ol>    
+<li> Visitante ou usuário seleciona a opção "Inserir endereço".</li>
+    <li> Visitante ou usuário coloca seu CEP para ajudar, ou vai diretamente preencher os campos: estado, cidade, endereço, número.</li>
+    <li> Visitante ou usuário seleciona o endereço sugerido pelo aplicativo.</li>
+    <li> Localização é trocada.</li>
+</ol>
+
+#### 10.5.3 Fluxo Alternativo FA02: Utilizar últimos endereços utilizados
+<ol>
+    <li>Visitante ou usuário seleciona dentre os endereços listados na tabela “Últimos endereços usados”</li>
+    <li>Localização é trocada.</li>
+<br />
+
+## 11 UC11 - Adicionar um prato ao carrinho
+[Voltar ao Índice](#Índice)
+
+### 11.1 Descrição
+Após a escolha do [prato]() desejado o [usuário]()/[visitante]() envia-o para o [carrinho]() .
+
+### 11.2 Ator Principal
+[Usuário]()/[visitante]()
+
+### 11.3 Pré-condições
+- Possuir o [aplicativo]() do [iFood]() instalado
+- Conexão estável com a internet
+
+### 11.4 Pós-condições
+- Adição dos [pratos]() no [carrinho]().
+
+### 11.5 Fluxo de Eventos
+#### 11.5.1 Fluxo principal
+<ol>
+<li> Visitante/usuário acessa o aplicativo do iFood.</li>
+    <li> Visitante/usuário visualiza a lista de restaurantes.</li>
+    <li> Visitante/usuário seleciona um restaurante desejado.</li>
+    <li> Visitante/usuário visualiza o cardápio do restaurante.</li>
+    <li> Visitante/usuário seleciona prato desejado.</li>
+    <li> Visitante/usuário adiciona os adicionais.</li>
+    <li> Visitante/usuário visualiza o prato e o valor total.</li>
+    <li> Visitante/usuário seleciona o botão “adicionar ao carrinho”.</li>
+    <li> Visitante/usuário é encaminhado para a página do carrinho.</li>
+    <li> Visitante/usuário visualiza todos os pratos escolhidos.</li>
+    <li> Visitante/usuário visualiza o valor total com a taxa de entrega.</li>
+</ol>
+
+#### 11.5.2 Fluxo Alternativo FA01: Adicionar mais itens ao carrinho
+<ol>
+<li> Visitante/usuário após já terem escolhido o primeiro prato, clica no botão “Adicionar mais itens”.</li>
+    <li> Visitante/usuário seleciona outro restaurante ou prato.</li>
+    <li> Visitante/usuário adiciona os adicionais.</li>
+    <li> Visitante/usuário visualiza o prato e o valor total.</li>
+    <li> Visitante/usuário seleciona o botão “adicionar ao carrinho”.</li>
+<li> Visitante/usuário visualiza todos os pratos escolhidos.</li>
+    <li> Visitante/usuário visualiza o valor total com a taxa de entrega.</li>
+</ol>
+
+#### 11.5.3 Fluxo Alternativo FA02: Altera quantidade dos pratos
+<ol>
+<li> Visitante/usuário enviar o prato desejado ao carrinho.</li>
+    <li> Visitante/usuário seleciona o botão de “+”, para adicionar mais um prato do mesmo, ou clica no botão de “-”, para retirar o prato.</li>
+    <li> O valor total dos pratos é alterado automaticamente.</li>
+</ol>
+<br />
+
+## 12 UC12 - Realizar Pedido
+[Voltar ao índice](#Índice)
+
+### 12.1 Descrição
+Concluir as etapas de escolha de restaurante e de pratos com seus adicionais, assim como o realizar pagamento. 
+
+### 12.2 Ator Principal
+Usuários
+
+### 12.3 Pré-condições
+- Usuário estar logado no sistema.
+- Adicionar prato ao carrinho
+- O Usuário deve entrar nas de configurações.
+
+### 12.4 Pós-condições
+-  Entrega do prato pedido realizada pelo entregador.
+
+### 12.5 Fluxo de Eventos
+#### 12.5.1 Fluxo principal
+<ol>
+<li> O usuário seleciona o prato.</li>
+<li> O usuário adiciona o prato ao carrinho.</li>
+<li> O usuário escolhe a forma de pagamento.</li>
+<li> O usuário finaliza o pagamento.</li>
+<li> O aplicativo apresenta status do pedido.</li>
+</ol>
+
+#### 12.5.2 Fluxo Alternativo FA01:  Adicionar comentário ao pedido
+<ol>
+<li> O usuário adiciona comentário ao pedido.</li>
+    <li> Voltar para o passo [FP04].</li>
+</ol>
+
+#### 12.5.3 Fluxo de Exceção FE01: Restaurante fechado
+<ol>
+<li> O usuário escolhe o restaurante fora do horário de funcionamento.</li>
+    <li> O aplicativo avisa ao usuário que o restaurante está fora do horário de funcionamento.</li>
+</ol>
+<br />
+
+## 13 UC13 - Realizar Pagamento
+[Voltar ao índice](#Índice)
+
+### 13.1 Descrição
+O usuário realiza o pagamento dos pratos que estão no carrinho. 
+
+### 13.2 Ator Principal
+Usuários
+
+### 13.3 Pré-condições
+- Possuir pratos no carrinho.
+
+### 13.4 Pós-condições
+-  Pagamento ter sido realizado com sucesso.
+
+### 13.5 Fluxo de Eventos
+#### 13.5.1 Fluxo principal
+<ol>
+<li> O usuário escolhe a forma de pagamento.</li>
+<li> O Usuário insere os dados necessários da forma escolhida para o pagamento.</li>
+<li> O pagamento é processado.</li>
+<li> O aplicativo informa a aceitação da forma de pagamento.</li>
+</ol>
+
+#### 13.5.2 Fluxo Alternativo FA01: Cancela o pedido
+<ol>
+<li> O usuário desiste do pagamento do pedido.</li>
+<li> O usuário remove os pedidos do carrinho.</li>
+</ol>
+
+#### 13.5.3 Fluxo de Exceção FE01: Pagamento não autorizado
+<ol>
+<li> O aplicativo retorna uma mensagem para escolha de outra forma de pagamento</li>
+<li> O usuário retorna à página anterior para escolha de outra forma de pagamento.</li>
+</ol>
+<br />
+## 14 UC14 - Deslogar do aplicativo do iFood
+[Voltar ao índice](#Índice)
+
+### 14.1 Descrição
+Esse caso de uso se refere ao encerramento da sessão do usuário no aplicativo do iFood.
+
+### 14.2 Ator Principal
+[Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio).
+
+### 14.3 Pré-condições
+- Possuir o aplicativo do iFood instalado
+- Conexão estável com a internet
+- Usuário estar logado no sistema.
+
+### 14.4 Pós-condições
+- Usuário possui sua sessão encerrada no aplicativo.
+
+### 14.5 Fluxo de Eventos
+#### 14.5.1 Fluxo Principal
+<ol>
+<li> Usuário acessa o menu de configurações, clicando em sua foto ou avatar.</li>
+<li> Usuário seleciona a aba "configurações".</li>
+<li> Usuário clica em "sair".</li>
+<li> O aplicativo redireciona o usuário para o menu de configurações com a sessão encerrada.</li>
+</ol>
+
+#### 14.5.2 Fluxo Alternativo [FA01] - Cancelar o encerramento de sessão
+<ol>
+<li> Usuário desiste de encerrar a sessão.</li>
+<li> Usuário continua logado no aplicativo.</li>
+</ol>
+
+#### 14.5.2 Fluxo de Exceção [FE01] - Falta de conexão com internet
+<ol>
+<li> O aplicativo retorna uma mensagem de erro.</li>
+<li> Usuário tem sua sessão encerrada pelo aplicativo.</li>
+</ol>
+<br />
+
+## 15. UC15 - Visualizar histórico de pedidos
+[Voltar ao índice](#Índice)
+
+### 15.1 Descrição
+Esse caso de uso se refere ao encerramento da sessão do usuário no aplicativo do iFood.
+
+### 15.2 Ator Principal
+[Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio).
+
+### 15.3 Pré-condições
+- Possuir o aplicativo do iFood instalado
+- Conexão estável com a internet
+- Usuário estar logado no sistema.
+
+### 15.4 Pós-condições
+- Usuário possui sua sessão encerrada no aplicativo.
+
+### 15.5 Fluxo de Eventos
+#### 15.5.1 Fluxo Principal
+<ol>
+<li> Usuário acessa o menu de configurações, clicando em sua foto ou avatar.</li>
+<li> Usuário seleciona a aba "pedidos".</li>
+<li> O aplicativo redireciona o usuário para uma página com todos os seus pedidos.</li>
+</ol>
+
+#### 15.5.2 Fluxo Alternativo [FA01] - Usuário não possui nenhum pedido realizado
+<ol>
+<li> Usuário acessa o histórico de pedidos.</li>
+<li> Aplicativo envia mensagem informando que o usuário não possui pedidos.</li>
+</ol>
+<br />
+
+## 16 UC16 - Efetuar login no iFood
+[Voltar ao índice](#Índice)
+
+### 16.1 Descrição
+Este caso de uso trata do acesso do [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) à sua conta pessoal, criada por ele por meio do cadastro.
+
+### 16.2 Ator Principal
+[Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio)
+
+### 16.3 Pré-condições
+- Possuir o aplicativo do iFood instalado
+- Conexão estável com a internet
+
+### 16.4 Pós-condições
+- Acesso do usuário à sua conta pessoal no iFood.
+
+### 16.5 Fluxo de Eventos
+#### 16.5.1 Fluxo Principal
+<ol>
+<li> Usuário acessa o aplicativo do iFood.</li>
+<li> Usuário acessa aba de “Perfil”.</li>
+        <li> Usuário clica em "Entrar ou cadastrar".</li>
+        <li> Usuário clica em "Entrar com o Facebook".</li>
+        <li> Usuário é redirecionado para o Facebook _caso esteja logado em sua conta do Facebook o visitante já é logado no iFood_.</li>
+        <li> Usuário realiza login no Facebook.</li>
+        <li> Usuário permite o iFood utilizar suas informações do Facebook.</li>
+        <li> Usuário é redirecionado para seu perfil.</li>
+</ol>
+
+#### 16.5.2 Fluxo Alternativo [FA01] - Entrar com número de celular
+<ol>
+        <li> Usuário clica no botão "Entrar com o Número do Celular".</li>
+        <li> Usuário é redirecionado para uma aba onde escolhe o DDI do país e digita o seu número de celular.</li>
+        <li> Usuário recebe uma sms no número de celular informado com um código de login.</li>
+        <li> Usuário é redirecionado para uma aba no Ifood para inserir o código recebido.</li>
+        <li> Usuário é redirecionado para o seu perfil.</li>
+</ol>
+
+#### 16.5.3 Fluxo Alternativo [FA02] - Entrar com email
+<ol>
+        <li> Visitante preenche os campos: email e senha.</li>
+        <li> Visitante clica em “Login”.</li>
+        <li> Visitante é redirecionado para o seu perfil.</li>
+</ol>
+
+#### 16.5.4 Fluxo de Exceção [FE01] - Email não cadastrado
+<ol>
+        <li> O sistema mostra mensagem de email/senha incorretos.</li>
+        <li> Os campos são limpos.</li>
+        <li> Volta para o passo 1 do FA02.</li>
+</ol>
+
+#### 16.5.5 Fluxo de Exceção [FE02] - Senha incorreta
+<ol>
+        <li> O sistema mostra mensagem de email/senha incorretos.</li>
+        <li> Os campos são limpos.</li>
+        <li> Volta para o passo 1 do FA02.</li>
+</ol>
+<br />
+
+## 17 UC17 - Utilizar Filtros de Busca
+[Voltar ao Índice](#Índice)
+
+### 17.1 Descrição
+Este caso de uso refere-se ao uso pelo [visitante]() ou [usuário]() dos filtros de busca básicos e avançados disponíveis.
+
+### 17.2 Ator Principal
+Visitante ou [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio)
+
+### 17.3 Pré-condições
+- Possuir o aplicativo do iFood instalado
+- Conexão estável com a internet
+
+### 17.4 Pós-condições
+- Resultados da busca são disponibilizados ao usuário, se existirem
+
+### 17.5 Fluxo de Eventos
+#### 17.5.1 Fluxo Principal
+<ol>
+<li> Usuário acessa o aplicativo do iFood.</li>
+<li> Usuário seleciona um dos filtros predefinidos.</li>
+<li> Sistema disponibiliza resultados da busca.</li>
+</ol>
+
+#### 17.5.2 Fluxo Alternativo [FA01] - Utilizar filtros personalizados
+<ol>
+        <li> Usuário acessa o campo de busca.</li>
+        <li> Usuário clica no ícone de filtros personalizados.</li>
+        <li> Usuário personaliza sua busca baseado em ordenação, opções de entrega, formas de pagamento e tipo de cozinha.</li>
+        <li> Sistema disponibiliza resultados da busca.</li>
+</ol>
+<br />
+
+## 18 UC18 - Limpar Histórico de Busca
+[Voltar ao Índice](#Índice)
+
+### 18.1 Descrição
+Este caso de uso trata da exclusão de dados de buscas anteriores pelo [visitante]() ou [usuário]().
+
+### 18.2 Ator Principal
+Visitante ou [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio)
+
+### 18.3 Pré-condições
+- Possuir o aplicativo do iFood instalado
+- Conexão estável com a internet
+
+### 18.4 Pós-condições
+- Os dados de buscas anteriores são excluídos
+
+### 18.5 Fluxo de Eventos
+#### 18.5.1 Fluxo Principal
+<ol>
+<li> Usuário acessa o aplicativo do iFood.</li>
+<li> Usuário acessa menu de configurações.</li>
+    <li> Usuário clica em “Limpar histórico de busca”.</li>
+    <li> Sistema limpa histórico de busca.</li>
+</ol>
+<br />
+
+## 19 UC19 - Acessar Perfil de Usuário
+[Voltar ao Índice](#Índice)
+
+### 19.1 Descrição
+Este caso de uso destina-se à visualização e edição de dados pessoais pelo [usuário]().
+
+### 19.2 Ator Principal
+[Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio)
+
+### 19.3 Pré-condições
+- Possuir o aplicativo do iFood instalado
+- Conexão estável com a internet
+
+### 19.4 Pós-condições
+- Dados pessoais são visualizados e alterados.
+
+### 19.5 Fluxo de Eventos
+#### 19.5.1 Fluxo Principal
+<ol>
+   <li> Usuário acessa o aplicativo do iFood.</li>
+   <li> Usuário acessa aba de “Perfil”.</li>
+   <li> Usuário visualiza suas informações.</li>
+</ol>
+
+#### 19.5.2 Fluxo Alternativo FA01: Editar dados pessoais
+<ol>
+   <li> Usuário acessa as configurações.</li>
+   <li> Usuário edita dados pessoais.</li>
+   <li> Sistema altera dados pessoais do usuário.</li>
+</ol>
+
+#### 19.5.3 Fluxo Alternativo FA02: Editar dados pessoais
+<ol>
+   <li> Usuário visualiza o histórico da avaliações feitas por ele.</li>
+</ol>
+
+#### 19.5.4 Fluxo de Exceção [FE01] - Dados inseridos de forma incorreta
+<ol>
+   <li> O sistema mostra mensagem de dados incorretos.</li>
+   <li> Os campos são limpos.</li>
+   <li> Volta para o passo 1 do fluxo principal.</li>
+</ol>
+<br />
+
+## 20 UC20 - Visualizar Perfil de Restaurante
+[Voltar ao índice](#Índice)
+
+### 20.1 Descrição
+Visualização do cardápio do restaurante escolhido.
+
+### 20.2 Ator Principal
+Usuários/Visitantes
+
+### 20.3 Pré-condições
+- Restaurantes nas proximidades terem sido listados
+
+### 20.4 Pós-condições
+-  Perfil de restaurante ser acessado.
+-  Cardápio ser apresentado na tela.
+
+### 20.5 Fluxo de Eventos
+#### 20.5.1 Fluxo principal
+<ol>
+<li> O usuário/visitante abre o aplicativo.</li>
+<li> O Usuário/visitante visualiza lista de restaurantes.</li>
+<li> O Usuário/visitante seleciona um restaurante.</li>
+<li> Perfil de restaurante é  acessado.</li>
+<li> Lista dos pratos é mostrada na tela.</li>
+</ol>
+
+#### 20.5.2 Fluxo Alternativo FA01: Visualizar avaliações
+<ol>
+<li> Usuário/visitante seleciona aba de avaliações do restaurante.</li>
+</ol>
+
+#### 20.5.3 Fluxo Alternativo FA02: Visualizar Informações
+<ol>
+<li> Usuário/visitante seleciona aba de informações do restaurante.</li>
+</ol>
+
+#### 20.5.4 Fluxo de Exceção FE01: Erro na apresentação do Perfil de Restaurantes
+<ol>
+<li> O aplicativo retorna uma mensagem de erro.</li>
+<li> Usuário/visitante retorna para a lista de restaurantes.</li>
+<li> Voltar para passo [FP03].</li>
+</ol>
+<br />
+
+## 21 UC21 - Listar restaurantes nas proximidades
+[Voltar ao índice](#Índice)
+
+### 21.1 Descrição
+O aplicativo deve localizar os restaurantes cadastrados próximos ao usuário/visitante  e listá los na tela principal.
+
+### 21.2 Ator Principal
+Usuários/Visitantes
+
+### 21.3 Pré-condições
+- Ter acesso ao sistema de GPS do aparelho.
+- Está numa região onde o Ifood já possui restaurantes cadastrados
+
+### 21.4 Pós-condições
+-  Ser mostrado a lista de todos os restaurante nas proximidades
+
+### 21.5 Fluxo de Eventos
+#### 21.5.1 Fluxo principal
+<ol>
+<li> O usuário/visitante abre o aplicativo.</li>
+<li> O usuário/visitante escolhe informar localização via GPS do seu aparelho.</li>
+<li> São listados os restaurantes em duas listas, disponíveis e não disponíveis.</li>
+</ol>
+
+#### 21.5.2 Fluxo Alternativo FA01:
+<ol>
+<li> O usuário/visitante escolhe informar localização inserindo manualmente o endereço.</li>
+<li> São listados os restaurantes em duas listas, disponíveis e não disponíveis.</li>
+</ol>
+
+#### 21.5.3 Fluxo Alternativo FA02:
+<ol>
+<li> O usuário/visitante escolhe informar localização pelo histórico de endereços.</li>
+<li> O usuário faz login.</li>
+<li> O usuário escolhe um endereço já cadastrado em seu perfil.</li>
+<li> São listados os restaurantes em duas listas, disponíveis e não disponíveis.</li>
+</ol>
+
+#### 21.5.4 Fluxo Alternativo FA03:
+<ol>
+<li> O usuário/visitante escolhe informar localização pelo histórico de endereços.</li>
+<li> O visitante faz cadastro.</li>
+<li> Voltar para [FP02] ou [FA02]</li>
+</ol>
+
+#### 21.5.5Fluxo de Exceção FE01:** Restaurantes não são encontrados
+<ol>
+<li> O aplicativo retorna uma mensagem que não encontro nenhum restaurante.</li>
+<li> Voltar para passo [FP02].</li>
+</ol>
+
+<br />
+
+## 22 UC22 - Acessar Termos de Uso do ifood
+[Voltar ao índice](#Índice)
+
+### 22.1 Descrição
+O aplicativo deve disponibilizar as informações de termos e condições do aplicativo.
+
+### 22.2 Ator Principal
+Usuários/Visitantes
+
+### 22.3 Pré-condições
+- Acesso à internet
+
+### 22.4 Pós-condições
+-  Termos e condições mostrado na tela
+
+### 22.5 Fluxo de Eventos
+#### 22.5.1 Fluxo principal
+<ol>
+<li> O usuário/visitante abre o aplicativo.</li>
+<li> O Usuário/visitante acessa as configurações.</li>
+<li> O Usuário/visitante seleciona a opção "termos de uso"[FA01].</li>
+<li> Termos e condições são exibidas na tela.</li>
+</ol>
+
+#### 22.5.2 Fluxo Alternativo FA01: Acessar outras opções.
+<ol>
+<li> Usuário/visitante seleciona seleciona outra opção nas configurações.</li>
+</ol>
+
+#### 22.5.3 Fluxo de Exceção FE01: Acesso aos termos de uso sem internet.
+<ol>
+<li> O aplicativo retorna uma mensagem de erro.</li>
+<li> Usuário/visitante retorna para as configurações.</li>
+</ol>
+<br />
+
+## 23 UC23 - Acessar Informações de contato do iFood
+[Voltar ao índice](#Índice)
+
+### 23.1 Descrição
+O aplicativo deve disponibilizar acesso para contato com o ifood.
+
+### 23.2 Ator Principal
+Usuários/Visitantes
+
+### 23.3 Pré-condições
+- Acesso à internet
+- e-mail válido
+- Número de telefone
+
+### 23.4 Pós-condições
+-  Solicitação enviada com sucesso 
+
+### 23.5 Fluxo de Eventos
+#### 23.5.1 Fluxo principal
+<ol>
+<li> O usuário/visitante abre o aplicativo.</li>
+<li> O Usuário/visitante acessa as configurações.</li>
+<li> O Usuário/visitante seleciona a opção "Fale conosco"[FA01].</li>
+<li> O Usuário/visitante seleciona se o assunto é sobre o cliente ou restaurante.</li>
+<li> O Usuário/visitante seleciona para enviar uma nova solicitação[FA02].</li>
+<li> O Usuário/visitante insere seus dados junto com sua solicitação para o ifood.</li>
+</ol>
+
+#### 23.5.2 Fluxo Alternativo FA01: Acessar outras opções.
+<ol>
+<li> Usuário/visitante seleciona seleciona outra opção nas configurações.</li>
+</ol>
+
+#### 23.5.3 Fluxo Alternativo FA02: Acessar dúvidas com respostas pré definidas.
+<ol>
+<li> Usuário/visitante seleciona seleciona dúvidas mais comuns com respostas já definidas.</li>
+</ol>
+
+#### 23.5.3 Fluxo de Exceção FE01: Acesso aos termos de uso sem internet.
+<ol>
+<li> O aplicativo retorna uma mensagem de erro.</li>
+<li> Usuário/visitante retorna para as configurações.</li>
+</ol>
+<br />
+
+
+## 24 UC24 - Visualizar lista de restaurantes
+[Voltar ao índice](#Índice)
+
+### 24.1 Descrição
+O aplicativo deve disponibilizar uma lista de restaurantes disponíveis, informando se esse está aberto e também mostrar os restaurantes mais próximos a localização inserida pelo usuário.
+
+### 24.2 Ator Principal
+Usuários/Visitantes
+
+### 24.3 Pré-condições
+- Acesso à internet
+
+### 24.4 Pós-condições
+-  Lista de restaurantes é visualizada com sucesso 
+
+### 24.5 Fluxo de Eventos
+#### 24.5.1 Fluxo principal
+<ol>
+<li> O usuário/visitante abre o aplicativo.</li>
+<li> O Usuário/visitante define a sua localização[FA01].</li>
+<li> Lista de restaurantes é visualizada, com diferenciação de restaurantes abertos e fechados.</li>
+</ol>
+
+#### 24.5.2 Fluxo Alternativo FA01: Acessar outras opções.
+<ol>
+<li> Usuário/visitante visualiza restaurantes próximos a sua localização atual.</li>
+</ol>
+
+#### 24.5.3 Fluxo de Exceção FE01: Acesso aos termos de uso sem internet.
+<ol>
+<li> O aplicativo retorna uma mensagem de erro.</li>
+<li> Usuário/visitante se mantém no menu inicial do aplicativo.</li>
+</ol>
+<br />
