@@ -4,6 +4,7 @@
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 05/06/2018 | 0.1 | Criação do documento  | Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Paulo Victor, Victor Gomide |
 | 05/06/2018 | 0.1 | Adicionando novos requisitos | Bruno Dantas |
+| 06/06/2018 | 0.1 | Adicionando requisitos não funcionais | Bruno Dantas |
 
 
 # Matrizes de Rastreabilidade
