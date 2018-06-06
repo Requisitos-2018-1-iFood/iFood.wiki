@@ -13,7 +13,7 @@
 |17/04/2018|   1.2    | Adição de novos cenários | Bruno Dantas |
 |17/04/2018|   1.3    | Adição de novos cenários | João Vitor |
 |17/04/2018|   1.4    | Correção de alguns cenários | Victor Gomide, Martha Dantas |
-|05/06/2018|   1.5    | Adiciona novos cenários     | João Vitor                   |
+|05/06/2018|   1.5    | Adiciona novos cenários     | João Vitor, Diego Resende        |
 
 
 #### Pré-Rastreabilidade
@@ -70,7 +70,19 @@
 
 <br/>
 
+###### Acessar Termos e Condições do iFood
 
+| Título    	| Acessar Termos e Condições do iFood |
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo | Visualizar os termos e condições disponibilizados pelo iFood |
+| Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário  <br/> Pré-condição 1 - Ter acesso a internet <br/> Pré-condição 2 - Ter o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) instalado no aparelho <br/> Pós condição 1 - Acesso as informações <br/>|
+| Atores | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) |
+| Recursos | 1 - Acesso à Internet |
+| Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) acessa as configurações do aplicativo <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) seleciona os termos de uso <br/> |
+| Restrição | ---- |
+| Exceção | ---- |
+
+<br/>
 
 ###### Adicionar um prato ao carrinho
 
@@ -202,6 +214,21 @@
 |  Exceção    | 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) sem número de telefone celular existente. |
 
 <br/>
+
+###### Entrar em Contato com o iFood
+
+| Título      | Entrar em Contato com o iFood |
+| ----------- | ----------------------------------------------------------------------------- |
+|  Objetivo   | Acessar as informações para o contato com o iFood |
+|  Contexto   | Local - Qualquer local. <br/> Tempo - A qualquer horário.  <br/> Pré condição 1 - Possuir endereço de e-mail. <br/> Pré condição 2 - Possuir número de telefone. |
+|  Atores     |  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio). e/ou [Visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante)|
+|  Recursos   | 1 - Acesso à internet.|
+|  Episódios  |  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [Visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) acessa as configurações. <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [Visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) seleciona a opção de "Fale conosco". <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [Visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) escolhe se precisa de ajuda para o cliente ou ao restaurante. <br/> O aplicativo mostra dúvidas e respostas já definidas. <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [Visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) seleciona a opção de enviar uma nova solicitação. <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [Visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) insere seus dados para enviar a nova solicitação ao aplicativo. <br/> |  
+|  Restrição  | 1 - Possuir dados pessoais exigidos pelo aplicativo |
+|  Exceção    | 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [Visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) não preenche os campos exigidos. |
+
+<br/>
+
 
 ###### Entrar Usando Email
 
@@ -413,24 +440,12 @@
 | Restrição | 1 - Conexão com a internet estável |
 | Exceção | 1 - Problema de conexão com a internet pelo [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) |
 
-###### Visualizar restaurantes abertos
-
-| Título    	| Visualizar restaurantes abertos |
-| -------- | ----------------------------------------------------------------------------- |
-| Objetivo | Visualizar lista de restaurantes abertos |
-| Contexto | Local - Qualquer local <br/> Tempo - Horário em que restaurantes estiverem abertos  <br/> Pré-condição 1 - Ter acesso a internet <br/> Pré-condição 2 - Ter o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) instalado no aparelho <br/>Pós condição 1 - lista de restaurantes é mostrada na tela <br/> |
-| Atores | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) |
-| Recursos | 1 - Acesso à Internet <br> 2- Possuir o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) [iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) no celular |
-| Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) visualiza lista de restaurantes<br/> lista de restaurantes abertos é mostrada na tela |
-| Restrição | 1 - Conexão com a internet estável |
-| Exceção | 1 - Problema de conexão com a internet pelo [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) |
-
 ###### Visualizar restaurantes próximos a localização
 
 | Título    	| Visualizar restaurantes próximos a localização |
 | -------- | ----------------------------------------------------------------------------- |
 | Objetivo | Visualizar lista de restaurantes próximos a localização|
-| Contexto | Local - Qualquer local <br/> Tempo - Horário em que restaurantes estiverem abertos  <br/> Pré-condição 1 - Ter acesso a internet <br/> Pré-condição 2 - Ter o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) instalado no aparelho <br/>Pós condição 1 - lista de restaurantes é mostrada na tela <br/> |
+| Contexto | Local - Qualquer local <br/> Tempo - qualquer horário  <br/> Pré-condição 1 - Ter acesso a internet <br/> Pré-condição 2 - Ter o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) instalado no aparelho <br/>Pós condição 1 - lista de restaurantes é mostrada na tela <br/> |
 | Atores | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) |
 | Recursos | 1 - Acesso à Internet <br> 2- Possuir o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) [iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) no celular |
 | Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) visualiza lista de restaurantes<br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) define  localização<br/>Lista de restaurantes próximos a localização é mostrada na tela |
