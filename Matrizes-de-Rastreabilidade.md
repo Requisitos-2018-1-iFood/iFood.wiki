@@ -6,6 +6,7 @@
 | 05/06/2018 | 0.1 | Adicionando novos requisitos | Bruno Dantas |
 | 06/06/2018 | 0.1 | Adicionando requisitos não funcionais | Bruno Dantas |
 | 06/06/2018 | 0.1 | Adicionando imagens das implementações | Martha Dantas |
+| 08/06/2018 | 0.2 | Correção de link para especificação suplementar e novas colunas de temas e features | João Vitor |
 
 
 # Matrizes de Rastreabilidade
