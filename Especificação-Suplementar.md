@@ -2,9 +2,10 @@
 
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
-|17/04/2018|   0.1    |  Abertura de documento |  Bruno Dantas  |
+|17/04/2018|   0.1    | Abertura de documento  |  Bruno Dantas  |
 |17/04/2018|   0.2    | Elaboração das especificações | Martha Dantas        |
-|28/05/2018|   1.0    | Adição da ata de reunião| Paulo Lopes |
+|28/05/2018|   0.3    | Adição da ata de reunião | Paulo Lopes |
+|09/06/2018|   1.0    | Atualizando Suportabilidade | Paulo Lopes |
 
 ---
 #### Pré-Rastreabilidade
@@ -91,7 +92,7 @@ O usuário deve possuir conhecimento prévios sobre como utilizar Smartphone.
 * A Atualização de status deve ter tempo máximo de 1 segundo.
 
 ## 6. <a name="6">Suportabilidade</a>
-O [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) deve funcionar nos seguintes sistemas operacionais:
+O [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) deve funcionar nos seguintes sistemas operacionais e seus respectivos módulos, como por exemplo a localização, essencial para identificar a localização do usuário mais facilmente:
 * Android.
 * IOS 9.0 ou superior.
 * Windows phone 8.
