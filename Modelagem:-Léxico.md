@@ -21,9 +21,9 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos util
 ---
 
 ### Sumário
-[Adicional](#1-Adicional)
+[Adicional](#adicional)
 
-## 1 Adicional 
+## Adicional 
 
 | NOME          | Adicional                                                               |
 |---------------|-------------------------------------------------------------------------|
