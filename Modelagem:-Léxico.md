@@ -24,33 +24,33 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos util
 ## Índice
 
 * [Adicional](#adicional)<br/>
-[* Aplicativo](#aplicativo)<br/>
-[* Avaliação](#avaliação)<br/>
-[* Busca](#busca)<br/>
-[* Cadastro](#cadastro)<br/>
-[* Cardápio](#cardápio)<br/>
-[* Carrinho](#carrinho)<br/>
-[* Categoria](#categoria)<br/>
-[* Configurações](#configurações)<br/>
-[* Descobrir](#descobrir)<br/>
-[* Endereço](#endereço)<br/>
-[* Entrega](#entrega)<br/>
-[* Entregador](#entregador)<br/>
-[* Estrela](#estrela)<br/>
-[* Favoritar Restaurante](#favoritar-restaurante)<br/>
-[* Formas de Pagamento](#formas-de-pagamento)<br/>
-[* Lista de Restaurante](#lista-de-restaurante)<br/>
-[* Pagamento](#pagamento)<br/>
-[* Pedido](#pedido)<br/>
-[* Perfil](#perfil)<br/>
-[* Prato](#prato)<br/>
-[* Restaurante](#restaurante)<br/>
-[* Usuário](#usuário)<br/>
-[* Visitante](#visitante)<br/>
+* [Aplicativo](#aplicativo)<br/>
+* [Avaliação](#avaliação)<br/>
+* [Busca](#busca)<br/>
+* [Cadastro](#cadastro)<br/>
+* [Cardápio](#cardápio)<br/>
+* [Carrinho](#carrinho)<br/>
+* [Categoria](#categoria)<br/>
+* [Configurações](#configurações)<br/>
+* [Descobrir](#descobrir)<br/>
+* [Endereço](#endereço)<br/>
+* [Entrega](#entrega)<br/>
+* [Entregador](#entregador)<br/>
+* [Estrela](#estrela)<br/>
+* [Favoritar Restaurante](#favoritar-restaurante)<br/>
+* [Formas de Pagamento](#formas-de-pagamento)<br/>
+* [Lista de Restaurante](#lista-de-restaurante)<br/>
+* [Pagamento](#pagamento)<br/>
+* [Pedido](#pedido)<br/>
+* [Perfil](#perfil)<br/>
+* [Prato](#prato)<br/>
+* [Restaurante](#restaurante)<br/>
+* [Usuário](#usuário)<br/>
+* [Visitante](#visitante)<br/>
 
 ---
 
-## * Adicional
+* ## Adicional
 [Voltar ao Índice](#Índice)
 
 | NOME          | Adicional                                                               |
