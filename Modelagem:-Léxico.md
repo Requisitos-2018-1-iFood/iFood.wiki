@@ -293,7 +293,9 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos util
 ## Voucher
 [Voltar ao Índice](#Índice)
 
-|NOME | VOUCHER |
-|-----|---------|
-|NOÇÃO | |
-| SINÔNIMO(S) | Desconto |
+|NOME           | VOUCHER |
+|---------------|---------|
+| NOÇÃO         | Código que permite ao [usuário](#usuário) pagar um valor menor ao [realizar pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pagamento). |
+| CLASSIFICAÇÃO | Objeto  |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) paga menos nos [pratos](#pratos) selecionados ao [realizar pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pagamento)<br/>2 - O [usuário](#usuário) fica isento do [pagamento](#pagamento) do frete. |
+| SINÔNIMO(S)   | Desconto |
