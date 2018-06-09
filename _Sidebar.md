@@ -41,5 +41,5 @@
 
 ---
 
-### Módulo VI - Pós-Rastreabilidade - Gerência II
+### [Módulo VI - Pós-Rastreabilidade - Gerência II](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/M%C3%B3dulo-VI---P%C3%B3s-Rastreabilidade---Ger%C3%AAncia-II)
 * [Matrizes de Rastreabilidade](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Matrizes-de-Rastreabilidade)
