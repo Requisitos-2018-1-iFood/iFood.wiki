@@ -42,9 +42,9 @@ satisfação das metas-flexíveis."
 
 * Versão 0.1 [Sistema Básico](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/NFR%20Framework/nfr_framework_v1.png)
 
+* Versão 0.2 [Sistema Básico](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/NFR%20Framework/nfr_padrao.jpg)
 
-
-[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/NFR%20Framework/nfr_padrao.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/NFR%20Framework/nfr_padrao.jpg)
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/NFR%20Framework/NFR_geral.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/NFR%20Framework/NFR_geral.jpg)
 
 
 ---
