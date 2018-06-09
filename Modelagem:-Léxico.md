@@ -227,7 +227,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos util
 |---------------|------------------------------------------------------|
 | NOÇÃO         | Retribuição de um serviço prestado ao [Usuário](#usuário) pelo [aplicativo](#aplicativo). |
 | CLASSIFICAÇÃO | Objeto                                            |
-| IMPACTO(S)    | 1- O usuário pode optar fazer o [pagamento](#pagamento) pelo [aplicativo](#aplicativo) ou pelo [entregador](#entregador).<br />2 - O [Usuário](#usuário) após escolher a [forma de pagamento](#formas-de-pagamento) aguarda a [entrega](#entrega) do [pedido](#pedido).<br />3 - O [Usuário](#usuário) que opte a [forma de pagamento](#formas-de-pagamento) pelo [aplicativo](#aplicativo), apenas aguarda a [entrega](#entrega) realizada pelo [entregador](#entregador).<br />4 - O [Usuário](#usuário) que opte a [forma de pagamento](#formas-de-pagamento) no dinheiro em espécie, aguarda a [entrega](#entrega) para que assim o pagamento seja efetivado direto com o [entregador](#entregador). |
+| IMPACTO(S)    | 1- O usuário pode optar fazer o [pagamento](#pagamento) pelo [aplicativo](#aplicativo) ou pelo [entregador](#entregador).<br />2 - O [Usuário](#usuário) após escolher a [forma de pagamento](#formas-de-pagamento) aguarda a [entrega](#entrega) do [pedido](#pedido).<br />3 - O [Usuário](#usuário) que opte a [forma de pagamento](#formas-de-pagamento) pelo [aplicativo](#aplicativo), apenas aguarda a [entrega](#entrega) realizada pelo [entregador](#entregador).<br />4 - O [Usuário](#usuário) que opte a [forma de pagamento](#formas-de-pagamento) no dinheiro em espécie, aguarda a [entrega](#entrega) para que assim o pagamento seja efetivado direto com o [entregador](#entregador). <br/>5 - [Usuário[(#usuario) insere o [voucher](#voucher) para obter vantagens ao [realizar pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pagamento). |
 | SINÔNIMO(S)  | [Realizar pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pagamento). |  
 
 ## Pedido
@@ -297,5 +297,5 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos util
 |---------------|---------|
 | NOÇÃO         | Código que permite ao [usuário](#usuário) pagar um valor menor ao [realizar pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pagamento). |
 | CLASSIFICAÇÃO | Objeto  |
-| IMPACTO(S)    | 1 - [Usuário](#usuário) paga menos nos [pratos](#pratos) selecionados ao [realizar pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pagamento)<br/>2 - O [usuário](#usuário) fica isento do [pagamento](#pagamento) do frete. |
+| IMPACTO(S)    | 1 - [Usuário](#usuário) paga menos nos [pratos](#pratos) selecionados ao [realizar pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pagamento). <br/>2 - O [usuário](#usuário) fica isento do [pagamento](#pagamento) do frete. |
 | SINÔNIMO(S)   | Desconto |
