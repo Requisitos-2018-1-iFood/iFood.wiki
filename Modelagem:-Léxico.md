@@ -23,7 +23,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos util
 
 ## Índice
 
-[* Adicional](#adicional)<br/>
+* [Adicional](#adicional)<br/>
 [* Aplicativo](#aplicativo)<br/>
 [* Avaliação](#avaliação)<br/>
 [* Busca](#busca)<br/>
