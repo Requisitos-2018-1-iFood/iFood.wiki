@@ -88,6 +88,7 @@ O usuário deve possuir conhecimento prévios sobre como utilizar Smartphone.
 
 ## 5. <a name="5">Desempenho</a>
 * O tempo de resposta  do [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) deve ser mínimo possível.
+* O [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) deve ser otimizado para gastar o mínimo de dados móveis possível.
 * O [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) deve suportar múltiplos acessos simultâneos.
 * A Atualização de status deve ter tempo máximo de 1 segundo.
 
