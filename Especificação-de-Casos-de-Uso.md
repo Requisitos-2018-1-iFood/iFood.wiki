@@ -38,7 +38,7 @@
   [UC21 - Listar Restaurantes nas Proximidades](#21-uc21---listar-restaurantes-nas-proximidades)<br />
   [UC22 - Acessar Termos de Uso do iFood](#22-uc22---acessar-termos-de-uso-do-ifood)<br />
   [UC23 - Acessar Informações de contato do iFood](#23-uc23---acessar-informa%C3%A7%C3%B5es-de-contato-do-ifood)<br />
-  [UC24 - Visualizar lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#24-uc24---visualizar-lista-de-restaurantes)
+  [UC24 - Visualizar lista de restaurantes](#24-uc24---visualizar-lista-de-restaurantes)
 <br />
 
 ## 1. UC01 - Cadastrar-se no iFood
