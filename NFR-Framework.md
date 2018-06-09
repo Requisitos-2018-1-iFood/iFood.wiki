@@ -7,6 +7,7 @@
 |28/05/2018|   1.1   | Adição da ata de reunião | Paulo Lopes |
 |29/05/2018|   2.0   | Adição da Confiabilidade dos Restaurantes |Bruno Dantas, João Vitor |
 |30/05/2018|   2.1   | Adição do Aumento de Lucro do Ifood |Bruno Dantas, João Vitor |
+|09/06/2018|   2.2   | Atualização do sistema básico | Bruno Dantas, João Vitor |
 
 ## NFR Framework
 
@@ -39,7 +40,12 @@ satisfação das metas-flexíveis."
 
 ### Sistema Básico
 
-[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/NFR%20Framework/nfr_framework_v1.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/NFR%20Framework/nfr_framework_v1.png)
+* Versão 0.1 [Sistema Básico](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/NFR%20Framework/nfr_framework_v1.png)
+
+
+
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/NFR%20Framework/nfr_padrao.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/NFR%20Framework/nfr_padrao.jpg)
+
 
 ---
 
