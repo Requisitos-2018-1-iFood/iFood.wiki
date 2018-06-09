@@ -8,19 +8,24 @@
 | 27/05/2018 | 1.0 | modificando prioridade e relacionando com Moscow | Martha Dantas e Victor Gomide |
 | 27/05/2018 | 1.1 | Adicionando ata de reunião | Paulo Lopes |
 | 09/06/2018 | 1.2 | Adicionando Id's dos épicos | Diego Resende |
+| 09/06/2018 | 1.3 | Reestruturando em temas e épicos | Victor Gomide | 
 
 ## Índice
 
-* [EP. 01 - Lista de Restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-Produto/_edit#ep-01---lista-de-restaurante)
-* [EP. 02 - Pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-Produto/_edit#ep-02---pedido)
-* [EP. 03 - Configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-Produto/_edit#ep-03---configura%C3%A7%C3%B5es)
-* [EP. 04 - Cadastro](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-Produto/_edit#ep-04---cadastro)
-* [EP. 05 - Pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-Produto/_edit#ep-05---pagamento)
-* [EP. 06 - Perfil do Restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-Produto/_edit#ep-06---perfil-do-restaurante)
-* [EP. 07 - Novas Funcionalidades](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-Produto/_edit#ep-07---novas-funcionalidades)
-
-
-*[Features](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#features)
+* [EP. 01 - Favoritos]()
+* [EP. 02 - Lista de Restaurantes]()
+* [EP. 03 - Sugestões]()
+* [EP. 04 - Carrinho]()
+* [EP. 05 - Pagamento]()
+* [EP. 06 - Formas de Pagamento]()
+* [EP. 07 - Perfil do Usuário]()]
+* [EP. 08 - Configurações]()
+* [EP. 09 - Manter Usuário]()
+* [EP. 10 - Legal]()
+* [EP. 11 - Status]()
+* [EP. 12 - Cardápio]()
+* [EP. 13 - Perfil do Restaurante]()
+* [EP. 14 - Chat]()
 
 ---
 #### Pré-Rastreabilidade
@@ -28,7 +33,6 @@
 * [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reuni%C3%A3o:-Backlog-do-Produto)
 
 ---
-
 Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Dantas, Victor Gomide, Paulo Lopes
 
 ## Épicos e User Stories
@@ -169,23 +173,14 @@ Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Da
 | FT16 | Rastreabilidade | US41   |      
 
 ---
-## Features
+## Temas
 
 |  ID  | Descrição | User stories relacionadas |
 | ---- | --------- | ------------------------- |
-| FT01 | [lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#lista-de-restaurante) | US01, US02, US03   |
-| FT02 | Realizar um [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) | US04, US05, US06, US07 |
-| FT03 | Configurar [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) | US08, US09, US10, US11, US12, US13, US14, US15 |  
-| FT04 | Manter [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) | US16, US17 |    
-| FT05 | [Formas de pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#formas-de-pagamento)  | US20, US21, US22, US23, US24, US25, US30 |  
-| FT06 | Promoções | US26 |  
-| FT07 | [endereços](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#endere%C3%A7o) | US28 |  
-| FT08 | Dados Pessoais | US27 |
-| FT09 | Status | US29, US31 |
-| FT10 | [Cardápio](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#card%C3%A1pio) | US32, US34   |  
-| FT11 | Perfil de restaurante | US35, US36, US37 |  
-| FT12 |  [busca](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#busca) | US33   |  
-| FT13 | Favoritar | US37 |
-| FT14 | Chat | US39 |  
-| FT15 | Cancelar [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) | US40 |  
-| FT16 | Rastreabilidade | US41   |      
+| TEMA01 | Lista de Restaurantes | US01 a US05 |
+| TEMA02 | Pedido | US06 a US09 |
+| TEMA03 | Configurações | US10 a US17 |  
+| TEMA04 | Cadastro | US18 a US21 |    
+| TEMA05 | Pagamento | US22 a US33 |  
+| TEMA06 | Perfil do Restaurante | US34 a US40 |  
+| TEMA07 | Novas Funcionalidades | US41 a US43 |  
