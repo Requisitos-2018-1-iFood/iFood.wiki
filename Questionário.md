@@ -6,12 +6,17 @@
 |03/04/2018|   0.2    | Adicionadas imagens das perguntas e resultados | Victor Gomide, Diego Resende |
 |04/04/2018|   0.2    | Adicionadas redirecionamento de imagens | João Vitor |
 |10/04/2018|   1.0    | Adicionando ata de Reunião | Bruno Dantas |
+|10/04/2018|   1.1    | Adicionando questionário modificado com os feedbacks | Diego Resende |
 
 #### Pré-Rastreabilidade
 
 * [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Atas%20de%20reunioes/Ata%20de%20Reuni%C3%A3o%20-%20Question%C3%A1rio.pdf)
 
 ---
+
+#### Versão atualizada do questionário
+
+* [Versão 2.0](#versão-20)
 
 ## Questionário
 
@@ -75,3 +80,8 @@ _1,9% (Problemas com troco / máquina de cartão)_
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico3.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/grafico3.png)
 
 > _(Discordo Totalmente) 1 ... 5 (Concordo Totalmente)_
+
+### Versão 2.0
+
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/Novo_questionario1.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/Novo_questionario1.png)
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/Novo_questionario2.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Questionario/Novo_questionario2.png)
