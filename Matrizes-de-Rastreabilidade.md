@@ -3,10 +3,10 @@
 | Data       | Versão | Descrição            | Autor             |
 |:----------:|:------:|:--------------------:|:-----------------:|
 | 05/06/2018 | 0.1 | Criação do documento  | Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Paulo Victor, Victor Gomide |
-| 05/06/2018 | 0.1 | Adicionando novos requisitos | Bruno Dantas |
-| 06/06/2018 | 0.1 | Adicionando requisitos não funcionais | Bruno Dantas |
-| 06/06/2018 | 0.1 | Adicionando imagens das implementações | Martha Dantas |
-| 08/06/2018 | 0.2 | Correção de link para especificação suplementar e novas colunas de temas e features | João Vitor, Paulo Lopes |
+| 05/06/2018 | 0.2 | Adicionando novos requisitos | Bruno Dantas |
+| 06/06/2018 | 0.3 | Adicionando requisitos não funcionais | Bruno Dantas |
+| 06/06/2018 | 0.4 | Adicionando imagens das implementações | Martha Dantas |
+| 08/06/2018 | 1.0 | Correção de link para especificação suplementar e novas colunas de temas e features | João Vitor, Paulo Lopes |
 
 
 # Matrizes de Rastreabilidade
@@ -53,14 +53,14 @@
 
 |Id      |   Requisito       | Documento Fonte | Técnica de elicitação |    Contexto     |
 |--------| ----------------- | ------------------------ | ---------------------------- | ------------------ |
-| [US01](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-01---lista-de-restaurante) | O sistema deve permitir o usuário adicionar um restaurante aos favoritos . | --- | Observação participativa | Adição de restaurante aos favoritos. |
-| [US02](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-01---lista-de-restaurante) | O sistema deve permitir o usuário visualizar a lista de restaurantes . | --- | Observação participativa | Visualização de lista de restaurantes. |
-| [US03](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-01---lista-de-restaurante) | O sistema deve permitir o usuário sugerir um restaurante ao iFood  . | --- | Observação participativa | Sugestão de novo restaurante ao iFood. |
-| [US04](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-01---lista-de-restaurante) | O sistema deve permitir o usuário visualizar restaurantes próximos a sua localização . | --- | Observação participativa e instrospecção | Visualizar restaurantes próximos a localização atual. |
-| [US05](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-01---lista-de-restaurante) | O sistema deve permitir o usuário saber quais restaurantes estão abertos . | --- | Observação participativa e instrospecção | Visualizar restaurantes abertos no período de utilização do aplicativo. |
-| [US06](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-02---pedido) | O sistema deve permitir ao usuário/visitante escolher um prato | Cardápio* | Observação participativa | Perfil do restaurante |
-| [US07](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-02---pedido) | O sistema deve ser capaz de intermediar compras entre os usuários e os restaurantes | Página “Sobre o iFood”* | Introspecção | Pedido |  
-| [US08](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-02---pedido) | O sistema deve permitir a busca por restaurantes e pratos | Campo de busca* | Observação participativa | Busca |
+| [US01](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-01---lista-de-restaurante) | O sistema deve permitir o usuário adicionar um restaurante aos favoritos . | --- | [Rich Picture](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/RichPicture) | Adição de restaurante aos favoritos. |
+| [US02](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-01---lista-de-restaurante) | O sistema deve permitir o usuário visualizar a lista de restaurantes . | --- | [Rich Picture](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/RichPicture) | Visualização de lista de restaurantes. |
+| [US03](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-01---lista-de-restaurante) | O sistema deve permitir o usuário sugerir um restaurante ao iFood  . | --- | [BrainStorming](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Brainstorming) | Sugestão de novo restaurante ao iFood. |
+| [US04](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-01---lista-de-restaurante) | O sistema deve permitir o usuário visualizar restaurantes próximos a sua localização . | --- | [BrainStorming](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Brainstorming) | Visualizar restaurantes próximos a localização atual. |
+| [US05](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-01---lista-de-restaurante) | O sistema deve permitir o usuário saber quais restaurantes estão abertos . | --- | [BrainStorming](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Brainstorming) | Visualizar restaurantes abertos no período de utilização do aplicativo. |
+| [US06](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-02---pedido) | O sistema deve permitir ao usuário/visitante escolher um prato | Cardápio* | [Rich Picture](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/RichPicture) | Perfil do restaurante |
+| [US07](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-02---pedido) | O sistema deve ser capaz de intermediar compras entre os usuários e os restaurantes | Página “Sobre o iFood”* | [Rich Picture](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/RichPicture) | Pedido |  
+| [US08](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-02---pedido) | O sistema deve permitir a busca por restaurantes e pratos | Campo de busca* | [Rich Picture](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/RichPicture) | Busca |
 | [US09](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-02---pedido) | Ao realizar o pedido o sistema deve permitir ao usuário incluir adicionais ao seu pedido | Página de adicionais* | Observação participativa | Pedido |
 | [US10](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-03---configurações) | O usuário deve ser capaz de editar seus dados, endereços e suas avaliações | Página de alteração de dados* | Observação participativa | Perfil de usuário |
 | [US20](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-04---cadastro) | O usuário deve ser capaz de editar seus dados, endereços e suas avaliações | [Campos de editar a conta do usuário](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Matrizes%20de%20rastreabilidade/editar_dados.jpg) | Observação participativa | Edição de dados pessoais do Ifood. |
