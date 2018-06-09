@@ -22,30 +22,30 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos util
 
 ### Sumário
 
-[Adicional](#adicional)
-[Aplicativo](#aplicativo)
-[Avaliação](#avaliação)
-[Busca](#busca)
-[Cadastro](#cadastro)
-[Cardápio](#cardápio)
-[Carrinho](#carrinho)
-[Categoria](#categoria)
-[Configurações](#configurações)
-[Descobrir](#descobrir)
-[Endereço](#endereço)
-[Entrega](#entrega)
-[Entregador](#entregador)
-[Estrela](#estrela)
-[Favoritar Restaurante](#favoritar-restaurante)
-[Formas de Pagamento](#formas-de-pagamento)
-[Lista de Restaurante](#lista-de-restaurante)
-[Pagamento](#pagamento)
-[Pedido](#pedido)
-[Perfil](#perfil)
-[Prato](#prato)
-[Restaurante](#restaurante)
-[Usuário](#usuário)
-[Visitante](#visitante)
+[Adicional](#adicional)<br/>
+[Aplicativo](#aplicativo)<br/>
+[Avaliação](#avaliação)<br/>
+[Busca](#busca)<br/>
+[Cadastro](#cadastro)<br/>
+[Cardápio](#cardápio)<br/>
+[Carrinho](#carrinho)<br/>
+[Categoria](#categoria)<br/>
+[Configurações](#configurações)<br/>
+[Descobrir](#descobrir)<br/>
+[Endereço](#endereço)<br/>
+[Entrega](#entrega)<br/>
+[Entregador](#entregador)<br/>
+[Estrela](#estrela)<br/>
+[Favoritar Restaurante](#favoritar-restaurante)<br/>
+[Formas de Pagamento](#formas-de-pagamento)<br/>
+[Lista de Restaurante](#lista-de-restaurante)<br/>
+[Pagamento](#pagamento)<br/>
+[Pedido](#pedido)<br/>
+[Perfil](#perfil)<br/>
+[Prato](#prato)<br/>
+[Restaurante](#restaurante)<br/>
+[Usuário](#usuário)<br/>
+[Visitante](#visitante)<br/>
 
 ## Adicional 
 
