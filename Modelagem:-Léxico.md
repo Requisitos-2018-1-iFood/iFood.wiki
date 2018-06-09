@@ -47,6 +47,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos util
 * [Restaurante](#restaurante)<br/>
 * [Usuário](#usuário)<br/>
 * [Visitante](#visitante)<br/>
+* [Voucher](#voucher)<br/>
 
 ---
 
