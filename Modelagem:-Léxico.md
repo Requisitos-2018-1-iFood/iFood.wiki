@@ -6,8 +6,9 @@
 |07/04/2018|   0.2    |  Adicionando os léxicos |  Bruno Dantas, Diego Resende, João Vitor e Victor Gomide  |
 |09/04/2018|   0.3    |  Acrescentando mais léxicos |  Bruno Dantas, João Vitor   |
 |10/04/2018|   0.4    |  Melhorando os léxicos, principalmente os impactos |  Bruno Dantas, João Vitor, Paulo Victor, Victor Gomide  |
-|10/04/2018|  1.0      | Adicionando atas de reuniões  | Bruno Dantas |
-|22/05/2018|  1.1      | Refatoração do documento  | Diego Resende |
+|10/04/2018|   0.5    | Adicionando atas de reuniões  | Bruno Dantas |
+|22/05/2018|   0.6    | Refatoração do documento  | Diego Resende |
+|09/06/2018|   0.7    | Adicionando Sumário  | Paulo Lopes |
   
 #### Pré-Rastreabilidade
 
@@ -47,7 +48,10 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos util
 [23- Usuário](#usuário)<br/>
 [24- Visitante](#visitante)<br/>
 
-## Adicional 
+---
+
+## Adicional
+[Voltar ao Índice](#índice)
 
 | NOME          | Adicional                                                               |
 |---------------|-------------------------------------------------------------------------|
