@@ -8,8 +8,8 @@
 |10/04/2018|   0.4    |  Melhorando os léxicos, principalmente os impactos |  Bruno Dantas, João Vitor, Paulo Victor, Victor Gomide  |
 |10/04/2018|   0.5    | Adicionando atas de reuniões  | Bruno Dantas |
 |22/05/2018|   0.6    | Refatoração do documento  | Diego Resende |
-|09/06/2018|   0.7    | Adicionando Sumário  | Paulo Lopes |
-  
+|09/06/2018|   1.0    | Adicionando índice e novos léxicos | Paulo Lopes |
+
 #### Pré-Rastreabilidade
 
 * [Ata de Reunião](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Atas%20de%20reunioes/Ata%20de%20Reuni%C3%A3o%20-%20Cen%C3%A1rio%20e%20L%C3%A9xico.pdf)
