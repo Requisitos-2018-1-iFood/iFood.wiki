@@ -9,6 +9,7 @@
 |10/04/2018|   1.0    | Adicionando links para o léxico | Martha Dantas      | 
 |27/05/2018|   1.1    | Adicionando novos requisitos | Martha Dantas, Victor Gomide | 
 |27/05/2018|   1.2    | Adicionando ata de reunião | Paulo Lopes | 
+|09/06/2018|   1.3    | Adicionando novos requisitos não funcionais | Martha Dantas | 
 
 ---
 #### Pré-Rastreabilidade
@@ -61,15 +62,15 @@
 | RF38 | O sistema deve mostrar ao [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) os histórico das [avaliações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#avalia%C3%A7%C3%A3o) realizadas pelo mesmo. |  | Should Have | --- |
 | RF39 | O sistema deve permitir ao [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) cadastrado logar e deslogar do [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo). |  | Could Have | --- |
 | RF40 | O sistema deve possuir informações para contato com a empresa IFOOD. | | Could Have | --- |
-| RF41 | O sistema deve permitir ao usuário/visitante escolher um prato. | | Must Have | --- |
-| RF42 | O sistema deve prover ao usuário o acesso à sua Política de Privacidade e aos Termos e Condições, de modo que o usuário esteja ciente das relações legais a qual está inserido. | | Must Have | --- |
-| RF43 | O sistema deve permitir ao usuário o login. | | Must Have | --- |
-| RF44 | O sistema deve permitir ao usuário a exclusão de sua conta. | | Should Have | --- |
-| RF45 | O sistema deve permitir a inclusão de descontos no pagamento. | | Should Have | --- |
-| RF46 | O sistema deve permitir que o usuário informe seu CPF/CNPJ para a inclusão na nota fiscal. | | Could Have | --- |
-| RF47 | O sistema deve permitir que o usuário se comunique por mensagens com o restaurante. | | Should Have | --- |
-| RF48 | O sistema deve permitir o rastreamento em tempo real do pedido. | | Could Have | --- |
-| RF49 | O sistema deve permitir que o usuário cancele um pedido. | Deve ocorrer antes que o pedido comece a ser preparado. | Should Have | --- |
+| RF41 | O sistema deve permitir ao [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio)/[visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) escolher um [prato](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato). | | Must Have | --- |
+| RF42 | O sistema deve prover ao [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) o acesso à sua Política de Privacidade e aos Termos e Condições, de modo que o [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) esteja ciente das relações legais a qual está inserido. | | Must Have | --- |
+| RF43 | O sistema deve permitir ao [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) o login. | | Must Have | --- |
+| RF44 | O sistema deve permitir ao [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) a exclusão de sua conta. | | Should Have | --- |
+| RF45 | O sistema deve permitir a inclusão de descontos no [pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pagamento). | | Should Have | --- |
+| RF46 | O sistema deve permitir que o [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) informe seu CPF/CNPJ para a inclusão na nota fiscal. | | Could Have | --- |
+| RF47 | O sistema deve permitir que o [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) se comunique por mensagens com o [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante). | | Should Have | --- |
+| RF48 | O sistema deve permitir o rastreamento em tempo real do [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido). | | Could Have | --- |
+| RF49 | O sistema deve permitir que o [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) cancele um [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido). | Deve ocorrer antes que o [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) comece a ser preparado. | Should Have | --- |
 
 
 ## Requisitos não Funcionais:
@@ -78,8 +79,16 @@
 |:---------------------------------:|:----------:|:-------------------:|:--------------------------:|
 | RNF1 | O sistema deve estar disponível para todas as principais plataformas (Android, IOS e Windows Phone) | Ótimo para atrair mais [usuários](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) | Should Have |
 | RNF2 | O sistema deve se conectar com o sistema de localização do aparelho do [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) | Facilitar o processo do [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) | Must Have |
-| RNF3 | O sistema deve otimizar a utilização de dados móveis | A maioria dos [usuários](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) faz o [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) em casa, possuindo geralmente acesso à conexão Wi-Fi | Would Have |
+| RNF3 | O sistema deve otimizar a utilização de dados móveis | Apesar de maioria dos [usuários](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) realizarem o [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) em casa, possuindo geralmente acesso à conexão Wi-Fi, é importante também que o usuário possa ter uma boa experiência do [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo), usando dados móveis | Would Have |
 | RNF4 | O sistema deve se mostrar disponível 24 horas por dia, 7 dias na semana | Sempre atender ao [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) para manter a fidelidade | Must Have |
 | RNF5 | O sistema deve ser responsável pela segurança e privacidade dos dados bancários dos [usuários](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) | É fundamental manter o [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) confiando no uso do [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) | Must Have |
 | RNF6 | O sistema deve efetuar a transação corretamente no caso do [pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pagamento) pelo [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) | É fundamental manter os [restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) parceiros confiando no [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo), para aumentar a nossa rede | Must Have |
 | RNF7 | O sistema deve informar o [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) sobre eventuais falhas na conexão | Evitar estresse do [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) utilizando a aplicação mantendo-o informado | Must Have |
+| RNF8 | O sistema deve permitir ao [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) realizar pedido em qualquer lugar | A praticidade deve ser um dos objetivos do sistema | Must Have |
+| RNF9 | O sistema deve permitir ao [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) escolher o meio de utilização do sistema, pelo [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) ou via web | A flexibilidade na ultilização do sistema aumenta a adesão do mesmo | Should Have |
+| RNF10 | Computador com sistema operacional Windows e acesso à internet | O [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) que deseja utilizar o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) deve possuir um computador com acesso à internet e sistema operacional Windows para se conectar a aplicação | Must Have |
+| RNF11 | Sistema próprio de entregas e CNPJ regularizado | O [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) que deseja utilizar o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) deve ter meios próprio de entregar os pedidos realizados via aplicativo e CNPJ regularizado | Must Have |
+| RNF12 | Variedade de [restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) | É importante para os clientes ter variedade de escolha, no  [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) | Should Have |
+| RNF13 | Transparência no andamento do [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) | É importante para cliente saber o status do seu [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) | Should Have |
+
+
