@@ -7,6 +7,18 @@
 | 25/04/2018 | 0.2.1 | adicionando e modificando user stories| Martha Dantas |
 | 27/05/2018 | 1.0 | modificando prioridade e relacionando com Moscow | Martha Dantas e Victor Gomide |
 | 27/05/2018 | 1.1 | Adicionando ata de reunião | Paulo Lopes |
+| 09/06/2018 | 1.2 | Adicionando Id's dos épicos | Diego Resende |
+
+## Índice
+
+* [EP. 01 - Lista de Restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-Produto/_edit#ep-01---lista-de-restaurante)
+* [EP. 02 - Pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-Produto/_edit#ep-02---pedido)
+* [EP. 03 - Configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-Produto/_edit#ep-03---configura%C3%A7%C3%B5es)
+* [EP. 04 - Cadastro](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-Produto/_edit#ep-04---cadastro)
+* [EP. 05 - Pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-Produto/_edit#ep-05---pagamento)
+* [EP. 06 - Perfil do Restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-Produto/_edit#ep-06---perfil-do-restaurante)
+* [EP. 07 - Novas Funcionalidades](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-Produto/_edit#ep-07---novas-funcionalidades)
+
 
 ---
 #### Pré-Rastreabilidade
@@ -18,6 +30,7 @@
 Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Dantas, Victor Gomide, Paulo Lopes
 
 ## Épicos e User Stories
+### EP. 01 - Lista de Restaurante
 #### Como um [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio), eu desejo ter uma [lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#lista-de-restaurante) para poder visualizá-los e realizar um [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) mais tarde.
 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
@@ -34,6 +47,7 @@ Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Da
 | FT01 | [lista de restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#lista-de-restaurante) | US01, US02, US03, US04, US05 |  
 
 ---
+### EP. 02 - Pedido
 #### Como um [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio), eu desejo realizar um [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) para receber uma refeição no local onde desejo.
 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
@@ -49,6 +63,7 @@ Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Da
 | FT02 | Realizar um [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido)| US04, US05, US06, US07 |  
 
 ---
+### EP. 03 - Configurações
 #### Como [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio), desejo configurar o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) para uma experiência personalizada.
 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
@@ -68,6 +83,7 @@ Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Da
 | FT03 | Configurar [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) | US08, US09, US10, US11, US12, US13, US14, US15 |  
 
 ---
+### EP. 04 - Cadastro
 #### Como um [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio), eu desejo manter um [cadastro](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#cadastro) no [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) para que eu possa fazer o uso das funcionalidades do [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) em sua totalidade
 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
@@ -83,6 +99,7 @@ Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Da
 | FT04 | Manter [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) | US16, US17 |
 
 ---
+### EP. 05 - Pagamento
 ####  Como [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio), desejo efetuar um  [pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pagamento) para que eu possa finalizar o meu [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido).
 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
@@ -111,6 +128,7 @@ Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Da
 | FT09 | Status | US29, US31 |  
 
 ---
+### EP. 06 - Perfil do Restaurante
  #### Como [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante), desejo visualizar o perfil de um  [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) para obter informações relevantes sobre o mesmo, bem como os [pratos](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato) que ele oferece.
 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
@@ -132,6 +150,7 @@ Product Owners: Bruno Dantas, Diego Resende, João Vitor, Lucas Gomes, Martha Da
 | FT13 | Favoritar | US37 |
 
 ---
+### EP. 07 - Novas funcionalidades
  #### Como [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante), desejo usufruir de novas funcionalidade, para melhorar a usabilidade do [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo).
 
 |ID | Tema | Eu, como | Desejo | Para | Notas | Prioridade | Status |
