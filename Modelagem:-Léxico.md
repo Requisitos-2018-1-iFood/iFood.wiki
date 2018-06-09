@@ -21,32 +21,31 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos util
 ---
 
 ### Sumário
-<ol>
-<li> [Adicional](#adicional) </li>
-<li> [Aplicativo](#aplicativo) </li>
-<li> [Avaliação](#avaliação) </li>
-<li> [Busca](#busca) </li>
-<li> [Cadastro](#cadastro) </li>
-<li> [Cardápio](#cardápio) </li>
-<li> [Carrinho](#carrinho) </li>
-<li> [Categoria](#categoria) </li>
-<li> [Configurações](#configurações) </li>
-<li> [Descobrir](#descobrir) </li>
-<li> [Endereço](#endereço) </li>
-<li> [Entrega](#entrega) </li>
-<li> [Entregador](#entregador) </li>
-<li> [Estrela](#estrela) </li>
-<li> [Favoritar Restaurante](#favoritar-restaurante) </li>
-<li> [Formas de Pagamento](#formas-de-pagamento) </li>
-<li> [Lista de Restaurante](#lista-de-restaurante) </li>
-<li> [Pagamento](#pagamento) </li>
-<li> [Pedido](#pedido) </li>
-<li> [Perfil](#perfil) </li>
-<li> [Prato](#prato) </li>
-<li> [Restaurante](#restaurante) </li>
-<li> [Usuário](#usuário) </li>
-<li> [Visitante](#visitante) </li>
-</ol>
+
+[Adicional](#adicional)
+[Aplicativo](#aplicativo)
+[Avaliação](#avaliação)
+[Busca](#busca)
+[Cadastro](#cadastro)
+[Cardápio](#cardápio)
+[Carrinho](#carrinho)
+[Categoria](#categoria)
+[Configurações](#configurações)
+[Descobrir](#descobrir)
+[Endereço](#endereço)
+[Entrega](#entrega)
+[Entregador](#entregador)
+[Estrela](#estrela)
+[Favoritar Restaurante](#favoritar-restaurante)
+[Formas de Pagamento](#formas-de-pagamento)
+[Lista de Restaurante](#lista-de-restaurante)
+[Pagamento](#pagamento)
+[Pedido](#pedido)
+[Perfil](#perfil)
+[Prato](#prato)
+[Restaurante](#restaurante)
+[Usuário](#usuário)
+[Visitante](#visitante)
 
 ## Adicional 
 
