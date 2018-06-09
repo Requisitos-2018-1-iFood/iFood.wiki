@@ -20,6 +20,8 @@
 * [EP. 07 - Novas Funcionalidades](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-Produto/_edit#ep-07---novas-funcionalidades)
 
 
+*[Features](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#features)
+
 ---
 #### Pré-Rastreabilidade
 
