@@ -21,7 +21,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos util
 
 ---
 
-### Sumário
+### Índice
 
 [01- Adicional](#adicional)<br/>
 [02- Aplicativo](#aplicativo)<br/>
