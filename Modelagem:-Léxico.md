@@ -21,7 +21,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos util
 
 ---
 
-### Índice
+## Índice
 
 [01- Adicional](#adicional)<br/>
 [02- Aplicativo](#aplicativo)<br/>
@@ -51,7 +51,7 @@ Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos util
 ---
 
 ## Adicional
-[Voltar ao Índice](#índice)
+[Voltar ao Índice](#Índice)
 
 | NOME          | Adicional                                                               |
 |---------------|-------------------------------------------------------------------------|
