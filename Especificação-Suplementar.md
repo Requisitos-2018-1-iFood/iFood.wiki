@@ -5,7 +5,7 @@
 |17/04/2018|   0.1    | Abertura de documento  |  Bruno Dantas  |
 |17/04/2018|   0.2    | Elaboração das especificações | Martha Dantas        |
 |28/05/2018|   0.3    | Adição da ata de reunião | Paulo Lopes |
-|09/06/2018|   1.0    | Atualizando Suportabilidade | Paulo Lopes |
+|09/06/2018|   1.0    | Atualizando desempenho e suportabilidade | Paulo Lopes |
 
 ---
 #### Pré-Rastreabilidade
