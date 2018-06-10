@@ -8,13 +8,13 @@
 |09/04/2018|   0.2.2    |  Adição de mais links com léxico |  João Vitor                                  |
 |09/04/2018|   0.3      |  Adição de sub cenários |  João Vitor                                           |
 |10/04/2018|   0.3.1    |  Adição de cenário e Sub Cenários | Martha Dantas                               |
-|10/04/2018|   1.0    |  Adição de links com léxico e ata de reunião | Bruno Dantas, João Vitor           |  
-|12/04/2018|   1.1    |  Adição de novos cenários | João Vitor           |  
-|17/04/2018|   1.2    | Adição de novos cenários | Bruno Dantas |
-|17/04/2018|   1.3    | Adição de novos cenários | João Vitor |
-|17/04/2018|   1.4    | Correção de alguns cenários | Victor Gomide, Martha Dantas |
-|05/06/2018|   1.5    | Adiciona novos cenários     | João Vitor, Diego Resende        |
-
+|10/04/2018|   0.4    |  Adição de links com léxico e ata de reunião | Bruno Dantas, João Vitor           |  
+|12/04/2018|   0.5    |  Adição de novos cenários | João Vitor           |  
+|17/04/2018|   0.5.1    |  Adição de novos cenários | Bruno Dantas |
+|17/04/2018|   0.5.2    |  Adição de novos cenários | João Vitor |
+|17/04/2018|   0.6    |  Correção de alguns cenários | Victor Gomide, Martha Dantas |
+|05/06/2018|   0.6.1    |  Adiciona novos cenários     | João Vitor, Diego Resende        |
+|10/06/2018|   1.0    |  Adição dos índices | Paulo Lopes |
 
 #### Pré-Rastreabilidade
 
@@ -22,9 +22,15 @@
 
 ---
 
+## Índice
+
+* [Acessar o aplicativo do iFood](#acessar-o-aplicativo-do-ifood)<br/>
+* [Acessar o Descobrir](#acessar-o-descobrir)<br/>
+
 ## Cenários Gerais
 
 ###### Acessar o Aplicativo do Ifood
+[Voltar ao índice](#índice)
 
 | Título    	| Acessar o aplicativo do Ifood |
 | -------- | ----------------------------------------------------------------------------- |
@@ -420,5 +426,3 @@
 | Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) [acessa o aplicativo do iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#acessar-o-aplicativo-do-ifood) <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [Visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) seleciona um [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante)|
 | Restrição | 1 - Conexão com a internet estável |
 | Exceção | 1 - Problema de conexão com a internet pelo [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) |
-
-<br/>
