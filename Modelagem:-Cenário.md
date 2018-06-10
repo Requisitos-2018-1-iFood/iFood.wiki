@@ -49,7 +49,7 @@
 * [Realizar Pedido](#realizar-pedido)<br/>
 * [Recomendar restaurante](#recomendar-restaurante)<br/>
 * [Sugerir restaurante](#sugerir-restaurantes)<br/>
-* [Status do pedido]()<br/>
+* [Status do pedido](#status-do-pedido)<br/>
 * [Visualizar avaliações de um restaurante](#visualizar-avaliações-de-um-restaurante)<br/>
 * [Visualizar Cardápio](#visualizar-cardápio)<br/>
 * [Visualizar lista de restaurantes](#visualizar-lista-de-restaurantes)<br/>
