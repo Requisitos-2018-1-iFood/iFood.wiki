@@ -31,7 +31,7 @@
 * [Adicionar um prato ao carrinho](#adicionar-um-prato-ao-carrinho)<br/>
 * [Adicionar um restaurante aos favoritos](#adicionar-um-restaurante-aos-favoritos)<br/>
 * [Buscar restaurante](#buscar-restaurante)<br/>
-* [Cadastrar-se no iFood](#cadastrar se-se-no-ifood)<br/>
+* [Cadastrar-se no iFood](#cadastrar-se-no-ifood)<br/>
 * [Configurar outras notificações](#configurar-outras-notificações)<br/>
 * [Definir localização](#definir-localização)<br/>
 * [Deslogar do aplicativo](#deslogar-do-aplicativo)<br/>
