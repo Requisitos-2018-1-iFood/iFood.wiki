@@ -8,7 +8,7 @@ Histórico de Revisões
 
 # Entrevistas
 
-As entrevistas têm como objetivo entender a relação do usuário com a aplicação IFOOD. Afim de deixar os stakeholders mais confortáveis, as entrevistas foram feitas via online e de maneira informal. 
+> "As entrevistas têm como objetivo entender a relação do usuário com a aplicação IFOOD. Afim de deixar os stakeholders mais confortáveis, as entrevistas foram feitas via online e de maneira informal."
 
 #### Pré-Rastreabilidade
 
