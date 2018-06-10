@@ -12,20 +12,14 @@
 
 ## Índice
 
-* [EP. 01 - Favoritos]()
-* [EP. 02 - Lista de Restaurantes]()
-* [EP. 03 - Sugestões]()
-* [EP. 04 - Carrinho]()
-* [EP. 05 - Pagamento]()
-* [EP. 06 - Formas de Pagamento]()
-* [EP. 07 - Perfil do Usuário]()]
-* [EP. 08 - Configurações]()
-* [EP. 09 - Manter Usuário]()
-* [EP. 10 - Legal]()
-* [EP. 11 - Status]()
-* [EP. 12 - Cardápio]()
-* [EP. 13 - Perfil do Restaurante]()
-* [EP. 14 - Chat]()
+* [EP. 01 - Lista de Restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-01---lista-de-restaurante)
+* [EP. 02 - Pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-02---pedido)
+* [EP. 03 - Configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-03---configura%C3%A7%C3%B5es)
+* [EP. 04 - Cadastro](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-04---cadastro)
+* [EP. 05 - Pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-05---pagamento)
+* [EP. 06 - Perfil do Restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-06---perfil-do-restaurante)
+* [EP. 07 - Novas Funcionalidades](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#ep-07---novas-funcionalidades)
+* [Temas](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#temas)
 
 ---
 #### Pré-Rastreabilidade
