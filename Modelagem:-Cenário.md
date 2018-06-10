@@ -26,11 +26,37 @@
 
 * [Acessar o aplicativo do iFood](#acessar-o-aplicativo-do-ifood)<br/>
 * [Acessar o Descobrir](#acessar-o-descobrir)<br/>
+* [Acessar o menu de configurações](#acessar-o-menu-de-configurações)<br/>
+* [Acessar Termos e Condições do iFood](#acessar-termos-e-condições-do-ifood)<br/>
+* [Adicionar um prato ao carrinho](#adicionar-um-prato-ao-carrinho)<br/>
+* [Adicionar um restaurante aos favoritos](#adicionar-um-restaurante-aos-favoritos)<br/>
+* [Buscar restaurante](#buscar-restaurante)<br/>
+* [Cadastrar-se no iFood](#cadastrarse-se-no-ifood)<br/>
+* [Configurar outras notificações](#configurar-outras-notificações)<br/>
+* [Definir localização](#definir-localização)<br/>
+* [Deslogar do aplicativo](#deslogar-do-aplicativo)<br/>
+* [Entrar com o Facebook](#entrar-com-o-facebook)<br/>
+* [Entrar com Número do Celular](#entrar-com-número-do-celular)<br/>
+* [Entrar em Contato com o iFood](#entrar-em-contato-com-o-ifood)<br/>
+* [Entrar Usando Email](#entrar-usando-email)<br/>
+* [Fazer login](#fazer-login)<br/>
+* [Filtros de Busca](#filtros-de-busca)<br/>
+* [Histórico de pedidos](#histórico-de-pedidos)<br/>
+* [Limpar histórico de busca](#limpar-histórico-de-busca)<br/>
+* [Perfil](#perfil)<br/>
+* [Realizar pagamento](#realizar-pagamento)<br/>
+* [Realizar Pedido](#realizar-pedido)<br/>
+* [Recomendar restaurante (via lista de restaurantes](#recomendar-restaurantevia-lista-de-restaurantes)<br/>
+* [Sugerir restaurante (via configurações do perfil)](#sugerir-restaurante-via-configurações-do-perfil)<br/>
+* [Visualizar avaliações de um restaurante](#visualizar-avaliações-de-um-restaurante)<br/>
+* [Visualizar Cardápio](#visualizar-cardápio)<br/>
+* [Visualizar lista de restaurantes](#visualizar-lista-de-restaurantes)<br/>
+* [Visualizar perfil de um restaurante](#visualizar-perfil-de-um-restaurante)<br/>
 
 ## Cenários Gerais
 
 ###### Acessar o Aplicativo do Ifood
-[Voltar ao índice](#índice)
+[Voltar ao índice](#Índice)
 
 | Título    	| Acessar o aplicativo do Ifood |
 | -------- | ----------------------------------------------------------------------------- |
@@ -41,11 +67,10 @@
 | Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) inicia seu aparelho <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) inicia o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) com  sucesso no aparelho <br/> |
 | Restrição | 1 - Ter o [endereço](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#endere%C3%A7o) cadastrado no [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) |
 | Exceção | 1 - Falta de conexão com a internet pelo [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) <br/> 2 - Problema no servidor pelo [iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo)<br/> 3 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) não possui a localização do celular ativada nem possui [endereço](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#endere%C3%A7o) cadastrado <br/> |
-
 <br/>
 
-
 ###### Acessar o Descobrir
+[Voltar ao índice](#Índice)
 
 | Título    	| Acessar o Descobrir |
 | -------- | ----------------------------------------------------------------------------- |
@@ -56,13 +81,10 @@
 | Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) acessa a aba [descobrir](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#descobrir) do [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) seleciona a [categoria](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#categoria) desejada <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) [realiza o pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#realizar-pedido) <br/> |
 | Restrição | --- |
 | Exceção | --- |
-
 <br/>
 
-
-
-
 ###### Acessar o menu de configurações
+[Voltar ao índice](#Índice)
 
 | Título    	| Acessar o menu de configurações |
 | -------- | ----------------------------------------------------------------------------- |
@@ -73,10 +95,10 @@
 | Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) [acessa o aplicativo do iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#acessar-o-aplicativo-do-ifood)<br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) clica no ícone "Eu" <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) clica no botão "[configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#configura%C3%A7%C3%B5es)", que possui a forma de uma engrenagem. <br/> Menu de [configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#configura%C3%A7%C3%B5es) é acessado com sucesso|
 | Restrição | --- |
 | Exceção | --- |
-
 <br/>
 
 ###### Acessar Termos e Condições do iFood
+[Voltar ao índice](#Índice)
 
 | Título    	| Acessar Termos e Condições do iFood |
 | -------- | ----------------------------------------------------------------------------- |
@@ -87,10 +109,10 @@
 | Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) acessa as configurações do aplicativo <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) seleciona os termos de uso <br/> |
 | Restrição | ---- |
 | Exceção | ---- |
-
 <br/>
 
 ###### Adicionar um prato ao carrinho
+[Voltar ao índice](#Índice)
 
 | Título    	| Adicionar um prato ao carrinho |
 | -------- | ----------------------------------------------------------------------------- |
@@ -101,10 +123,10 @@
 | Episódios 	| [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) [busca um restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#buscar-restaurante) / [visualiza perfil de um restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#visualizar-perfil-de-um-restaurante) que deseja adicionar um [prato](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato) ao [carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#carrinho). <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) seleciona o [prato](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato) e os [adicionais](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#adicional) a serem incluídos ao [carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#carrinho). <br/>[Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) clica no botão "Adicionar ao [carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#carrinho)".<br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) tem o [prato](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato) selecionado adicionado ao [carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#carrinho).|
 | Restrição 	| --- |
 | Exceção   	| --- |
-
 <br/>
 
 ###### Adicionar um restaurante aos favoritos
+[Voltar ao índice](#Índice)
 
 | Título    	| Adicionar um restaurante aos favoritos |
 | -------- | ----------------------------------------------------------------------------- |
@@ -115,10 +137,10 @@
 | Episódios 	| [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) acessa o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) do [Ifood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo). <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) [busca](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#busca) e acessa a página do [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) que deseja favoritar. <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) clica no botão "Favoritar à [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante)", que possui a forma de um coração. <br/> [Restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) é adicionado à sua lista de favoritos. |
 | Restrição 	| 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) não logado <br/> 2 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) sem conta validada. <br/> 3 - Falta de conexão com a internet |
 | Exceção   	| 1 - Queda/Falta de conexão por parte do [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ou do [Ifood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo). |
-
 <br/>
 
 ###### Buscar restaurante
+[Voltar ao índice](#Índice)
 
 | Título    	| Buscar restaurante |
 | -------- | ----------------------------------------------------------------------------- |
@@ -129,10 +151,10 @@
 | Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) acessa o campo de pesquisa <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) insere palavras-chave de sua pesquisa <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) seleciona um dos resultados <br/> |
 | Restrição | 1 - Devem haver filtros para maior praticidade e precisão nas buscas do [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio). |
 | Exceção | --- |
-
 <br/>
 
 ###### Cadastrar-se no iFood
+[Voltar ao índice](#Índice)
 
 | Título    	| Cadastrar-se no ifood |
 | ----------- | ----------------------------------------------------------------------------- |
@@ -143,11 +165,10 @@
 |  Episódios | [Visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) clica no botão "Entrar ou cadastrar" <br/> [Visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) seleciona a opção "Entrar com o Facebook" <br/> [Visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) seleciona a opção "Entrar com número do celular" <br/> [Visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) cadastra-se usando e-mail |
 |  Restrição  | 1 - O aplicativo oferece mais de uma opção de cadastro ao usuário. |
 |  Exceção    | --- |
-
 <br/>
 
-
 ###### Configurar outras notificações
+[Voltar ao índice](#Índice)
 
 | Título    	| Configurar outras notificações |
 | -------- | ----------------------------------------------------------------------------- |
@@ -158,11 +179,10 @@
 | Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) [acessa menu de configurações](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-Cen%C3%A1rio#acessar-o-menu-de-configura%C3%A7%C3%B5es) <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) seleciona a aba "Outras notificações" <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ativa ou desativa as notificações de novidades <br/> Outras notificações são ativadas ou desativadas com sucesso|
 | Restrição | 1 - Conexão com a internet estável |
 | Exceção | 1 - Problema de conexão com a internet pelo [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) |
-
 <br/>
 
-
 ###### Definir localização
+[Voltar ao índice](#Índice)
 
 | Título    	| Definir localização |
 | -------- | ----------------------------------------------------------------------------- |
@@ -173,11 +193,10 @@
 | Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) clica "entregar em"<br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) clica em adicionar endereço <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) insere seu CEP <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) insere o número de sua casa <br/> Localização é definida|
 | Restrição | 1 - Conexão com a internet estável |
 | Exceção | 1 - Problema de conexão com a internet pelo [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) |
-
 <br/>
 
-
 ###### Deslogar do aplicativo do iFood
+[Voltar ao índice](#Índice)
 
 | Título    	| Deslogar do aplicativo do iFood |
 | -------- | ----------------------------------------------------------------------------- |
@@ -188,12 +207,10 @@
 | Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) acessa a página de configurações <br /> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) clica no botão "Sair" <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) realiza logout de sua conta com sucesso |
 | Restrição | --- |
 | Exceção | --- |
-
 <br/>
 
-
-
 ###### Entrar com o Facebook
+[Voltar ao índice](#Índice)
 
 | Título      | Entrar com o Facebook |
 | ----------- | ----------------------------------------------------------------------------- |
@@ -204,10 +221,10 @@
 |  Episódios  |  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) clica no botão "Entrar com o facebook". <br/>  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) é redirecionado para o Facebook. <br/>  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) realiza login no Facebook. <br/>  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) permite o Ifood a utilizar suas informações do Facebook. <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) é redirecionado para o seu [perfil](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#perfil). 
 |  Restrição  | --- |
 |  Exceção    | 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) sem conta existente no Facebook. |
-
 <br/>
 
 ###### Entrar com Número do Celular
+[Voltar ao índice](#Índice)
 
 | Título      | Entrar com Número do Celular |
 | ----------- | ----------------------------------------------------------------------------- |
@@ -218,7 +235,6 @@
 |  Episódios  |  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) clica no botão "Entrar com o Número do Celular". <br/>  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) é redirecionado para uma aba onde escolhe o DDI do país e digita o seu número de celular. <br/>  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) recebe uma sms no número de celular informado com um código de login. <br/>  [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) é redirecionado para uma aba no [Ifood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) para inserir o código recebido. <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) é redirecionado confirmação de email cadastrado.<br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) é redirecionado para o seu [perfil](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#perfil).
 |  Restrição  | --- |
 |  Exceção    | 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) sem número de telefone celular existente. |
-
 <br/>
 
 ###### Entrar em Contato com o iFood
