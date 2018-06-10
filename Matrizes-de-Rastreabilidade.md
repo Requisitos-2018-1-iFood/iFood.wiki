@@ -88,3 +88,13 @@
 | [RNF4](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-Suplementar#4) | O sistema deve se mostrar disponível 24 horas por dia, 7 dias na semana | [Confiabilidade](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-Suplementar#4-confiabilidade) | | [Desempenho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework#sistema-b%C3%A1sico) | |
 | [RNF5](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-Suplementar#4) | O sistema deve ser responsável pela segurança e privacidade dos dados bancários dos usuários | [Confiabilidade](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-Suplementar#4-confiabilidade) | [Segurança dos dados bancários](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/istar#strategic-rationale-model-geralsr) | [Segurança da conta](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework#sistema-b%C3%A1sico) | |
 | [RNF6](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-Suplementar#4) | O sistema deve efetuar a transação corretamente no caso do pagamento pelo aplicativo | [Interface do Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Especifica%C3%A7%C3%A3o-Suplementar#81--interface-do-usu%C3%A1rio) | | [Privacidade de dados pessoais e bancários](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework#sistema-b%C3%A1sico) | |
+| [RNF7]() |  | [Baixo tempo de entrega]() | |  | |
+| [RNF8]() |  | [Maiores lucros]() | |  | |
+| [RNF9]() |  | [Alta adesão de clientes e restaurantes]() | |  | |
+| [RNF10]() |  | [Rápida comunicação entre iFood e restaurante]() | |  | |
+| [RNF11]() |  | [Integração do sistema de entregas do restaurante com o iFood]() | |  | |
+| [RNF12]() |  | [Maior divulgação do iFood]() | |  | |
+| [RNF13]() |  | [Praticidade ao fazer um pedido]() | |  | |
+| [RNF14]() |  | [Boa reputação dos restaurantes presentes no aplicativo iFood]() | |  | |
+| [RNF15]() |  | [Bons Critérios de qualidade para ingresso de restaurante ao iFood]() | |  | |
+| [RNF16]() |  | [Maior custo benefício]() | |  | |
