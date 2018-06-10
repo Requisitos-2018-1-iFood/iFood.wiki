@@ -4,11 +4,12 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |22/05/2018|   0.1    |  Criação do documento |  Bruno Dantas, Diego Resende, João Vitor, Martha Dantas, Lucas Gomes e Paulo Lopes |
 |22/05/2018|   0.2    |  Adição dos checklist |  Bruno Dantas, Diego Resende, João Vitor, Martha Dantas, Lucas Gomes e Paulo Lopes |
-|23/05/2018|   1.0  | Update nos checklist|  Martha Dantas |
-|28/05/2018|   1.1  | Adição da ata de reunião | Paulo Lopes |
+|23/05/2018|   0.3  | Update nos checklist|  Martha Dantas |
+|28/05/2018|   0.4  | Adição da ata de reunião | Paulo Lopes |
+|10/06/2018|   1.0  | Adição do índice  |  Paulo Lopes  |
 
 ## CheckList
-É um método de verificação, onde é averiguado todos os pontos dos artefatos. E fazendo a checagem dos requisitos que foram ou não feitos.
+> "É um método de verificação, onde é averiguado todos os pontos dos artefatos. E fazendo a checagem dos requisitos que foram ou não feitos."
 
 ---
 #### Pré-Rastreabilidade
@@ -16,9 +17,22 @@
 * [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reuni%C3%A3o:-Checklist)
 
 ---
-
+## Índice
+* [RichPicture](#richpicture)<br/>
+* [Argumentação](#argumentação)<br/>
+* [Atas de Reunião](#atas-de-reunião)<br/>
+* [Léxicos](#léxicos)<br/>
+* [Cenário](#cenário)<br/>
+* [Sprint e Backlog](#sprint-e-backlog)<br/>
+* [Épicos e Features](#épicos-e-features)<br/>
+* [iStar](#iStar)<br/>
+* [Especificação de Casos de Uso](#especificação-de-casos-de-uso)<br/>
+* [Diagrama de Casos de Uso](#diagrama-de-casos-de-uso)<br/>
+* [Especificação Suplementar](#especificação-suplementar)<br/>
+* [NFR Framework](#nfr-framework)<br/>
 
 ### RichPicture
+[Voltar ao índice](#Índice)
 
 1 - Todos os atores do sistema estão representados no RichPicture?
 * Resposta: Sim
@@ -40,8 +54,8 @@
 * Resposta: Sim
 
 ---
-
 ### Argumentação
+[Voltar ao índice](#Índice)
 
 1 - Foi utilizada a ferramenta ACE em todas as argumentações?
 * Resposta: Sim
@@ -54,8 +68,8 @@
 * Resposta: Sim
 
 ---
-
 ### Atas de Reunião
+[Voltar ao índice](#Índice)
 
 1 - Todas as reuniões possuem atas?
 * Resposta: Não
@@ -73,8 +87,8 @@
 * Resposta: Sim
 
 ---
-
 ### Léxico
+[Voltar ao índice](#Índice)
 
 1 - Os léxicos estão padronizados em sua representação?
  - Resposta: Sim
@@ -112,8 +126,8 @@
  - Modificações: A fazer.
 
 ---
-
 ### Cenário
+[Voltar ao índice](#Índice)
 
 1 - Todos os cenários possuem título?
  - Resposta: Sim
@@ -157,8 +171,8 @@
  - Resposta: Não 
 
 ---
-
 ### Sprint e Backlog 
+[Voltar ao índice](#Índice)
 
 1 - Todas as histórias estão quebradas em tasks?
 - Resposta: Não
@@ -196,8 +210,8 @@
 - Resposta: Não 
 
 ---
-
 ### Épicos e Features
+[Voltar ao índice](#Índice)
 
 1 - Todos os épicos existentes derivam do tema proposto?
 - Resposta: Não
@@ -225,8 +239,8 @@
 - Resposta: Sim
 
 ---
-
 ### iStar 
+[Voltar ao índice](#Índice)
 
 1 - Os Atores estão bem definidos?
 - Resposta: Sim.
@@ -295,8 +309,8 @@
 - Modificações: A fazer.
 
 ---
-
 ### Especificação de Casos de Uso
+[Voltar ao índice](#Índice)
 
 1 - Todas as pré-condições estão devidamente informadas nas regras de negócio?
  - Resposta: Não
@@ -327,8 +341,8 @@
  - Modificações: A fazer.
 
 ---
-
 ### Diagrama de Casos de Uso
+[Voltar ao índice](#Índice)
 
 1 - Os diagramas de casos de uso estão condizentes com os cenários e os casos de uso da aplicação?
  - Resposta: Não
@@ -346,8 +360,8 @@
  - Modificações: A fazer.
 
 ---
-
 ### Especificação suplementar
+[Voltar ao índice](#Índice)
 
 1 - A especificação suplementar segue o modelo FURPS+?
  - Resposta: Sim
@@ -359,8 +373,9 @@
  - Reposta: Apenas os requisitos capturados pelo FURPS+ (Maiores detalhes com relação aos requisitos não funcionais podem ser encontrados no [NFR Framework](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/NFR-Framework))
 
 ---
-
 ### NFR Framework
+[Voltar ao índice](#Índice)
+
 1 - Ambos diagramas SIG (check e uncheck) estão definidos?
  - Resposta: Não
 
@@ -377,6 +392,3 @@
 
 5 - As relações AND e OR estão bem definidas nos diagramas SIG?
  - Resposta: Sim
-
----
-
