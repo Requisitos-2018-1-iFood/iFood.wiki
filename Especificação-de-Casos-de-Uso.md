@@ -5,6 +5,7 @@
 |  17/04/2018  | 0.2 | Adicionando as especificações dos casos de uso  | Lucas Gomes  |
 |  27/05/2018  | 0.3 | Adicionando a ata de reunião | Paulo Lopes |
 |  05/06/2018  | 1.0 | Atualização das especificações de casos de Uso | Martha Dantas, Paulo Lopes, Bruno Dantas, Diego Resende |
+|  09/06/2018  | 1.1 | Adicionando novas especificações de casos de uso | Diego Resende |
 ---
 
 #### Pré-Rastreabilidade
@@ -38,8 +39,16 @@
   [UC21 - Listar Restaurantes nas Proximidades](#21-uc21---listar-restaurantes-nas-proximidades)<br />
   [UC22 - Acessar Termos de Uso do iFood](#22-uc22---acessar-termos-de-uso-do-ifood)<br />
   [UC23 - Acessar Informações de contato do iFood](#23-uc23---acessar-informa%C3%A7%C3%B5es-de-contato-do-ifood)<br />
-  [UC24 - Visualizar lista de restaurantes](#24-uc24---visualizar-lista-de-restaurantes)
-<br />
+  [UC24 - Visualizar lista de restaurantes](#24-uc24---visualizar-lista-de-restaurantes)<br />
+  [UC25 - Visualizar restaurantes abertos](#25-uc25---visualizar-restaurantes-abertos)<br />
+  [UC26 - Acrescentar adicionais ao pedido](#26-uc26---acrescentar-adicionais-ao-pedido)<br />
+  [UC27 - Alterar dados pessoais](#27-uc27---alterar-dados-pessoais)<br />
+  [UC28 - Visualizar histórico de endereços](#28-uc28---visualizar-histórico-de-endereços)<br />
+  [UC29 - Aplicar voucher](#29-uc29---aplicar-voucher)<br />
+  [UC30 - Inserir CPF/CNPJ](#30-uc30---inserir-cpfcnpj)<br />
+  [UC31 - Visualizar Resumo do pedido](#31-uc31---visualizar-resumo-do-pedido)<br />
+  [UC32 - Informar a necessidade de troco](#32-uc32---informar-a-necessidade-de-troco)<br />
+  [UC33 - Visualizar lista de pratos](#33-uc33---visualizar-lista-de-pratos)<br />
 
 ## 1. UC01 - Cadastrar-se no iFood
 [Voltar ao Índice](#Índice)
@@ -1004,5 +1013,349 @@ Usuários/Visitantes
 <ol>
 <li> O aplicativo retorna uma mensagem de erro.</li>
 <li> Usuário/visitante se mantém no menu inicial do aplicativo.</li>
+</ol>
+<br />
+
+## 25. UC25 - Visualizar Restaurantes Abertos
+[Voltar ao Índice](#Índice)
+
+### 25.1 Descrição
+O aplicativo deve destacar os restaurantes que estão abertos.
+
+### 25.2 Ator Principal
+Visitante e usuário
+
+### 25.3 Pré-condições
+- Possuir acesso a internet 
+- Permitir o acesso do aplicativo ao gps do celular
+
+### 25.4 Pós-condições
+- O aplicativo cria uma lista dos restaurantes abertos separando dos fechados
+
+### 25.5 Fluxo de Eventos
+#### 25.5.1 Fluxo principal
+<ol>
+    <li>Visitante acessa o aplicativo do iFood[FA01]</li>
+    <li>O aplicativo exibe os restaurantes abertos como destaque</li>
+
+#### 25.5.2 Fluxo Alternativo FA01: Aplicativo não tem acesso ao gps do celular
+- O aplicativo não exibe os restaurantes</li>
+<br />
+
+## 26 UC26 - Acrescentar adicionais ao pedido
+[Voltar ao índice](#Índice)
+
+### 26.1 Descrição
+O aplicativo deve permitir que o usuário e/ou visitante possa selecionar os adicionais do prato que o restaurante oferece ao pedido
+
+### 26.2 Ator Principal
+Usuários/Visitantes
+
+### 26.3 Pré-condições
+- Acesso à internet
+- selecionar prato 
+
+### 26.4 Pós-condições
+-  visualizar prato com adicionais no carrinho  
+
+### 26.5 Fluxo de Eventos
+#### 26.5.1 Fluxo principal
+<ol>
+<li> O usuário/visitante abre o aplicativo.</li>
+<li> O Usuário/visitante seleciona o restaurante da lista.</li>
+<li> O usuário/visitante seleciona o prato.</li>
+<li> O restaurante exibe os adicionais que são oferecidos.[FE01]</li>
+<li> O usuário/visitante seleciona os adicionais oferecidos pelo restaurante.</li>
+</ol>
+
+#### 26.5.2 Fluxo de Exceção FE01: O restaurante não oferece adicionais.
+<ol>
+<li> O aplicativo mostra o resumo do pedido sem os adicionais.</li>
+</ol>
+<br />
+
+## 27 UC27 - Alterar Dados pessoais
+[Voltar ao índice](#Índice)
+
+### 27.1 Descrição
+O aplicativo oferece a possibilidade de o usuário poder alterar seus dados cadastrais.
+
+### 27.2 Ator Principal
+Usuários
+
+### 27.3 Pré-condições
+- Acesso à internet
+- Cadastro no aplicativo
+
+### 27.4 Pós-condições
+-  Dados cadastrais alterados com sucesso 
+
+### 27.5 Fluxo de Eventos
+#### 27.5.1 Fluxo principal
+<ol>
+<li> O usuário abre o aplicativo.</li>
+<li> O usuário faz login no aplicativo.[FE01]</li>
+<li> O usuário acessa as configurações.</li>
+<li> O usuário acessa "editar dados".</li>
+<li> O usuário altera seus dados cadastrados.</li>
+</ol>
+
+#### 27.5.2 Fluxo de Exceção FE01: Usuário não possui cadastro.
+<ol>
+<li> O aplicativo retorna uma mensagem de erro.</li>
+<li> O aplicativo retorna a página anterior.</li>
+</ol>
+<br />
+
+## 28 UC28 - Visualizar histórico de endereços
+[Voltar ao índice](#Índice)
+
+### 28.1 Descrição
+O aplicativo deve disponibilizar uma lista com todos os endereços que já foram cadastrados do usuário
+
+### 28.2 Ator Principal
+Usuários
+
+### 28.3 Pré-condições
+- Acesso à internet
+- Possuir cadastro no aplicativo
+
+### 28.4 Pós-condições
+-  Lista dos endereços já cadastrados 
+
+### 28.5 Fluxo de Eventos
+#### 24.5.1 Fluxo principal
+<ol>
+<li> O usuário abre o aplicativo.</li>
+<li> O usuário faz login no aplicativo.</li>
+<li> O usuário seleciona "trocar" no endereço cadastrado.</li>
+<li> O aplicativo exibe uma lista com endereços cadastrados.</li>
+<li> O usuário seleciona um dos endereços exibidos.[FA01][FA02]</li>
+</ol>
+
+#### 28.5.2 Fluxo Alternativo FA01: Localização atual.
+<ol>
+<li> Usuário seleciona para usar a localização atual.</li>
+<li> O aplicativo usa o endereço atual do usuário através do gps.</li>
+</ol>
+
+#### 28.5.3 Fluxo Alternativo FA02: inserir endereço.
+<ol>
+<li> Usuário seleciona para inserir um endereço.</li>
+<li> O usuário digita o cep que deseja receber o pedido</li>
+<li> O usuário digita o número do endereço</li>
+</ol>
+
+#### 28.5.4 Fluxo de Exceção FE01: usuário não possui cadastro.
+<ol>
+<li> O aplicativo retorna uma mensagem de erro.</li>
+<li> Usuário retorna a página anterior.</li>
+</ol>
+<br />
+
+## 29 UC29 - aplicar voucher
+[Voltar ao índice](#Índice)
+
+### 29.1 Descrição
+O aplicativo deve disponibilizar uma opção para inserir um código oferecido pelo próprio aplicativo anteriormente
+
+### 29.2 Ator Principal
+Usuários
+
+### 29.3 Pré-condições
+- Acesso à internet
+- Possuir cadastro no aplicativo
+
+### 29.4 Pós-condições
+-  voucher aplicado em cima do valor do pedido ou do frete 
+
+### 29.5 Fluxo de Eventos
+#### 29.5.1 Fluxo principal
+<ol>
+<li> O usuário abre o aplicativo.</li>
+<li> O usuário faz login no aplicativo.</li>
+<li> O usuário faz o seu pedido.</li>
+<li> O usuário visualiza o resumo do pedido.</li>
+<li> O usuário seleciona em escolher forma de pagamento.</li>
+<li> O usuário insere o código recebido anteriormente no campo voucher.[FE01]</li>
+</ol>
+
+
+#### 29.5.2 Fluxo de Exceção FE01: código invalido.
+<ol>
+<li> O aplicativo retorna uma mensagem informando que o código está errado.</li>
+<li> Usuário retorna a página de pagamento.</li>
+</ol>
+<br />
+
+## 30 UC30 - Inserir CPF/CNPJ
+[Voltar ao índice](#Índice)
+
+### 30.1 Descrição
+O aplicativo deve disponibilizar a opção de inserir o CPF/CNPJ do usuário.
+
+### 30.2 Ator Principal
+Usuários
+
+### 30.3 Pré-condições
+- Acesso à internet
+- Possuir cadastro no aplicativo
+- possuir CPF/CNPJ
+
+### 30.4 Pós-condições
+-  CPF/CNPJ inserido na nota fiscal do pedido 
+
+### 30.5 Fluxo de Eventos
+#### 30.5.1 Fluxo principal
+<ol>
+<li> O usuário abre o aplicativo.</li>
+<li> O usuário faz login no aplicativo.</li>
+<li> O usuário seleciona o pedido desejado.</li>
+<li> O aplicativo exibe o resumo do pedido.</li>
+<li> O usuário seleciona seleciona a opção de escolha de pagamento.</li>
+<li> O usuário insere o seu CPF/CNPJ no campo devido.[FA01][FE01]</li>
+</ol>
+
+#### 30.5.2 Fluxo Alternativo FA01: cancelar.
+<ol>
+<li> Usuário seleciona a opção de cancelar a inserção do dado.</li>
+<li> O aplicativo retorna a página de pagamento</li>
+</ol>
+
+#### 30.5.3 Fluxo de Exceção FE01: CPF/CNPJ inválidos.
+<ol>
+<li> O aplicativo retorna uma mensagem informando CPF/CNPJ inaválido.</li>
+<li> Usuário retorna a página de pagamento.</li>
+</ol>
+<br />
+
+## 31 UC31 - Visualizar Resumo do pedido
+[Voltar ao índice](#Índice)
+
+### 31.1 Descrição
+O aplicativo informa no carrinho o resumo do pedido que o usuário está fazendo.
+
+### 31.2 Ator Principal
+Usuário/visitante
+
+### 31.3 Pré-condições
+- Acesso à internet
+- Ter escolhido os pratos
+
+### 31.4 Pós-condições
+-  Resumo do pedido mostrado na tela do celular 
+
+### 31.5 Fluxo de Eventos
+#### 31.5.1 Fluxo principal
+<ol>
+<li> O usuário/visitante abre o aplicativo.</li>
+<li> O usuário/visitante seleciona o restaurante.</li>
+<li> O usuário/visitante seleciona os pratos do restaurante.</li>
+<li> Os pratos escolhidos é colocado no carrinho.</li>
+<li> O usuário/visitante seleciona o carrinho.</li>
+<li> O aplicativo exibe o resumo do pedido.[FA01][FA02]</li>
+</ol>
+
+#### 31.5.2 Fluxo Alternativo FA01: Adicionar mais itens.
+<ol>
+<li> O usuário/visitante seleciona a opção de adicionar mais itens ao carrinho.</li>
+<li> O aplicativo retorna a página de pratos do restaurante escolhido</li>
+</ol>
+
+#### 31.5.3 Fluxo Alternativo FA02: Aumentar/diminui a quantidade do pedido.
+<ol>
+<li> Usuário/visitante seleciona o ícone para aumentar ou diminuir a quantidade do pedido.</li>
+<li> O quantidade do pedido é alterado.</li>
+<li> O preço do pedido é alterado.</li>
+</ol>
+<br />
+
+## 32 UC32 - Informar a necessidade de troco
+[Voltar ao índice](#Índice)
+
+### 32.1 Descrição
+O usuário deve inserir o valor total a ser pago para receber o troco correto do entregador.
+
+### 32.2 Ator Principal
+Usuários
+
+### 32.3 Pré-condições
+- Acesso à internet
+- Possuir cadastro no aplicativo
+
+### 32.4 Pós-condições
+-  Troco entregue ao usuário pelo entregador. 
+
+### 32.5 Fluxo de Eventos
+#### 32.5.1 Fluxo principal
+<ol>
+<li> O usuário abre o aplicativo.</li>
+<li> O usuário faz login no aplicativo.</li>
+<li> O usuário seleciona o pedido desejado.</li>
+<li> O aplicativo exibe o resumo do pedido.</li>
+<li> O usuário seleciona seleciona a opção de escolha da forma de pagamento.</li>
+<li> O usuário escolhe dinheiro como forma de pagamento.[FA01]</li>
+<li> É perguntado ao usuário se vai ser preciso de troco.[FA02]</li>
+<li> O usuário informa o valor que possui e que vai ser entregue ao entregador.[FA03][FE01]</li>
+</ol>
+
+#### 32.5.2 Fluxo Alternativo FA01: Outra forma de pagamento.
+<ol>
+<li> Usuário escolhe outra forma de pagamento.</li>
+<li> O usuário insere os dados da nova forma de pagamento</li>
+</ol>
+
+#### 32.5.3 Fluxo Alternativo FA02: Não precisa de troco.
+<ol>
+<li> O usuário seleciona não.</li>
+<li> O aplicativo retorna a página de pagamento</li>
+</ol>
+
+#### 32.5.4 Fluxo Alternativo FA03: Cancela solicitação.
+<ol>
+<li> Usuário seleciona a opção de cancelar a inserção do valor.</li>
+<li> O aplicativo retorna a página de pagamento</li>
+</ol>
+
+#### 32.5.5 Fluxo de Exceção FE01: Valor inválido.
+<ol>
+<li> O insere um valor inválido.</li>
+<li> O aplicativo informa o erro do valor inserido.</li>
+</ol>
+<br />
+
+## 33 UC33 - Visualizar lista de pratos
+[Voltar ao índice](#Índice)
+
+### 33.1 Descrição
+O aplicativo deve exibir a lista de todos os pratos dos restaurantes cadastrados.
+
+### 33.2 Ator Principal
+Usuários/visitante
+
+### 33.3 Pré-condições
+- Acesso à internet
+
+### 33.4 Pós-condições
+-  Lista com todos os pratos do restaurante selecionado. 
+
+### 33.5 Fluxo de Eventos
+#### 33.5.1 Fluxo principal
+<ol>
+<li> O usuário/visitante abre o aplicativo.</li>
+<li> O usuário/visitante seleciona o restaurante.</li>
+<li> O aplicativo exibe a lista dos pratos do restaurante.[FA01][FA02]</li>
+</ol>
+
+#### 33.5.2 Fluxo Alternativo FA01: Aba avaliações.
+<ol>
+<li> Usuário/visitante seleciona a aba de Avaliações do restaurante.</li>
+<li> O aplicativo exibe uma lista com as avaliações feitas pelos os usuários do restaurante</li>
+</ol>
+
+#### 33.5.3 Fluxo Alternativo FA02: Aba informações.
+<ol>
+<li> O usuário seleciona a aba informações.</li>
+<li> O aplicativo exibe informações do restaurante inseridas pelo próprio restaurante</li>
 </ol>
 <br />
