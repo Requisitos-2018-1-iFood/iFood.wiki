@@ -142,7 +142,7 @@ Esta seção define as interfaces que devem ser suportadas pelo [Aplicativo](htt
 
 Os [restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) que disponibilizam seus serviços no [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) estão sujeitos a legislação do Cadastro Nacional da Pessoa Jurídica(CNPJ).
 
-## 10. <a name="10">Outros requisitos não funcionais específicos ao iFood</a>
+## 10. <a name="10">Requisitos não funcionais específicos ao iFood</a>
 * Baixo tempo de entrega
 * Maiores lucros
 * Alta adesão de clientes e restaurantes
