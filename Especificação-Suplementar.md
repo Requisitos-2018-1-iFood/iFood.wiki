@@ -143,23 +143,23 @@ Esta seção define as interfaces que devem ser suportadas pelo [Aplicativo](htt
 Os [restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) que disponibilizam seus serviços no [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) estão sujeitos a legislação do Cadastro Nacional da Pessoa Jurídica(CNPJ).
 
 ## 10. <a name="10">Requisitos não funcionais específicos ao iFood</a>
-* Baixo tempo de entrega:
+* Baixo tempo de entrega:<br/>
 O sistema deve ser responsável por minimizar o tempo entre a solicitação do usuário e a comunicação ao restaurante para um baixo tempo de entrega.
-* Maiores lucros
+* Maiores lucros:<br/>
 O sistema deve ser desenvolvido de forma que os lucros do iFood possuam crescimento.
-* Alta adesão de clientes e restaurantes
+* Alta adesão de clientes e restaurantes:<br/>
 O sistema deve ser desenvolvido para possuir alta adesão de clientes e restaurantes.
-* Rápida comunicação entre iFood e restaurante
+* Rápida comunicação entre iFood e restaurante:<br/>
 O sistema deve ser desenvolvido para a comunicação entre o iFood e restaurante ser a mais rápida possível.
-* Integração do sistema de entregas do restaurante com o iFood
+* Integração do sistema de entregas do restaurante com o iFood:<br/>
 O sistema deve ser desenvolvido para haver integração entre o sistema de entregas do restaurante e o iFood
-* Maior divulgação do iFood
+* Maior divulgação do iFood:<br/>
 O sistema deve possuir ferramentas que facilitem a sua divulgação em meios de comunicação.
-* Praticidade ao fazer um pedido
+* Praticidade ao fazer um pedido:<br/>
 O sistema deve possuir uma maneira de realizar pedidos prática e intuitiva.
-* Boa reputação dos restaurantes presentes no aplicativo iFood
+* Boa reputação dos restaurantes presentes no aplicativo iFood:<br/>
 O sistema deve apenas possuir restaurantes com boa reputação.
-* Bons Critérios de qualidade para ingresso de restaurante ao iFood
+* Bons Critérios de qualidade para ingresso de restaurante ao iFood:<br/>
 O sistema deve possuir critérios de qualidade para ingresso de novo restaurante.
-* Maior custo benefício
+* Maior custo benefício:<br/>
 O sistema deve oferecer um maior custo benefício ao cliente do que ao usar aplicativos concorrentes.
