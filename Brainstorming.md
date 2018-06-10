@@ -5,8 +5,8 @@
 |03/04/2018|   0.1    |    Criação da página   |        Diego Resende        |
 |03/04/2018|   0.2    | Adição do registro dos requisitos levantados | Victor Gomide |
 |04/04/2018|   0.3    | Modifica redirecionamento das imagens | João Vitor |
-|10/04/2018|   1.0    | Adicionando Ata de reunião | Bruno Dantas |
-|26/05/2018|   2.0    | Adaptação do Documento | Paulo Lopes |
+|10/04/2018|   0.4    | Adicionando Ata de reunião | Bruno Dantas |
+|26/05/2018|   1.0    | Adaptação do Documento | Paulo Lopes |
 
 ## Brainstorming
 
