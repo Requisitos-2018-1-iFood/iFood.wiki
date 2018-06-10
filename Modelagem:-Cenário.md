@@ -15,6 +15,7 @@
 |17/04/2018|   0.6    |  Correção de alguns cenários | Victor Gomide, Martha Dantas |
 |05/06/2018|   0.6.1    |  Adiciona novos cenários     | João Vitor, Diego Resende        |
 |10/06/2018|   1.0    |  Adição dos índices | Paulo Lopes |
+|10/06/2018|   1.1    |  Adição de cenários | Martha Dantas |
 
 #### Pré-Rastreabilidade
 
@@ -48,9 +49,11 @@
 * [Realizar Pedido](#realizar-pedido)<br/>
 * [Recomendar restaurante](#recomendar-restaurante)<br/>
 * [Sugerir restaurante](#sugerir-restaurantes)<br/>
+* [Status do pedido]()<br/>
 * [Visualizar avaliações de um restaurante](#visualizar-avaliações-de-um-restaurante)<br/>
 * [Visualizar Cardápio](#visualizar-cardápio)<br/>
 * [Visualizar lista de restaurantes](#visualizar-lista-de-restaurantes)<br/>
+* [Visualizar resumo do pedido no pagamento.](#visualizar-resumo-do-pedido-no-pagamento)<br/>
 * [Visualizar perfil de um restaurante](#visualizar-perfil-de-um-restaurante)<br/>
 
 ## Cenários Gerais
@@ -401,6 +404,22 @@
 | Atores | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio)|
 | Recursos | 1 - Acesso à internet <br/> 2 - Conta no [iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) validada|
 | Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) vota em algum [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) que já foi cadastrado, para aumentar sua popularidade e chances de ser cadastrado. <br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) sugere um novo [restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) não listado, colocando o nome e telefone do mesmo |
+| Restrição |---|
+| Exceção |---|
+<br/>
+
+###### Status do Pedido
+[Voltar ao índice](#Índice)
+
+| Título | Status do pedido |
+| -------- | ------------------------------------------------------------------------------- |
+| Objetivo | Permitir que o [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) acompanhe o status do seu [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) realizado|
+| Contexto |  Local - Qualquer local <br/> Tempo - Qualquer tempo <br/> Pré condição 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) estar logado no sistema <br/> Pré Condição 2 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) ter finalizado um [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido)<br/> Pós Condição 1 - Status do [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) ser atualizado e mostrado na tela|
+| Atores | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio)|
+| Recursos | 1 - Acesso à internet <br/> 2 - Conta no [iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) validada|
+| Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) finaliza [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido)<br/> [Restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) confirma que [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) foi recebido<br/> [Restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) atualiza status do [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) para "sendo preparado"<br/> [Restaurante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) atualiza status do [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) para "pedido sair para entrega" |
+| Restrição | 1 - [Pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) já ter sido finalizado pelo [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) |
+| Exceção |1 - Falta de conexão com a internet pelo [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) <br/> 2 - Problema no servidor pelo [iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo)<br/> |
 <br/>
 
 ###### Visualizar avaliações de um Restaurante
@@ -444,6 +463,19 @@
 | Restrição | 1 - Conexão com a internet estável |
 | Exceção | 1 - Problema de conexão com a internet pelo [usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) e/ou [visitante](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#visitante) |
 <br/>
+
+###### Visualizar Resumo do Pedido no Pagamento
+[Voltar ao índice](#Índice)
+
+| Título    	| Visualizar Resumo do Pedido no Pagamento |
+| -------- | ----------------------------------------------------------------------------- |
+| Objetivo | Visualizar as informações referentes ao [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido) realizado durante a realização do [pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pagamento) |
+| Contexto | Local - Qualquer local <br/> Tempo - A qualquer horário  <br/> Pré-condição 1 - Ter acesso a internet <br/> Pré-condição 2 - Ter o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) instalado no aparelho <br/> Pré-condição 3 - Ter adicionado [prato(s)](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato) ao [carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#carrinho) e ter realizado o [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido)<br/> Pós condição 1 - [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) é direcionado para o [pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pagamento), são mostradas na tela  as formas de [pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pagamento) e o resumo do [pedido](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pedido)<br/>|
+| Atores | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) |
+| Recursos | 1 - Acesso à Internet <br> 2- Possuir o [aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) [iFood](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) no celular |
+| Episódios | [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) adiciona [prato(s)](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato) ao [carrinho](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#carrinho).<br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) seleciona "finalizar compra"<br/> [Usuário](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#usu%C3%A1rio) é direcionado para [pagamento](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#pagamento) |
+| Restrição | 1 - Ter escolhido [prato(s)](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#prato) no carrinho |
+| Exceção | 1 - Falta de conexão com a internet|
 
 ###### Visualizar Perfil de um Restaurante
 [Voltar ao índice](#Índice)
