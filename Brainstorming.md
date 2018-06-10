@@ -8,6 +8,10 @@
 |10/04/2018|   1.0    | Adicionando Ata de reunião | Bruno Dantas |
 |26/05/2018|   2.0    | Adaptação do Documento | Paulo Lopes |
 
+## Brainstorming
+
+> "O Brainstorming é uma técnica de elicitação constantemente utilizada na fase inicial de um projeto, por oferecer uma ampla concepção do contexto do problema. Consiste em uma reunião de um grupo de pessoas que parte de um tema central e destrincha-se em subtemas, sobre os quais cada pessoa expõe suas ideias e ponto de vista. Isso é importante pois nos permite ver o problema em diferentes ângulos."
+
 #### Pré-Rastreabilidade
 
 * [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/blob/master/Atas%20de%20reunioes/Ata%20de%20Reuni%C3%A3o%20-%20Brainstorming.pdf)
@@ -15,10 +19,6 @@
 ---
 #### Versões anteriores
 - [Versão 1.0](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Brainstorming---Versão-1.0)
-
-## Brainstorming
-
-O Brainstorming é uma técnica de elicitação constantemente utilizada na fase inicial de um projeto, por oferecer uma ampla concepção do contexto do problema. Consiste em uma reunião de um grupo de pessoas que parte de um tema central e destrincha-se em subtemas, sobre os quais cada pessoa expõe suas ideias e ponto de vista. Isso é importante pois nos permite ver o problema em diferentes ângulos.  
 
 No caso do nosso projeto, os temas para essa discussão surgiram de uma **observação participativa**. Um dos membros utilizava o aplicativo e verificava seus diferentes fluxos, enquanto o grupo como um todo discutia sobre os requisitos funcionais e não funcionais presentes em cada funcionalidade. Durante a reunião, tomamos nota dos requisitos levantados por meio de um documento na ferramenta Microsoft Word.
 
