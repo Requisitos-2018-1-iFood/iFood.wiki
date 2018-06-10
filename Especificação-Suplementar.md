@@ -5,7 +5,8 @@
 |17/04/2018|   0.1    | Abertura de documento  |  Bruno Dantas  |
 |17/04/2018|   0.2    | Elaboração das especificações | Martha Dantas        |
 |28/05/2018|   0.3    | Adição da ata de reunião | Paulo Lopes |
-|09/06/2018|   1.0    | Atualizando desempenho e suportabilidade | Paulo Lopes |
+|09/06/2018|   0.4    | Atualizando desempenho e suportabilidade | Paulo Lopes |
+|09/06/2018|   1.0    | Criação tópico requisitos específicos ao iFood | João Vitor |
 
 ---
 #### Pré-Rastreabilidade
@@ -141,7 +142,14 @@ Esta seção define as interfaces que devem ser suportadas pelo [Aplicativo](htt
 
 Os [restaurantes](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#restaurante) que disponibilizam seus serviços no [Aplicativo](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Modelagem:-L%C3%A9xico#aplicativo) estão sujeitos a legislação do Cadastro Nacional da Pessoa Jurídica(CNPJ).
 
-## 10. <a name="10">Outros requisitos específicos ao iFood</a>
+## 10. <a name="10">Outros requisitos não funcionais específicos ao iFood</a>
 * Baixo tempo de entrega
 * Maiores lucros
 * Alta adesão de clientes e restaurantes
+* Rápida comunicação entre iFood e restaurante
+* Integração do sistema de entregas do restaurante com o iFood
+* Maior divulgação do iFood
+* Praticidade ao fazer um pedido
+* Boa reputação dos restaurantes presentes no aplicativo iFood
+* Bons Critérios de qualidade para ingresso de restaurante ao iFood
+* Maior custo benefício
