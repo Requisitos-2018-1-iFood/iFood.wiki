@@ -4,8 +4,8 @@
 |  17/04/2018  | 0.1 | Abertura do documento | João Vitor  |
 |  17/04/2018  | 0.2 | Adicionando as especificações dos casos de uso  | Lucas Gomes  |
 |  27/05/2018  | 0.3 | Adicionando a ata de reunião | Paulo Lopes |
-|  05/06/2018  | 1.0 | Atualização das especificações de casos de Uso | Martha Dantas, Paulo Lopes, Bruno Dantas, Diego Resende |
-|  09/06/2018  | 1.1 | Adicionando novas especificações de casos de uso | Diego Resende |
+|  05/06/2018  | 0.4 | Atualização das especificações de casos de Uso | Martha Dantas, Paulo Lopes, Bruno Dantas, Diego Resende |
+|  09/06/2018  | 1.0 | Adicionando novas especificações de casos de uso | Diego Resende |
 ---
 
 #### Pré-Rastreabilidade
