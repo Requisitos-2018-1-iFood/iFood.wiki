@@ -59,7 +59,7 @@ Ambos foram obtidos por meio de observação participativa e introspecção."
 
 ### Diagrama de Dependência I*
 
-[Versão 1.0](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/istar.jpg)
+* [Versão 1.0](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/istar.jpg)
 
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_SD_PADRAO.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_SD_PADRAO.jpg)
 
@@ -70,27 +70,27 @@ Ambos foram obtidos por meio de observação participativa e introspecção."
 
 ## Strategic Rationale Model Visitante(SR)
 
-[Versão 1](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR%20Visitante.PNG)
+* [Versão 1](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR%20Visitante.PNG)
 
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_Visitante.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_Visitante.png)
 
 ## Strategic Rationale Model Usuário(SR)
 
-[Versão 1](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR_User.PNG)
+* [Versão 1](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR_User.PNG)
 
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_usuario.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_usuario.png)
 
 ## Strategic Rationale Model Restaurante(SR)
 
-[Versão 1](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR_Restaurante.PNG)
+* [Versão 1](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR_Restaurante.PNG)
 
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_restaurante.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_restaurante.png)
 
 
 ## Strategic Rationale Model Geral(SR)
 
-[Versão 1](https://user-images.githubusercontent.com/12221656/40012722-ed46e172-5781-11e8-9c2e-ed55d5dd1c7b.jpg)
+* [Versão 1](https://user-images.githubusercontent.com/12221656/40012722-ed46e172-5781-11e8-9c2e-ed55d5dd1c7b.jpg)
 
-[Versão 2](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/goalModel1_1.png)
+* [Versão 2](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/goalModel1_1.png)
 
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_total.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_total.png)
