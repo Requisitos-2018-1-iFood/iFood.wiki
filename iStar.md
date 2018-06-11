@@ -6,6 +6,7 @@
 |14/05/2018|   0.2    | Adição do diagrama sd do istar | Bruno Dantas |
 |16/05/2018|   1.0    | Adição de novas versões dos documentos | João Vitor |
 |28/05/2018|   1.1    | Adição da ata de reunião | Paulo Lopes |
+|10/06/2018|   1.2    | Atualização do iStar | Bruno Dantas |
 
 ---
 #### Pré-Rastreabilidade
@@ -13,13 +14,13 @@
 * [Ata de reunião](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Ata-de-Reuni%C3%A3o:-iStar)
 
 ---
+## iStar
 
-<br />
-<p align="justify"> De acordo com a metodologia iStar, os requisitos foram classificados como "Objetivos". Esses objetivos foram divididos entre Hardgoals e Softgoals.
+> "De acordo com a metodologia iStar, os requisitos foram classificados como "Objetivos". Esses objetivos foram divididos entre Hardgoals e Softgoals.
 Os Hardgoals são definidos como objetivos binários, ou seja, objetivos que são ou não cumpridos, sem nenhum tipo de contestação. 
 Já os softgoals tem um viés mais subjetivo, de modo que o seu cumprimento possa ser discutido e reavaliado por diferentes pontos de vista.
-Ambos foram obtidos por meio de observação participativa e introspecção.
-</p>
+Ambos foram obtidos por meio de observação participativa e introspecção."
+
 
 ---
 
@@ -52,25 +53,36 @@ Ambos foram obtidos por meio de observação participativa e introspecção.
 
 [Versão 1.0](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/istar.jpg)
 
-[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/istar1.1.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/istar1.1.jpg)
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_SD_PADRAO.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_SD_PADRAO.jpg)
+
+---
 
 ### Strategic Rationale Model (SR)
 
 
 ## Strategic Rationale Model Visitante(SR)
 
-[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR%20Visitante.PNG">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR%20Visitante.PNG)
+[Versão 1](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR%20Visitante.PNG)
+
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_Visitante.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_Visitante.png)
 
 ## Strategic Rationale Model Usuário(SR)
 
-[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR_User.PNG">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR_User.PNG)
+[Versão 1](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR_User.PNG)
+
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_usuario.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_usuario.png)
 
 ## Strategic Rationale Model Restaurante(SR)
 
-[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR_Restaurante.PNG">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR_Restaurante.PNG)
+[Versão 1](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/SR_Restaurante.PNG)
+
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_restaurante.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_restaurante.png)
+
 
 ## Strategic Rationale Model Geral(SR)
 
-[Versão 1.0](https://user-images.githubusercontent.com/12221656/40012722-ed46e172-5781-11e8-9c2e-ed55d5dd1c7b.jpg)
+[Versão 1](https://user-images.githubusercontent.com/12221656/40012722-ed46e172-5781-11e8-9c2e-ed55d5dd1c7b.jpg)
 
-[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/goalModel1_1.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/goalModel1_1.png)
+[Versão 2](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/goalModel1_1.png)
+
+[<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_total.png">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/istar/Novos%20istar/istar_total.png)
