@@ -23,13 +23,13 @@
 
 ### Índice
 
-* [Diagrama de Visitante - Fluxo Básico]()
+* [Diagrama de Visitante - Fluxo Básico](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/UML#diagrama-de-visitante---fluxo-b%C3%A1sico)
 * [Diagrama de Usuário- Fluxo Básico]()
 * [Diagrama de Sugerir Restaurante]()
 
 ### Diagrama de Visitante - Fluxo Básico
 
-[Versão 1](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/caso_de_uso_restaurante_visitante.jpg)
+* [Versão 1](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/caso_de_uso_restaurante_visitante.jpg)
 
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/Vers%C3%A3o2/CasosDeUsoVisitante.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/Vers%C3%A3o2/CasosDeUsoVisitante.jpg)
 
@@ -37,7 +37,7 @@
 
 ### Diagrama de Usuário - Fluxo Básico
 
-[Versão 1](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/caso_de_uso_usu%C3%A1rio_restaurante.jpg)
+* [Versão 1](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/caso_de_uso_usu%C3%A1rio_restaurante.jpg)
 
 [<img src="https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/Vers%C3%A3o2/CasoDeUsoUsuario.jpg">](https://raw.githubusercontent.com/Requisitos-2018-1-iFood/iFood/master/Casos%20de%20Uso/Vers%C3%A3o2/CasoDeUsoUsuario.jpg)
 
