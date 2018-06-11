@@ -28,17 +28,25 @@ Ambos foram obtidos por meio de observação participativa e introspecção."
 
 ### Hardgoals
 
-* Conta seja criada por um visitante.
-* Localização seja selecionada pelo visitante/usuário.
-* Restaurante seja escolhido pelo visitante/usuário.
-* Prato seja escolhido pelo visitante/usuário.
-* Adicional ser selecionado pelo visitante/usuário.
-* Prato ser adicionado ao carrinho pelo visitante/usuário.
+* Conta seja efetuada.
+* Pedido seja realizado.
+* Adicionais escolhidos.
+* Prato escolhido.
+* Restaurante escolhido.
+* Localização seja conhecida.
+* Obter lucro.
 * Pagamento seja realizado pelo usuário.
 * Pedido ser entregue pelo restaurante.
 
 ### Softgoals
 
+* Boa reputação dos restaurantes
+* Integração do sistema de entregas do restaurante com iFood.
+* Rápida comunicação entre iFood e restaurante.
+* Custo benefício.
+* Praticidade ao fazer um pedido.
+* Maior Divulgação.
+* Alta adesão de clientes.
 * Sistema de localização seja preciso.
 * Sistema tenha uma vasta lista de adicionais.
 * Sistema tenha segurança dos dados bancários.
@@ -57,7 +65,7 @@ Ambos foram obtidos por meio de observação participativa e introspecção."
 
 ---
 
-### Strategic Rationale Model (SR)
+# Strategic Rationale Model (SR)
 
 
 ## Strategic Rationale Model Visitante(SR)
