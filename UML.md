@@ -24,7 +24,7 @@
 ### Índice
 
 * [Diagrama de Visitante - Fluxo Básico](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/UML#diagrama-de-visitante---fluxo-b%C3%A1sico)
-* [Diagrama de Usuário- Fluxo Básico]()
+* [Diagrama de Usuário- Fluxo Básico](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/UML#diagrama-de-usu%C3%A1rio---fluxo-b%C3%A1sico)
 * [Diagrama de Sugerir Restaurante]()
 
 ### Diagrama de Visitante - Fluxo Básico
