@@ -12,20 +12,20 @@
 
 ## Índice
 
-* [EP. 01 - Lista de Restaurantes]()
-* [EP. 02 - Sugestões]()
-* [EP. 03 - Carrinho]()
-* [EP. 04 - Favoritos]()
-* [EP. 05 - Formas de Pagamento]()
-* [EP. 06 - Pagamento]()
-* [EP. 07 - Perfil do Usuário]()
-* [EP. 08 - Configurações]()
-* [EP. 09 - Manter Usuário]()
-* [EP. 10 - Recursos Legais]()
-* [EP. 11 - Cardápio]()
-* [EP. 12 - Perfil do Restaurante]()
-* [EP. 13 - Novas Funcionalidades]()
-* [Temas](https://github.com/Requisitos-2018-1-iFood/iFood/wiki/Backlog-do-produto#temas)
+* [EP. 01 - Lista de Restaurantes](#ep-01---lista-de-restaurantes)
+* [EP. 02 - Sugestões](#ep-02---sugestões)
+* [EP. 03 - Carrinho](#ep-03---carrinho)
+* [EP. 04 - Favoritos](#ep-04---favoritos)
+* [EP. 05 - Formas de Pagamento](#ep-05---formas-de-pagamento)
+* [EP. 06 - Pagamento](#ep-06---pagamento)
+* [EP. 07 - Perfil do Usuário](#ep-07---perfil-do-usuário)
+* [EP. 08 - Configurações](#ep-08---configurações)
+* [EP. 09 - Manter Usuário](#ep-09---manter-usuário)
+* [EP. 10 - Recursos Legais](#ep-10---recursos-legais)
+* [EP. 11 - Cardápio](#ep-11---cardápio)
+* [EP. 12 - Perfil do Restaurante](#ep-12---perfil-do-restaurante)
+* [EP. 13 - Novas Funcionalidades](#ep-13---novas-funcionalidades)
+* [Temas](#temas)
 
 ---
 #### Pré-Rastreabilidade
